@@ -1,10 +1,10 @@
-# Lektion 5 – Katz und Maus: „falls … sonst“ 🐱🐭
+# Lektion 5 – Katz und Maus: „wenn … sonst“ 🐱🐭
 
 **Zeit:** etwa 50 Minuten
 
 ## Was du lernst
 
-Heute lernst du **„falls … dann … sonst“**. Damit hat deine Figur **zwei
+Heute lernst du **„wenn … dann … sonst“**. Damit hat deine Figur **zwei
 Wege**: einen, wenn die Bedingung stimmt, und einen anderen, wenn sie **nicht**
 stimmt. Zusammen mit der Schleife wird die Figur **selbstständig**.
 
@@ -17,46 +17,46 @@ stimmt. Zusammen mit der Schleife wird die Figur **selbstständig**.
 ## Die neue Idee: sonst
 
 Stell dir vor, du sagst:
-*„**Falls** es regnet, **dann** bleibe ich drinnen, **sonst** gehe ich
+*„**Wenn** es regnet, **dann** bleibe ich drinnen, **sonst** gehe ich
 raus.“*
 
 Es passiert **immer genau eins** von beiden. Nie beides, nie keins.
 
-Bei „falls … dann“ (Lektion 4) hat die Figur bei „falsch“ **nichts** getan.
+Bei „wenn … dann“ (Lektion 4) hat die Figur bei „falsch“ **nichts** getan.
 Mit **„sonst“** tut sie dann etwas **anderes**.
 
 ## Schritt für Schritt
 
-Die Katze läuft **immer** auf den Mauszeiger zu. **Falls** sie ihn berührt,
+Die Katze läuft **immer** auf den Mauszeiger zu. **Wenn** sie ihn berührt,
 **dann** ruft sie „Gefangen!“, **sonst** läuft sie weiter.
 
-1. Kategorie **Ereignisse** → **„wenn grüne Flagge angeklickt“** in die Mitte.
+1. Kategorie **Ereignisse** → **„wenn [grüne Flagge] geklickt wird“** in die Mitte.
 
 2. Kategorie **Steuerung** → **„wiederhole fortlaufend“** darunter.
 
-3. Kategorie **Steuerung** → **„falls < > dann … sonst …“** **in die
+3. Kategorie **Steuerung** → **„wenn < >, dann … sonst“** **in die
    Schleife**. (Das ist der Block mit **zwei** Öffnungen.)
 
-4. Kategorie **Fühlen** → **„wird (Mauszeiger) berührt?“** in die spitze
-   Lücke bei „falls“.
+4. Kategorie **Fühlen** → **„berührt [Mauszeiger]?“** in die spitze
+   Lücke bei „wenn“.
 
 5. **Dann-Teil** (die Katze hat die Maus): Kategorie **Aussehen** →
-   **„sage (Gefangen!) für (1) Sekunden“** in die **obere** Öffnung.
+   **„gebe (Gefangen!) für (1) Sekunden aus“** in die **obere** Öffnung.
 
 6. **Sonst-Teil** (die Katze jagt noch): Kategorie **Bewegung** →
-   **„richte dich zu (Mauszeiger) aus“** in die **untere** Öffnung, und
-   direkt darunter **„gehe (5) er Schritt“**.
+   **„zeige auf [Mauszeiger]“** in die **untere** Öffnung, und
+   direkt darunter **„gehe (5) Schritte“**.
 
 ## Dein fertiges Programm
 
 ```
-wenn grüne Flagge angeklickt
+wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
-    falls <wird [Mauszeiger] berührt?> dann
-      sage [Gefangen!] für (1) Sekunden
+    wenn <berührt [Mauszeiger]?>, dann
+      gebe (Gefangen!) für (1) Sekunden aus
     sonst
-      richte dich zu [Mauszeiger] aus
-      gehe (5) er Schritt
+      zeige auf [Mauszeiger]
+      gehe (5) Schritte
 ```
 
 ## Probier es aus!
@@ -92,5 +92,5 @@ selbstständig handelt.
 ## Geschafft! 🏆
 
 Du kennst jetzt die fünf wichtigsten Bausteine: **Befehle nacheinander**,
-**Bewegung**, **Schleifen**, **Bedingungen** und **„falls … sonst“**. Damit
+**Bewegung**, **Schleifen**, **Bedingungen** und **„wenn … sonst“**. Damit
 kannst du schon richtige kleine Spiele bauen. Bravo!

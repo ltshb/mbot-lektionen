@@ -16,17 +16,54 @@ deinen mBot mit dem Computer verbindest. Das brauchst du für alle Lektionen.
 
 ## Dein Lernpfad
 
-Mach die Lektionen **der Reihe nach**. Jede baut auf der vorherigen auf.
-Jede dauert etwa **30 bis 60 Minuten**, und am Ende macht dein mBot jedes Mal
-etwas Cooles.
+Mach die Lektionen **der Reihe nach**. Jede baut auf der vorherigen auf und
+bringt **genau eine** neue Idee. Jede dauert etwa **30 bis 60 Minuten**, und am
+Ende macht dein mBot jedes Mal etwas Cooles.
 
-| # | Lektion | Was du lernst | Was dein mBot am Ende macht |
-|---|---------|---------------|------------------------------|
-| 1 | [Erste Schritte](lektion-01-erste-schritte.md) | Befehle nacheinander + Start-Ereignis | Leuchtet bunt und macht einen Ton |
-| 2 | [Der mBot fährt](lektion-02-der-mbot-faehrt.md) | Bewegung: fahren, drehen, anhalten | Fährt ein Viereck ab |
-| 3 | [Immer wieder!](lektion-03-wiederholungen.md) | Schleifen (Wiederholungen) | Blinkt und tanzt in einer Dauerschleife |
-| 4 | [Der mBot fühlt](lektion-04-sensoren-und-bedingungen.md) | Sensoren + „falls … dann“ | Piept, wenn du die Hand davor hältst |
-| 5 | [Ganz allein fahren](lektion-05-selbststaendig-fahren.md) | „falls … sonst“ + Schleife zusammen | Fährt allein und weicht Hindernissen aus |
+### Teil 1: Die Grundlagen
+
+| # | Lektion | Was du lernst | Was dein mBot am Ende macht | Abzeichen |
+|---|---------|---------------|------------------------------|-----------|
+| 1 | [Erste Schritte](lektion-01-erste-schritte.md) | Befehle nacheinander + Start-Ereignis | Leuchtet bunt und macht einen Ton | 🏅 Befehls-Geber |
+| 2 | [Der mBot fährt](lektion-02-der-mbot-faehrt.md) | Bewegung: fahren, drehen, anhalten | Fährt ein Viereck ab | 🏅 Fahrlehrer |
+| 3 | [Immer wieder!](lektion-03-wiederholungen.md) | Schleifen (Wiederholungen) | Blinkt in einer Dauer-Disco | 🏅 Schleifen-Zauberer |
+| 4 | [Der mBot fühlt](lektion-04-sensoren-und-bedingungen.md) | Sensoren + „wenn … dann“ | Piept, wenn du die Hand davor hältst | 🏅 Sensor-Detektiv |
+| 5 | [Ganz allein fahren](lektion-05-selbststaendig-fahren.md) | „wenn … dann … sonst“ | Fährt allein und weicht Hindernissen aus | 🏅 Roboter-Erfinder |
+
+### Teil 2: Fortgeschritten
+
+| # | Lektion | Was du lernst | Was dein mBot am Ende macht | Abzeichen |
+|---|---------|---------------|------------------------------|-----------|
+| 6 | [Das Tastatur-Rennauto](lektion-06-fernsteuerung-mit-tasten.md) | Viele Ereignisse (Tasten) | Fährt ferngesteuert mit den Pfeiltasten | 🏅 Rennfahrer |
+| 7 | [Das Gaspedal](lektion-07-variablen-das-gaspedal.md) | Variablen | Wird mit jedem Tastendruck schneller | 🏅 Schachtel-Meister |
+| 8 | [Flaschendrehen](lektion-08-zufall-flaschendrehen.md) | Zufall + Farben mischen | Dreht sich und zeigt auf einen Mitspieler | 🏅 Glücksfee |
+| 9 | [Das Zauber-Instrument](lektion-09-rechnen-hand-theremin.md) | Rechnen mit Operatoren | Spielt Töne, wenn du die Hand bewegst | 🏅 Rechen-Zauberer |
+| 10 | [Der Nachtwächter](lektion-10-und-oder-nicht-nachtwaechter.md) | „und“, „oder“, „nicht“ + Lichtsensor | Schlägt nur nachts Alarm | 🏅 Nachtwächter |
+| 11 | [Das Startknopf-Rennen](lektion-11-warten-bis-startknopf-rennen.md) | „warte bis“ + „wiederhole bis“ | Startet per Knopf und rast bis zur Wand | 🏅 Startknopf-Profi |
+| 12 | [Wer ist am schnellsten?](lektion-12-stoppuhr-reaktionsspiel.md) | Zeit messen mit der Stoppuhr | Misst deine Reaktionszeit | 🏅 Zeit-Messer |
+| 13 | [Der Linienfolger](lektion-13-linienfolger.md) | Verschachtelte Bedingungen | Folgt einer schwarzen Linie | 🏅 Lokführer |
+| 14 | [Deine eigene Fernbedienung](lektion-14-ir-fernbedienung.md) | Hochladen + Infrarot-Fernbedienung | Fährt ohne Kabel mit der Fernbedienung | 🏅 Funk-Meister |
+
+### Teil 3: Profi-Werkzeuge
+
+| # | Lektion | Was du lernst | Was dein mBot am Ende macht | Abzeichen |
+|---|---------|---------------|------------------------------|-----------|
+| 15 | [Die Tanzschule](lektion-15-eigene-bloecke-tanzschule.md) | Eigene Blöcke erfinden | Tanzt eine Choreografie | 🏅 Block-Erfinder |
+| 16 | [Der Würfel-Roboter](lektion-16-bloecke-mit-eingabe-wuerfel.md) | Eigene Blöcke mit Eingabefeld | Würfelt und piept die Zahl | 🏅 Baumeister |
+| 17 | [Feuerwehr-Einsatz](lektion-17-nachrichten-feuerwehr.md) | Nachrichten senden und empfangen | Fährt mit Blaulicht zum Einsatz | 🏅 Einsatzleiter |
+| 18 | [Die Schatzsuche](lektion-18-listen-schatzsuche.md) | Listen | Merkt sich einen Weg und fährt ihn nach | 🏅 Gedächtnis-Künstler |
+| 19 | [Der Alles-Könner](lektion-19-zustaende-alleskoenner.md) | Zustände (Modi) | Wechselt per Knopf zwischen vier Modi | 🎓 Diplom! |
+
+### Zum Nachschlagen
+
+- **[Block-Spickzettel](block-spickzettel.md)** – alle mBot-Blöcke auf einen
+  Blick, mit der Lektion, in der du sie lernst.
+
+## Sammle deine Abzeichen! 🏅
+
+Am Ende jeder Lektion bekommst du ein **Abzeichen**. Mal dir eine
+Abzeichen-Karte auf ein Blatt Papier und mal jedes Abzeichen ab, das du
+geschafft hast. Wer alle 19 hat, bekommt das **mBot-Programmier-Diplom**! 🎓
 
 ## Zwei kleine Regeln
 

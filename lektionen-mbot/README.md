@@ -42,7 +42,7 @@ Ende macht dein mBot jedes Mal etwas Cooles.
 | 11 | [Das Startknopf-Rennen](lektion-11-warten-bis-startknopf-rennen.md) | „warte bis“ + „wiederhole bis“ | Startet per Knopf und rast bis zur Wand | 🏅 Startknopf-Profi |
 | 12 | [Wer ist am schnellsten?](lektion-12-stoppuhr-reaktionsspiel.md) | Zeit messen mit der Stoppuhr | Misst deine Reaktionszeit | 🏅 Zeit-Messer |
 | 13 | [Der Linienfolger](lektion-13-linienfolger.md) | Verschachtelte Bedingungen | Folgt einer schwarzen Linie | 🏅 Lokführer |
-| 14 | [Deine eigene Fernbedienung](lektion-14-ir-fernbedienung.md) | Hochladen + Infrarot-Fernbedienung | Fährt ohne Kabel mit der Fernbedienung | 🏅 Funk-Meister |
+| 14 | [Deine eigene Fernbedienung](lektion-14-ir-fernbedienung.md) | Infrarot-Fernbedienung | Fährt ohne Kabel mit der Fernbedienung | 🏅 Funk-Meister |
 
 ### Teil 3: Profi-Werkzeuge
 
@@ -63,7 +63,7 @@ Ende macht dein mBot jedes Mal etwas Cooles.
 
 Am Ende jeder Lektion bekommst du ein **Abzeichen**. Mal dir eine
 Abzeichen-Karte auf ein Blatt Papier und mal jedes Abzeichen ab, das du
-geschafft hast. Wer alle 19 hat, bekommt das **mBot-Programmier-Diplom**! 🎓
+geschafft hast. Wer alle 18 Abzeichen hat und Lektion 19 schafft, bekommt das **mBot-Programmier-Diplom**! 🎓
 
 ## Zwei kleine Regeln
 

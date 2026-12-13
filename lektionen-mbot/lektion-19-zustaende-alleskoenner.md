@@ -223,7 +223,7 @@ ich gerade?“* In jeder Runde der Schleife hat der mBot zwei Dinge erledigt:
 2. **Das tun, was zum Zustand passt** (Pause, Disco, Ausweichen oder Wächter).
 
 So funktionieren ganz viele Geräte um dich herum. Ein Spiel hat Zustände wie
-**Startbildschirm**, **Spielen**, **Pause** und **Game Over**. Ein
+**Startbildschirm**, **Spielen**, **Pause** und **Spiel vorbei**. Ein
 Staubsauger-Roboter hat **Saugen**, **Zurück zur Ladestation** und **Laden**.
 Jetzt weißt du, wie man so etwas programmiert!
 

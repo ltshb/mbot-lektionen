@@ -121,9 +121,11 @@ Dein mBot blinkt jetzt **rot–blau–rot–blau …** ohne Ende. 🔴🔵
 
 - **Der mBot macht alles nur einmal?** Dann liegen die Blöcke **unter** der
   Schleife statt **im Maul**. Zieh sie in die Klammer hinein.
-- **Die Disco blinkt nicht, sondern bleibt blau?** Hast du beide Warte-Blöcke
-  eingebaut? Ohne den zweiten Warte-Block springt die Schleife sofort von Blau
-  wieder auf Rot – zu schnell zum Sehen.
+- **Die Disco blinkt nicht, sondern bleibt rot oder blau?** Dann fehlt ein
+  Warte-Block. Fehlt der **zweite**, springt die Schleife sofort von Blau
+  wieder auf Rot – du siehst fast nur **Rot**. Fehlt der **erste**, springt sie
+  sofort von Rot auf Blau – du siehst fast nur **Blau**. Bau beide Warte-Blöcke
+  ein.
 
 ## Was ist passiert?
 

@@ -59,7 +59,7 @@ EINSATZLEITER (grüne Flagge):
     hält an
 
 BLAULICHT-Programm (wenn ich "Blaulicht" empfange):
-    blinkt 10-mal blau
+    blinkt 7-mal blau
 
 LÖSCH-Programm (wenn ich "Löschen" empfange):
     Sirene und Wasser spritzen (hin und her wackeln)

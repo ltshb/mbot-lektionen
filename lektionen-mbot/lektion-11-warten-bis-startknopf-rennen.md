@@ -183,8 +183,9 @@ Anders als bei „wiederhole fortlaufend“ geht es nach „wiederhole bis“
 - **Rückfahrt:** Lass den mBot im Ziel nach der Melodie **umdrehen** und mit
   **„wiederhole bis“** zurückfahren, bis er die **andere** Wand erreicht.
 - **Nachtfahrt:** Mach statt des Knopfes ein **Licht-Signal**: **„warte bis <
-  (Licht-Sensor [on-board] Lichtstärke) < (100) >“**. Dann startet der mBot,
-  wenn du deine **Hand über ihn** hältst! ✋
+  (Licht-Sensor [on-board] Lichtstärke) < ( ) >“**. Als Zahl nimmst du einen
+  Wert **zwischen** „Licht an“ und „Hand drüber“ aus deiner Tabelle in
+  Lektion 10. Dann startet der mBot, wenn du deine **Hand über ihn** hältst! ✋
 
 ## Dein Abzeichen 🏅
 

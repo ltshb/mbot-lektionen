@@ -8,9 +8,10 @@ Im mBot-Karton liegt eine kleine **Fernbedienung**. Heute **programmierst du sie
 selbst**! Du bestimmst, was jede Taste macht: fahren, hupen, leuchten, tanzen –
 alles, was du willst.
 
-Die neue Idee: Dein Programm wohnt **im mBot**, ganz ohne Computer, und
-**lauscht** die ganze Zeit auf **unsichtbare Lichtsignale** von der
-Fernbedienung.
+Die neue Idee: Dein mBot **lauscht** die ganze Zeit auf **unsichtbare
+Lichtsignale** von der Fernbedienung. Damit das ohne Kabel klappt, lädst du das
+Programm wieder auf den mBot hoch – das kennst du schon aus
+[Lektion 11](lektion-11-warten-bis-startknopf-rennen.md).
 
 ## Was du brauchst
 

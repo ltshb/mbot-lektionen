@@ -42,7 +42,7 @@ mBot track (`lektionen-mbot/`), one new concept per lesson:
 11. `warte bis` / `wiederhole bis` (+ Board-Knopf, Hochladen) → Startknopf-Rennen
 12. Zeit messen (Stoppuhr, `runde`) → Reaktionsspiel
 13. Verschachtelte Bedingungen (+ Linienfolger, Rad-Block) → Linienfolger
-14. Hochladen + IR-Fernbedienung → eigene Fernbedienung
+14. IR-Fernbedienung → eigene Fernbedienung
 15. Eigene Blöcke → Tanzschule
 16. Eigene Blöcke mit Eingabefeld → Würfel-Roboter
 17. Nachrichten (`sende … an alle [und warte]`) → Feuerwehr-Einsatz

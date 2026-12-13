@@ -26,46 +26,48 @@ der Drehung: **90 Grad** ist eine Vierteldrehung (wie eine Ecke im Zimmer),
 
 Wir lassen die Katze ein **Viereck** laufen.
 
-1. Kategorie **Ereignisse** → **„wenn grüne Flagge angeklickt“** in die Mitte
+1. Kategorie **Ereignisse** → **„wenn [grüne Flagge] geklickt wird“** in die Mitte
    ziehen.
 
 2. Kategorie **Bewegung** → **„gehe zu x: ( ) y: ( )“** darunter. Schreibe
    **-100** und **-50**. So startet die Katze immer an derselben Stelle.
 
-3. Kategorie **Bewegung** → **„setze Richtung auf ( ) Grad“** darunter, mit
+3. Kategorie **Bewegung** → **„zeige in Richtung ( )“** darunter, mit
    **90** (die Katze schaut nach rechts).
 
-4. Kategorie **Bewegung** → **„gehe ( ) er Schritt“** darunter. Schreibe
+4. Kategorie **Bewegung** → **„gehe ( ) Schritte“** darunter. Schreibe
    **100**.
 
-5. Kategorie **Bewegung** → **„drehe dich nach rechts ( ) Grad“** darunter.
-   Schreibe **90**.
+5. Kategorie **Bewegung** → **„drehe ↻ um ( ) Grad“** darunter.
+   Schreibe **90**. (Statt ↻ siehst du im Block einen kleinen **Pfeil, der im
+   Uhrzeigersinn** – also nach rechts – herumzeigt. Es gibt einen zweiten
+   „drehe“-Block mit dem Pfeil nach links ↺. Nimm den nach **rechts**.)
 
 6. Wiederhole Schritt 4 und 5 noch **dreimal**, sodass du vier Mal „gehen“
    und vier Mal „drehen“ hast. (Kopieren geht schnell: mit der rechten
    Maustaste auf einen Block klicken und **„Duplizieren“** wählen.)
 
 7. Kategorie **Steuerung** → Füge zwischen die Bewegungen jeweils
-   **„warte (0.5) Sekunden“** ein, damit du zuschauen kannst.
+   **„warte (0.5) Sekunde(n)“** ein, damit du zuschauen kannst.
 
 ## Dein fertiges Programm
 
 ```
-wenn grüne Flagge angeklickt
+wenn [grüne Flagge] geklickt wird
   gehe zu x: (-100) y: (-50)
-  setze Richtung auf (90) Grad
-  gehe (100) er Schritt
-  warte (0.5) Sekunden
-  drehe dich nach rechts (90) Grad
-  gehe (100) er Schritt
-  warte (0.5) Sekunden
-  drehe dich nach rechts (90) Grad
-  gehe (100) er Schritt
-  warte (0.5) Sekunden
-  drehe dich nach rechts (90) Grad
-  gehe (100) er Schritt
-  warte (0.5) Sekunden
-  drehe dich nach rechts (90) Grad
+  zeige in Richtung (90)
+  gehe (100) Schritte
+  warte (0.5) Sekunde(n)
+  drehe ↻ um (90) Grad
+  gehe (100) Schritte
+  warte (0.5) Sekunde(n)
+  drehe ↻ um (90) Grad
+  gehe (100) Schritte
+  warte (0.5) Sekunde(n)
+  drehe ↻ um (90) Grad
+  gehe (100) Schritte
+  warte (0.5) Sekunde(n)
+  drehe ↻ um (90) Grad
 ```
 
 ## Probier es aus!

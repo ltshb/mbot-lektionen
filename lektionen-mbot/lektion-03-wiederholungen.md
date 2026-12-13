@@ -16,95 +16,144 @@ hinschreiben. Das spart eine Menge Arbeit!
 ## Die neue Idee: die Schleife
 
 Erinnerst du dich an das Viereck aus Lektion 2? Wir haben „fahren + drehen“
-**viermal** untereinander gesteckt. Das war viel Arbeit und die Blöcke waren
+**viermal** untereinander gesteckt. Das war viel Arbeit, und das Programm war
 riesig.
 
 Eine **Schleife** ist wie ein Zauberkasten: Du legst Befehle hinein und sagst
-*„mach das 4-mal“* – und der Roboter wiederholt sie ganz von allein.
+*„Mach das 4-mal“* – und der Roboter wiederholt sie ganz von allein.
 
-Denk an ein Lied mit einem Refrain: Du singst den Refrain nicht neu, du sagst
-einfach *„und jetzt noch dreimal von vorn!“*. Genau das macht eine Schleife.
+Denk an ein Lied mit einem Refrain: Du schreibst den Refrain nicht viermal auf.
+Du schreibst ihn einmal hin und dazu: *„4-mal singen“*. Genau das macht eine
+Schleife.
 
-Es gibt zwei nützliche Schleifen:
+> 🎲 **Spiel zum Aufwärmen:** Stell dich hin und mach diesen Befehl:
+> „**Wiederhole 5-mal:** Hüpfen, Klatschen.“ Du hast nur **einen** Satz gehört,
+> aber **zehn** Sachen gemacht. Das ist eine Schleife!
 
-- **„wiederhole ( ) mal“** – wiederholt genau so oft, wie du sagst (z. B. 4-mal).
+Es gibt zwei Schleifen, die du heute kennenlernst. Beide findest du in der
+Kategorie **Steuerung**:
+
+- **„wiederhole (10)“** – wiederholt genau so oft, wie die Zahl sagt
+  (zum Beispiel 4-mal).
 - **„wiederhole fortlaufend“** – wiederholt **für immer**, bis du das Programm
   stoppst.
 
+Beide Schleifen sehen aus wie ein **C** oder eine **Klammer**: Sie haben ein
+**Maul**, in das du andere Blöcke hineinsteckst. Alles im Maul wird wiederholt.
+
 ## Schritt für Schritt (Teil 1: das Viereck – jetzt mit Schleife)
 
-1. Kategorie **Ereignisse** → **„wenn mBot startet“** in die Mitte ziehen.
+1. Kategorie **Ereignisse** → **„wenn mBot (mCore) startet“** in die Mitte ziehen.
 
-2. Kategorie **Steuerung** → Ziehe **„wiederhole ( ) mal“** darunter. Schreibe
-   eine **4** hinein. Dieser Block hat eine **Öffnung**, in die andere Blöcke
-   hineinkommen (wie eine Klammer, die sie umarmt).
+2. Kategorie **Steuerung** → Ziehe **„wiederhole (10)“** darunter. Klicke in das
+   Zahlenfeld und schreibe eine **4** hinein.
 
-3. Kategorie **Aktion** → Ziehe **„fahre (vorwärts) mit Tempo (50)% für (1) Sek.“**
-   **in die Öffnung** der Schleife hinein.
+3. Kategorie **Aktion** → Ziehe
+   **„mit (50)% Leistung für (1) Sekunden vorwärts fahren“**
+   **in das Maul** der Schleife hinein. (Lass ihn los, wenn der graue Schatten
+   **innen** in der Klammer erscheint.)
 
-4. Kategorie **Aktion** → Ziehe **„fahre (nach rechts drehen) mit Tempo (50)% für
-   (0.5) Sek.“** direkt darunter, ebenfalls **innerhalb** der Schleife.
+4. Kategorie **Aktion** → Ziehe
+   **„nach rechts drehen mit (50)% Leistung für (1) sek“** direkt darunter,
+   ebenfalls **innerhalb** der Schleife. Ändere die Zeit auf **0.5**.
 
 Das war's! Nur **zwei** Fahr-Blöcke statt acht.
 
 ```
-wenn mBot startet
-  wiederhole (4) mal
-    fahre (vorwärts) mit Tempo (50)% für (1) Sek.
-    fahre (nach rechts drehen) mit Tempo (50)% für (0.5) Sek.
+wenn mBot (mCore) startet
+  wiederhole (4)
+    mit (50)% Leistung für (1) Sekunden vorwärts fahren
+    nach rechts drehen mit (50)% Leistung für (0.5) sek
 ```
 
-Probiere es aus (Live-Modus, verbunden, auf **„wenn mBot startet“** klicken).
-Der mBot fährt wieder ein Viereck – aber dein Programm ist **viel kürzer**! 🎉
+Probiere es aus (Live-Modus, verbunden, auf **„wenn mBot (mCore) startet“**
+klicken). Der mBot fährt wieder ein Viereck – aber dein Programm ist **viel
+kürzer**! 🎉
+
+> 🧪 **Forscher-Aufgabe:** Ändere die **4** in eine **8**. Was passiert? Und
+> was passiert bei einer **2**?
 
 ## Schritt für Schritt (Teil 2: die Disco-Schleife 🪩)
 
 Jetzt bauen wir etwas, das **für immer** läuft: eine Blink-Disco.
 
-1. Kategorie **Ereignisse** → nimm einen **neuen** Block **„wenn mBot startet“**
-   (zieh ihn an eine freie Stelle, weg vom Viereck-Programm).
+1. Kategorie **Ereignisse** → nimm einen **neuen** Block
+   **„wenn mBot (mCore) startet“** und zieh ihn an eine freie Stelle, weg vom
+   Viereck-Programm.
 
 2. Kategorie **Steuerung** → Ziehe **„wiederhole fortlaufend“** darunter.
 
-3. In die Öffnung steckst du nacheinander (alle aus **Licht & Ton** bzw.
-   **Steuerung**):
-   - **„alle eingebauten LEDs leuchten in der Farbe [Rot]“**
-   - **„warte (0.3) Sekunden“**
-   - **„alle eingebauten LEDs leuchten in der Farbe [Blau]“**
-   - **„warte (0.3) Sekunden“**
+3. In das Maul steckst du nacheinander diese vier Blöcke:
+   - **Zeigen** → **„LED [alle] in Farbe [rot] einschalten“**
+   - **Steuerung** → **„warte (0.3) Sekunde(n)“**
+   - **Zeigen** → **„LED [alle] in Farbe [blau] einschalten“**
+   - **Steuerung** → **„warte (0.3) Sekunde(n)“**
+
+## Dein fertiges Programm
+
+Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme nebeneinander:
 
 ```
-wenn mBot startet
+wenn mBot (mCore) startet
+  wiederhole (4)
+    mit (50)% Leistung für (1) Sekunden vorwärts fahren
+    nach rechts drehen mit (50)% Leistung für (0.5) sek
+
+wenn mBot (mCore) startet
   wiederhole fortlaufend
-    alle eingebauten LEDs leuchten in der Farbe [Rot]
-    warte (0.3) Sekunden
-    alle eingebauten LEDs leuchten in der Farbe [Blau]
-    warte (0.3) Sekunden
+    LED [alle] in Farbe [rot] einschalten
+    warte (0.3) Sekunde(n)
+    LED [alle] in Farbe [blau] einschalten
+    warte (0.3) Sekunde(n)
 ```
 
-Klicke auf diesen Start-Block. Dein mBot blinkt jetzt **rot–blau–rot–blau …**
-ohne Ende. 🔴🔵
+## Probier es aus!
 
-> **Wie stoppe ich das wieder?** Klicke oben auf das rote **Stopp-Zeichen** ⏹️.
-> Bei einer „fortlaufend“-Schleife hört der Roboter sonst nicht auf.
+Stelle im Geräte-Bereich **Live** ein und achte darauf, dass dein mBot
+**verbunden** ist. Klicke dann auf den Hut-Block **über der Disco-Schleife**.
+Dein mBot blinkt jetzt **rot–blau–rot–blau …** ohne Ende. 🔴🔵
+
+> **Wie stoppe ich das wieder?** Klicke über der Bühne (dem Bild oben rechts)
+> auf das rote **Stopp-Zeichen** ⏹️. Bei einer „fortlaufend“-Schleife hört der
+> Roboter sonst nie auf.
+
+### Klappt es nicht? 🔍
+
+- **Der mBot macht alles nur einmal?** Dann liegen die Blöcke **unter** der
+  Schleife statt **im Maul**. Zieh sie in die Klammer hinein.
+- **Die Disco blinkt nicht, sondern bleibt rot oder blau?** Dann fehlt ein
+  Warte-Block. Fehlt der **zweite**, springt die Schleife sofort von Blau
+  wieder auf Rot – du siehst fast nur **Rot**. Fehlt der **erste**, springt sie
+  sofort von Rot auf Blau – du siehst fast nur **Blau**. Bau beide Warte-Blöcke
+  ein.
 
 ## Was ist passiert?
 
 Die Schleife hat die Befehle **immer wieder** ausgeführt, ohne dass du sie
-mehrfach hinschreiben musstest. Bei „wiederhole 4 mal“ hörte sie nach 4 Runden
+mehrfach hinschreiben musstest. Bei „wiederhole (4)“ hörte sie nach 4 Runden
 auf. Bei „wiederhole fortlaufend“ läuft sie weiter, bis **du** auf Stopp
 drückst.
 
-Merke dir: **Wenn du dich beim Programmieren wiederholst, brauchst du wahr-
-scheinlich eine Schleife.**
+Merke dir diesen Programmierer-Spruch:
+
+> **Wenn du dich beim Programmieren wiederholst, brauchst du wahrscheinlich eine
+> Schleife.**
 
 ## Kleine Herausforderung 🌟
 
 - Mach aus der Disco eine **echte Tanz-Party**: Lass den mBot in der
-  fortlaufenden Schleife nicht nur blinken, sondern auch kurz **vor- und
-  zurückfahren** oder sich **hin- und herdrehen**.
-- Baue mit **„wiederhole ( ) mal“** einen mBot, der genau **10-mal** piept –
-  wie ein Countdown.
+  fortlaufenden Schleife nicht nur blinken, sondern auch kurz **nach links und
+  nach rechts drehen** – wie ein Hüftschwung.
+- Baue mit **„wiederhole (10)“** einen mBot, der genau **10-mal** piept –
+  wie ein Countdown. (Tipp: Ohne Warte-Block klingen die Pieptöne wie einer.
+  Leg nach jedem Ton ein **„warte (0.2) Sekunde(n)“** dazu.)
+- Ganz knifflig: Kannst du eine Schleife **in** eine andere Schleife stecken?
+  Zum Beispiel: Wiederhole 3-mal: (4-mal blinken, dann einmal drehen).
+
+## Dein Abzeichen 🏅
+
+Du hast das Abzeichen **„Schleifen-Zauberer“** verdient! Du kannst jetzt Befehle
+wiederholen lassen, ohne sie mehrmals hinzuschreiben.
 
 ## Nächste Lektion
 

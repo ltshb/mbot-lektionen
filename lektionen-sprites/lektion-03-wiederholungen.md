@@ -26,65 +26,65 @@ einfach *„und jetzt noch dreimal von vorn!“*.
 
 Es gibt zwei nützliche Schleifen:
 
-- **„wiederhole ( ) mal“** – wiederholt genau so oft, wie du sagst.
+- **„wiederhole ( )“** – wiederholt genau so oft, wie du sagst.
 - **„wiederhole fortlaufend“** – wiederholt **für immer**, bis du auf Stopp
   drückst.
 
 ## Schritt für Schritt (Teil 1: das Viereck – jetzt mit Schleife)
 
-1. Kategorie **Ereignisse** → **„wenn grüne Flagge angeklickt“** in die Mitte.
+1. Kategorie **Ereignisse** → **„wenn [grüne Flagge] geklickt wird“** in die Mitte.
 
 2. Kategorie **Bewegung** → **„gehe zu x: (-100) y: (-50)“** und
-   **„setze Richtung auf (90) Grad“** darunter.
+   **„zeige in Richtung (90)“** darunter.
 
-3. Kategorie **Steuerung** → **„wiederhole ( ) mal“** darunter. Schreibe eine
+3. Kategorie **Steuerung** → **„wiederhole ( )“** darunter. Schreibe eine
    **4** hinein. Dieser Block hat eine **Öffnung**, in die andere Blöcke
    hineinkommen (wie eine Klammer, die sie umarmt).
 
-4. Kategorie **Bewegung** → **„gehe (100) er Schritt“** **in die Öffnung**.
+4. Kategorie **Bewegung** → **„gehe (100) Schritte“** **in die Öffnung**.
 
-5. Kategorie **Bewegung** → **„drehe dich nach rechts (90) Grad“** direkt
+5. Kategorie **Bewegung** → **„drehe ↻ um (90) Grad“** direkt
    darunter, ebenfalls **innerhalb** der Schleife.
 
 Nur **zwei** Bewegungs-Blöcke statt acht!
 
 ```
-wenn grüne Flagge angeklickt
+wenn [grüne Flagge] geklickt wird
   gehe zu x: (-100) y: (-50)
-  setze Richtung auf (90) Grad
-  wiederhole (4) mal
-    gehe (100) er Schritt
-    drehe dich nach rechts (90) Grad
+  zeige in Richtung (90)
+  wiederhole (4)
+    gehe (100) Schritte
+    drehe ↻ um (90) Grad
 ```
 
 Klicke auf die grüne Fahne 🏁. Die Katze läuft wieder ein Viereck – aber dein
 Programm ist **viel kürzer**! 🎉
 
-> **Zu schnell?** Steck **„warte (0.3) Sekunden“** in die Schleife, dann kannst
+> **Zu schnell?** Steck **„warte (0.3) Sekunde(n)“** in die Schleife, dann kannst
 > du besser zuschauen.
 
 ## Schritt für Schritt (Teil 2: der Kreistanz 💃)
 
 Jetzt bauen wir etwas, das **für immer** läuft.
 
-1. Nimm einen **neuen** Block **„wenn grüne Flagge angeklickt“** (an eine freie
+1. Nimm einen **neuen** Block **„wenn [grüne Flagge] geklickt wird“** (an eine freie
    Stelle, weg vom Viereck-Programm).
 
 2. Kategorie **Steuerung** → **„wiederhole fortlaufend“** darunter.
 
 3. In die Öffnung steckst du:
-   - **„gehe (10) er Schritt“** (Bewegung)
-   - **„drehe dich nach rechts (15) Grad“** (Bewegung)
-   - **„wechsle zum nächsten Kostüm“** (Aussehen)
-   - **„warte (0.1) Sekunden“** (Steuerung)
+   - **„gehe (10) Schritte“** (Bewegung)
+   - **„drehe ↻ um (15) Grad“** (Bewegung)
+   - **„nächstes Kostüm“** (Aussehen)
+   - **„warte (0.1) Sekunde(n)“** (Steuerung)
 
 ```
-wenn grüne Flagge angeklickt
+wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
-    gehe (10) er Schritt
-    drehe dich nach rechts (15) Grad
-    wechsle zum nächsten Kostüm
-    warte (0.1) Sekunden
+    gehe (10) Schritte
+    drehe ↻ um (15) Grad
+    nächstes Kostüm
+    warte (0.1) Sekunde(n)
 ```
 
 Die Katze läuft im **Kreis** und bewegt dabei die Beine! 🐱
@@ -95,7 +95,7 @@ Die Katze läuft im **Kreis** und bewegt dabei die Beine! 🐱
 ## Was ist passiert?
 
 Die Schleife hat die Befehle **immer wieder** ausgeführt. Bei „wiederhole
-4 mal“ hörte sie nach 4 Runden auf, bei „fortlaufend“ läuft sie weiter, bis
+(4)“ hörte sie nach 4 Runden auf, bei „fortlaufend“ läuft sie weiter, bis
 **du** stoppst. Weil sich die Katze bei jeder Runde ein Stück dreht, ergibt
 sich ein Kreis.
 
@@ -105,7 +105,7 @@ wahrscheinlich eine Schleife.**
 ## Kleine Herausforderung 🌟
 
 - Lass die Katze ein **Sechseck** laufen (6 Seiten, Drehung 60 Grad).
-- Baue mit **„wiederhole (10) mal“** eine Katze, die genau 10-mal miaut.
+- Baue mit **„wiederhole (10)“** eine Katze, die genau 10-mal miaut.
 
 ## Nächste Lektion
 

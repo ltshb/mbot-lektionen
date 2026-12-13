@@ -27,14 +27,30 @@ to program an mBot on their own.
 
 ### Concept progression (established; keep consistent when adding lessons)
 
-1. Sequenz + Ereignisse (IDE basics, "wenn mBot startet", LEDs + Ton)
-2. Bewegung / Aktion (Motoren: fahren, drehen, anhalten; Parameter Tempo & Zeit)
-3. Schleifen (`wiederhole … mal`, `wiederhole fortlaufend`)
-4. Sensoren + Bedingung (`Ultraschallsensor`, `falls … dann`)
-5. Kombination: `falls … dann … sonst` + Schleife → autonom fahrender Roboter
+mBot track (`lektionen-mbot/`), one new concept per lesson:
 
-Beyond 5, continue the ramp: Variablen, Zufall, verschachtelte Schleifen, Linienfolger, Nachrichten/
-Broadcasts, eigene Blöcke (Funktionen), Zustände. Full mastery needs more than 5 lessons.
+1. Sequenz + Ereignis (IDE basics, `wenn mBot (mCore) startet`, LEDs + Ton)
+2. Bewegung / Aktion (fahren, drehen, `stoppe Bewegung`; Parameter Leistung & Zeit)
+3. Schleifen (`wiederhole (10)`, `wiederhole fortlaufend`)
+4. Sensor + Bedingung (Ultraschall, `wenn < >, dann`)
+5. `wenn < >, dann … sonst` + Schleife → autonomer Hindernis-Ausweicher
+6. Mehrere Ereignisse (Tasten-Hüte, grüne Flagge, Dauerfahr-Block) → Tastatur-Rennauto
+7. Variablen → Gaspedal
+8. Zufall (+ RGB-Licht-Block) → Flaschendrehen
+9. Rechnen mit Operatoren (+ Frequenz-Ton) → Hand-Theremin
+10. `und` / `oder` / `nicht` (+ Lichtsensor) → Nachtwächter
+11. `warte bis` / `wiederhole bis` (+ Board-Knopf, Hochladen) → Startknopf-Rennen
+12. Zeit messen (Stoppuhr, `runde`) → Reaktionsspiel
+13. Verschachtelte Bedingungen (+ Linienfolger, Rad-Block) → Linienfolger
+14. IR-Fernbedienung → eigene Fernbedienung
+15. Eigene Blöcke → Tanzschule
+16. Eigene Blöcke mit Eingabefeld → Würfel-Roboter
+17. Nachrichten (`sende … an alle [und warte]`) → Feuerwehr-Einsatz
+18. Listen (Live only) → Schatzsuche
+19. Zustände/Modi (+ `mod`) → Alles-Könner (final project, Diplom)
+
+`lektionen-mbot/block-spickzettel.md` maps every mBot-palette block to the lesson that teaches it.
+Keep it in sync when adding or changing lessons. The sprite track covers concepts 1–5 only.
 
 ## Repository structure
 
@@ -42,10 +58,11 @@ Broadcasts, eigene Blöcke (Funktionen), Zustände. Full mastery needs more than
 lektionen-mbot/          Lessons for the physical mBot robot
   README.md              Lernpfad / index of all lessons
   00-vorbereitung.md     One-time setup (referenced by every lesson, keeps them short)
-  lektion-01-*.md ...     One file per lesson
+  lektion-01-*.md ...     One file per lesson (01–19)
+  block-spickzettel.md   Kid-facing reference of all mBot blocks, linked to lessons
 lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figuren) on the stage
-  (same layout)          Same 5-concept progression; "wenn grüne Flagge angeklickt" instead of
-                         "wenn mBot startet", Fühlen blocks instead of mBot sensors
+  (same layout)          Concepts 1–5; "wenn [grüne Flagge] geklickt wird" instead of
+                         "wenn mBot (mCore) startet", Fühlen blocks instead of mBot sensors
 beispiele/               Optional loadable .mblock example files (see below)
 ```
 
@@ -61,7 +78,15 @@ Each lesson file follows the same skeleton (keeps lessons predictable for a chil
 - **Probier es aus!** — how to run (Live-Modus vs. Hochladen)
 - **Was ist passiert?** — plain explanation of why it works
 - **Kleine Herausforderung** — an optional extension
+- **Dein Abzeichen** — a named badge (gamification; badges are listed in the mBot README)
 - **Nächste Lektion** — one-line teaser
+
+Recurring optional boxes that make lessons playful and self-serve: `🎲 Spiel zum Aufwärmen` (an
+unplugged warm-up game for the concept), `🧪 Forscher-Aufgabe` (click a single block to explore it),
+and `### Klappt es nicht? 🔍` (troubleshooting for the likely mistakes).
+
+Block notation in lessons: `( )` number/text field, `[ ]` dropdown/colour field, `< >` hexagonal
+boolean slot. Decimal numbers are written with a point (`0.5`), as typed in mBlock.
 
 ## mBlock / mBot technical notes
 
@@ -72,17 +97,40 @@ Each lesson file follows the same skeleton (keeps lessons predictable for a chil
   when Upload is nicer.
 - **Target hardware:** classic mBot (mCore). Onboard: 2 RGB LEDs, buzzer, button, light sensor, IR.
   Add-ons in the standard kit: ultrasonic sensor (usually port 3) and line follower (usually port 2).
-  Lessons 4–5 need the ultrasonic sensor.
-- **German block vocabulary used in lessons** (mBlock 5 device = mBot): categories *Ereignisse,
-  Aktion, Licht & Ton, Sensoren, Steuerung, Operatoren, Variablen*. Common blocks: `wenn mBot startet`,
-  `fahre (vorwärts) mit Tempo ()% für () Sek.`, `anhalten`, `alle eingebauten LEDs leuchten in Farbe ()`,
-  `spiele die Note () für () Schläge`, `warte () Sekunden`, `wiederhole () mal`, `wiederhole fortlaufend`,
-  `falls < > dann [sonst]`, `Ultraschallsensor Anschluss(3) Entfernung (cm)`.
+  Lessons 4–5 and many later ones need the ultrasonic sensor; lesson 13 needs the line follower;
+  lesson 14 the IR remote that ships with the kit.
+- **German block labels — use the exact mBlock wording.** mBlock overrides Scratch's built-in German
+  translations with its own, so labels differ from Scratch (e.g. `wenn < >, dann`, *not* `falls`;
+  `wiederhole (10)`, *not* `wiederhole … mal`; `gebe … aus`, *not* `sage`). The source of truth is
+  mBlock's translation CDN: `https://res-cdn.makeblock.com/i18n-upload/mblock/web/de/<file>.json`
+  (`mcore.json` for mBot blocks, `mblock.json` for Scratch core blocks and IDE UI; compare with the
+  same path under `/en/`). Check there before adding a block name to a lesson.
+- **mBot palette categories (German):** *Zeigen* (LEDs, Töne), *Aktion* (Motoren), *Fühlen*
+  (Sensoren, Stoppuhr), *Ereignisse*, *Steuerung*, *Operatoren*, *Variablen*, *Meine Blöcke*.
+  *Aussehen* only holds LED-panel blocks (add-on hardware, not in the standard kit — don't use).
+- **Verified mBot block labels:** `wenn mBot (mCore) startet`, `Wenn onboard-Taste [gedrückt]`,
+  `LED [alle] in Farbe [ ] einschalten`, `LED [alle] in Farbe [ ] für (1) Sekunden einschalten`,
+  `Einschalten [alle] Licht mit Farbe Rot (255) Grün (0) Blau (0)`,
+  `spiele Note [C4] für (0.25) Schläge`, `Spiele Ton in Frequenz (700) Hz für (1) Sek`,
+  `mit (50)% Leistung für (1) Sekunden vorwärts fahren`, `Rückwärts fahren mit (50)% Leistung für (1) Sek`,
+  `nach links drehen mit (50)% Leistung für (1) Sek.`, `nach rechts drehen mit (50)% Leistung für (1) sek`,
+  `[fahre vorwärts] mit (50) % Leistung`, `linkes Rad dreht mit (50)% der Leistung, rechtes Rad mit (50) %`,
+  `stoppe Bewegung`, `ultrasonic sensor [port3] distance(cm)` (untranslated in German!),
+  `Licht-Sensor [on-board] Lichtstärke`, `Linien-Verfolgungs-Sensor [port2] gebe Wert`,
+  `Ist Linien-Verfolgungs-Sensor [port2] [linke Seite] auf [schwarz] gesetzt?`,
+  `wenn OnBoard Taste [gedrückt]?` (a boolean, despite starting with "wenn"),
+  `[A] der IR-Fernbedienung gedrückt?`, `IR-Nachricht [ ] senden`, `empfangene IR-Nachricht`,
+  `Stoppuhr`, `setze Stoppuhr zurück`.
+- **Live vs. Upload limits** (from mBlock's Arduino code generator): in Upload mode only the
+  `wenn mBot (mCore) startet` hat works (no green flag / key hats), and **list blocks are not
+  supported**. Variable monitors on the stage only exist in Live. IR-remote blocks are only reliable in
+  Upload. After an upload, Live mode needs the "Online Firmware" re-flashed (documented in
+  `00-vorbereitung.md#zurück-zum-live-modus`). The web IDE needs the **mLink 2** helper to connect.
 
 ### `.mblock` example files (`beispiele/`)
 
 - A `.mblock` file is a ZIP archive of a Scratch 3.0 `project.json` (identical structure to `.sb3`)
-  plus assets. Import via **Datei → Vom Computer öffnen** in the IDE.
+  plus assets. Import via **Datei → Datei vom Computer öffnen** in the IDE.
 - The mBot hardware blocks are a **device extension**; their exact opcodes (`mbot_...`) are **not
   published anywhere** and only appear inside real exported projects. **Do not hand-author `.mblock`
   files from guessed opcodes** — mBlock will render unknown opcodes as broken/obsolete blocks, which is

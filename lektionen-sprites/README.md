@@ -22,8 +22,8 @@ Jede dauert etwa **30 bis 60 Minuten**.
 | 1 | [Erste Schritte](lektion-01-erste-schritte.md) | Befehle nacheinander + Start-Ereignis | Sagt Hallo und miaut |
 | 2 | [Die Figur bewegt sich](lektion-02-die-figur-bewegt-sich.md) | Bewegung: gehen, drehen, springen | Läuft ein Viereck |
 | 3 | [Immer wieder!](lektion-03-wiederholungen.md) | Schleifen (Wiederholungen) | Läuft im Kreis und bewegt die Beine |
-| 4 | [Die Figur fühlt](lektion-04-fuehlen-und-bedingungen.md) | Fühlen + „falls … dann“ | Reagiert auf deine Tasten |
-| 5 | [Katz und Maus](lektion-05-katz-und-maus.md) | „falls … sonst“ + Schleife zusammen | Jagt den Mauszeiger |
+| 4 | [Die Figur fühlt](lektion-04-fuehlen-und-bedingungen.md) | Fühlen + „wenn … dann“ | Reagiert auf deine Tasten |
+| 5 | [Katz und Maus](lektion-05-katz-und-maus.md) | „wenn … sonst“ + Schleife zusammen | Jagt den Mauszeiger |
 
 ## Zwei kleine Regeln
 

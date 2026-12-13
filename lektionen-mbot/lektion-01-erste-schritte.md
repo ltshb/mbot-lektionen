@@ -88,8 +88,8 @@ wenn mBot (mCore) startet
 
 ## Probier es aus!
 
-Achte darauf, dass oben beim mBot **Live** eingestellt ist und dein mBot
-**verbunden** ist. Klicke jetzt mit der Maus **auf den Hut-Block**
+Achte darauf, dass unten links im Geräte-Bereich **Live** eingestellt ist und
+dein mBot **verbunden** ist. Klicke jetzt mit der Maus **auf den Hut-Block**
 **„wenn mBot (mCore) startet“**. Ein Klick auf ein Programm startet es.
 
 Dein mBot leuchtet zuerst **rot**, dann nach einer Sekunde **grün** und macht
@@ -97,7 +97,7 @@ Dein mBot leuchtet zuerst **rot**, dann nach einer Sekunde **grün** und macht
 
 ### Klappt es nicht? 🔍
 
-- **Nichts passiert?** Steht oben „verbunden“? Ist der mBot eingeschaltet?
+- **Nichts passiert?** Hat mBlock „Gerät verbunden“ gemeldet? Ist der mBot eingeschaltet?
   Schau noch mal in die [Vorbereitung](00-vorbereitung.md).
 - **Nur ein Teil passiert?** Dann ist ein Block nicht eingerastet. Zieh alle
   Blöcke noch einmal dicht unter den Hut, bis sie zusammenkleben.

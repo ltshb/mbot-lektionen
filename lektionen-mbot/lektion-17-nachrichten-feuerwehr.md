@@ -73,7 +73,7 @@ LÖSCH-Programm (wenn ich "Löschen" empfange):
 2. Klicke auf **[Nachricht1]** → wähle **„Neue Nachricht“** → schreib
    **Blaulicht** → **„OK“**.
 3. Darunter:
-   - **Steuerung** → **„wiederhole (10)“**
+   - **Steuerung** → **„wiederhole (7)“**
    - in die Schleife: **Zeigen** → **„LED [alle] in Farbe [blau] einschalten“**
    - **Steuerung** → **„warte (0.25) Sekunde(n)“**
    - **Zeigen** → **„Einschalten [alle] Licht mit Farbe Rot (0) Grün (0) Blau
@@ -126,7 +126,7 @@ wenn [grüne Flagge] geklickt wird
   stoppe Bewegung
 
 wenn ich [Blaulicht] empfange
-  wiederhole (10)
+  wiederhole (7)
     LED [alle] in Farbe [blau] einschalten
     warte (0.25) Sekunde(n)
     Einschalten [alle] Licht mit Farbe Rot (0) Grün (0) Blau (0)

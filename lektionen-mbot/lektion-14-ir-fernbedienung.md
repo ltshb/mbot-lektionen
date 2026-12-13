@@ -163,7 +163,10 @@ dass **A** tanzt statt hupt? Dann programmier es einfach!
 
 - **Gangschaltung:** Leg eine Variable **Tempo** an. Die Zahlentasten schalten
   den Gang: **1** → setze Tempo auf **30**, **2** → **60**, **3** → **100**.
-  Setz in alle Fahr-Blöcke die Variable **(Tempo)** statt der 50. 🏎️
+  Setz in alle Fahr-Blöcke die Variable **(Tempo)** statt der 50. Wichtig:
+  Leg direkt unter **„wenn mBot (mCore) startet“**, noch **vor** der Schleife,
+  den Block **„setze [Tempo] auf (50)“**. Sonst ist Tempo am Anfang **0** und
+  der mBot fährt keinen Millimeter. 🏎️
 - **Tanz-Taste:** Lass die Taste **D** einen kleinen Tanz auslösen: links,
   rechts, links, rechts – mit buntem Licht.
 - **Nur fahren, solange ich drücke:** Bau alle Fahr-Fragen mit

@@ -158,9 +158,12 @@ einen Block wie du gerade.
   **Operatoren**): Bei **1** dreht er nach links, **sonst** nach rechts.
 - **Zufalls-Disco:** Baue eine **„wiederhole fortlaufend“**-Schleife, in der
   der mBot alle **0.3** Sekunden eine neue Zufallsfarbe bekommt. 🪩
-- **Zufalls-Musik:** Lass den mBot **„Spiele Ton in Frequenz (zufällige Zahl
-  zwischen 200 und 1000) Hz für (0.2) Sek“** zehnmal hintereinander spielen.
-  Klingt das wie ein Roboter, der spricht? 🤖
+- **Zufalls-Melodie:** Baue eine **„wiederhole (10)“**-Schleife. Darin würfelt
+  der mBot mit **„zufällige Zahl zwischen (1) und (3)“** und spielt je nach
+  Zahl eine andere Note: bei **1** **„spiele Note [C4] für (0.25) Schläge“**,
+  bei **2** **E4**, bei **3** **G4**. Tipp: Drei **„wenn < >, dann“**-Blöcke
+  mit **„( ) = ( )“** aus **Operatoren**. Klingt das wie ein Roboter, der
+  singt? 🤖
 
 ## Dein Abzeichen 🏅
 

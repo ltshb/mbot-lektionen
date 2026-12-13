@@ -124,7 +124,7 @@ Zum Stoppen oben auf **Stopp** ⏹️ klicken.
 
 Wenn dein Programm gut läuft, mach es zum echten freien Roboter:
 
-1. Stelle oben beim mBot von **Live** auf **Hochladen** um.
+1. Stelle unten links im Geräte-Bereich von **Live** auf **Hochladen** um.
 2. Klicke auf **„Hochladen“** und warte, bis es fertig ist.
 3. Zieh das **USB-Kabel ab** und schalte den mBot einmal **aus und wieder an**.
    Der mBot fährt jetzt **ganz ohne Computer** los – du kannst ihn frei durch

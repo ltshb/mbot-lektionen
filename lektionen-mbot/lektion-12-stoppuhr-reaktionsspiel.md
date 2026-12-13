@@ -162,7 +162,7 @@ Siehst du, wie die Ideen jetzt zusammenpassen wie Puzzleteile? 🧩
   Baue direkt **vor** dem grünen Licht eine Kontrolle ein:
   **wenn** die Entfernung **kleiner als 10** ist, **dann** leuchte **rot**,
   spiele einen **tiefen** Ton (**C3**) und beende alles mit dem Block
-  **„stopp [alle]“** aus **Steuerung**. Der Block **„stopp [alle]“** hält
+  **„stopp [alle / alles]“** aus **Steuerung**. Der Block **„stopp [alle / alles]“** hält
   sofort **alle** Programme an – wie die rote Stopp-Taste, nur von innen.
 - **Rekord-Halter:** Leg eine zweite Variable **Rekord** an. Setz sie **einmal**
   auf **9999**. Nach jeder Runde: **wenn** Reaktionszeit **kleiner als** Rekord

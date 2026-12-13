@@ -38,9 +38,6 @@ Kategorie **Steuerung**:
 - **„wiederhole fortlaufend“** – wiederholt **für immer**, bis du das Programm
   stoppst.
 
-> 💡 Je nach mBlock-Version steht auf dem Block **„wiederhole (10)“** oder
-> **„wiederhole (10) mal“**. Das ist derselbe Block.
-
 Beide Schleifen sehen aus wie ein **C** oder eine **Klammer**: Sie haben ein
 **Maul**, in das du andere Blöcke hineinsteckst. Alles im Maul wird wiederholt.
 

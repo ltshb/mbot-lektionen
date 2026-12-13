@@ -67,13 +67,13 @@ hast, was er macht.
 | Block | Was er macht | Lektion |
 |-------|--------------|---------|
 | „warte (1) Sekunde(n)“ | wartet eine Zeit lang | [L1](lektion-01-erste-schritte.md) |
-| „wiederhole (10)“ | wiederholt die Blöcke im Maul so oft wie angegeben (manchmal steht dort „wiederhole (10) mal“) | [L3](lektion-03-wiederholungen.md) |
+| „wiederhole (10)“ | wiederholt die Blöcke im Maul so oft wie angegeben | [L3](lektion-03-wiederholungen.md) |
 | „wiederhole fortlaufend“ | wiederholt für immer | [L3](lektion-03-wiederholungen.md) |
 | „wenn < >, dann“ | macht etwas nur, wenn die Antwort Ja ist | [L4](lektion-04-sensoren-und-bedingungen.md) |
 | „wenn < >, dann … sonst“ | bei Ja das obere Maul, bei Nein das untere | [L5](lektion-05-selbststaendig-fahren.md) |
 | „warte bis < >“ | wartet, bis die Antwort Ja ist | [L11](lektion-11-warten-bis-startknopf-rennen.md) |
 | „wiederhole bis < >“ | wiederholt, bis die Antwort Ja ist – dann geht es weiter | [L11](lektion-11-warten-bis-startknopf-rennen.md) |
-| „stopp [alle]“ | hält Programme an | [L12](lektion-12-stoppuhr-reaktionsspiel.md) |
+| „stopp [alle / alles]“ | hält Programme an | [L12](lektion-12-stoppuhr-reaktionsspiel.md) |
 
 ## Operatoren – Rechnen, Vergleichen, Zufall 🧮
 

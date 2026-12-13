@@ -26,9 +26,7 @@ einfach *„und jetzt noch dreimal von vorn!“*.
 
 Es gibt zwei nützliche Schleifen:
 
-- **„wiederhole ( )“** – wiederholt genau so oft, wie du sagst. (Je nach
-  mBlock-Version steht dort auch **„wiederhole ( ) mal“** – das ist derselbe
-  Block.)
+- **„wiederhole ( )“** – wiederholt genau so oft, wie du sagst.
 - **„wiederhole fortlaufend“** – wiederholt **für immer**, bis du auf Stopp
   drückst.
 

@@ -168,9 +168,11 @@ dein Theremin!
   **Rot** die Rechnung **Entfernung · 6** und bei Blau **0**. Je weiter die
   Hand, desto röter!
 - **Sanft bremsen:** Bau einen mBot, der zur Wand fährt und **immer langsamer**
-  wird, je näher er kommt. Tipp: **„[fahre vorwärts] mit (Entfernung / 2) %
-  Leistung“** – und wenn die Entfernung **kleiner als 10** ist,
-  **„stoppe Bewegung“**.
+  wird, je näher er kommt. Tipp: **„[fahre vorwärts] mit ((Entfernung / 2) +
+  30) % Leistung“** – und wenn die Entfernung **kleiner als 10** ist,
+  **„stoppe Bewegung“**. Warum **+ 30**? Unter etwa 30 % Leistung bleibt der
+  mBot stehen (das kennst du aus Lektion 7). So rollt er immer noch, auch kurz
+  vor der Wand.
 
 ## Dein Abzeichen 🏅
 

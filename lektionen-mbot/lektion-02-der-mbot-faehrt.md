@@ -111,9 +111,11 @@ Dein mBot fährt jetzt ein Viereck ab und bleibt am Ende stehen! 🟦
 - **Der mBot dreht sich zu viel oder zu wenig?** Das ist normal! Jeder mBot ist
   ein bisschen anders, und auf Teppich dreht er sich anders als auf Fliesen.
   Ändere die **0.5** in **0.4** oder **0.6**, bis die Ecken schön werden.
-- **Der mBot fährt rückwärts statt vorwärts?** Dann sind vielleicht die
-  Motor-Kabel vertauscht. Lass das einmal von jemandem prüfen, der den mBot
-  zusammengebaut hat.
+- **Der mBot fährt rückwärts statt vorwärts?** Dann sind vielleicht die beiden
+  Motor-Stecker vertauscht. Schalte den mBot **aus**. Auf der Platine stecken
+  zwei Motor-Kabel in den Buchsen **M1** und **M2**. Zieh beide vorsichtig
+  heraus und steck sie **andersherum** wieder ein: das Kabel von M1 in M2 und
+  das von M2 in M1. Schalte den mBot wieder an und probiere es noch einmal.
 - **Die Räder drehen sich in der Luft?** Der mBot muss auf dem Boden stehen. 😉
 
 ## Was ist passiert?

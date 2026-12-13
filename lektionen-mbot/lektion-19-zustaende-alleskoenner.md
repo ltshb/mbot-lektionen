@@ -104,7 +104,8 @@ Leg mit **Meine Blöcke** → **„Neuer Block“** vier eigene Blöcke an:
    - **Steuerung** → **„wenn < >, dann … sonst“** mit der Frage
      **„(ultrasonic sensor [port3] distance(cm)) < (20)“**
    - **dann:** **„LED [alle] in Farbe [rot] einschalten“** und **„spiele Note
-     [C5] für (0.25) Schläge“**
+     [C3] für (0.25) Schläge“** – ein **tiefer** Ton, damit du ihn nicht mit
+     den hohen Modus-Piepsern verwechselst
    - **sonst:** **„LED [alle] in Farbe [grün] einschalten“**
 
 > 🧪 **Zwischentest:** Klicke im **Live**-Modus nacheinander auf die vier
@@ -162,7 +163,7 @@ definiere Wächter
   stoppe Bewegung
   wenn < (ultrasonic sensor [port3] distance(cm)) < (20) >, dann
     LED [alle] in Farbe [rot] einschalten
-    spiele Note [C5] für (0.25) Schläge
+    spiele Note [C3] für (0.25) Schläge
   sonst
     LED [alle] in Farbe [grün] einschalten
 

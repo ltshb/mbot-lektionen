@@ -89,7 +89,16 @@ Jetzt bauen wir etwas, das **für immer** läuft: eine Blink-Disco.
    - **Zeigen** → **„LED [alle] in Farbe [blau] einschalten“**
    - **Steuerung** → **„warte (0.3) Sekunde(n)“**
 
+## Dein fertiges Programm
+
+Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme nebeneinander:
+
 ```
+wenn mBot (mCore) startet
+  wiederhole (4)
+    mit (50)% Leistung für (1) Sekunden vorwärts fahren
+    nach rechts drehen mit (50)% Leistung für (0.5) sek
+
 wenn mBot (mCore) startet
   wiederhole fortlaufend
     LED [alle] in Farbe [rot] einschalten
@@ -98,8 +107,11 @@ wenn mBot (mCore) startet
     warte (0.3) Sekunde(n)
 ```
 
-Klicke auf diesen Hut-Block. Dein mBot blinkt jetzt **rot–blau–rot–blau …**
-ohne Ende. 🔴🔵
+## Probier es aus!
+
+Stelle im Geräte-Bereich **Live** ein und achte darauf, dass dein mBot
+**verbunden** ist. Klicke dann auf den Hut-Block **über der Disco-Schleife**.
+Dein mBot blinkt jetzt **rot–blau–rot–blau …** ohne Ende. 🔴🔵
 
 > **Wie stoppe ich das wieder?** Klicke über der Bühne (dem Bild oben rechts)
 > auf das rote **Stopp-Zeichen** ⏹️. Bei einer „fortlaufend“-Schleife hört der

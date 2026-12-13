@@ -149,10 +149,6 @@ einen Block wie du gerade.
 
 ## Kleine Herausforderung 🌟
 
-- **Ohne Kabelsalat:** Ändere den Hut auf **„wenn mBot (mCore) startet“** und
-  lade das Programm mit **Hochladen** auf den mBot. Dann dreht er sich ganz
-  ohne Kabel bei jedem Einschalten. (Danach musst du für Live die Firmware
-  erneuern – siehe [Vorbereitung](00-vorbereitung.md#zurück-zum-live-modus).)
 - **Mal links, mal rechts:** Würfle mit **„zufällige Zahl zwischen (1) und
   (2)“**. Baue mit **„wenn < >, dann … sonst“** und **„( ) = (50)“** (aus
   **Operatoren**): Bei **1** dreht er nach links, **sonst** nach rechts.

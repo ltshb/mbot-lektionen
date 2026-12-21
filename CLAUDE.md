@@ -55,7 +55,7 @@ Keep it in sync when adding or changing lessons.
 Sprite track (`lektionen-sprites/`): lessons 1–5 mirror mBot concepts 1–5. Lessons 6–10 build one
 football game (Fußballspiel) step by step, each adding one concept to the same project:
 
-6. Mehrere Figuren, jede mit eigenem Programm → Spieler schießt Ball
+6. Mehrere Figuren, jede mit eigenem Programm → Spieler dribbelt Ball
 7. Koordinaten (`gehe zu x: y:`, `ändere x/y um`) → Tor, Anstoßpunkt
 8. Variablen → Anzeigetafel `Tore`
 9. Zufall (`gleite …` + `zufällige Zahl zwischen`) → Torwart

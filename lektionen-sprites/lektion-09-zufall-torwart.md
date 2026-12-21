@@ -8,8 +8,8 @@ Heute lernst du den **Zufall** kennen. Mit Zufall kann der Computer eine Zahl
 **selbst auswählen** – und vorher weiß niemand, welche es wird. Nicht einmal
 du!
 
-Damit baust du einen **Torwart**, der im Tor hin und her springt. Weil er sich
-zufällig bewegt, weißt du nie, wo er gleich ist. So wird dein Spiel richtig
+Damit baust du einen **Torwart**, der vor dem Tor auf und ab gleitet. Weil er
+sich zufällig bewegt, weißt du nie, wo er gleich ist. So wird dein Spiel richtig
 spannend! ⚽🧤
 
 ## Was du brauchst

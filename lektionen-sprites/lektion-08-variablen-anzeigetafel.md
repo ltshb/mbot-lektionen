@@ -22,7 +22,7 @@ Damit baust du eine **Anzeigetafel**: Bei jedem Tor zählt sie eins dazu. ⚽ �
 > darauf: **Tore**. Das ist das **Namensschild**. Leg einen Zettel mit einer
 > **0** hinein.
 >
-> Jetzt spielt jemand mit einem Papierball auf einen Papierkorb. Bei jedem
+> Jetzt wirft jemand einen Papierball in einen Papierkorb. Bei jedem
 > Treffer holst du den Zettel heraus, rechnest **+1** und legst einen neuen
 > Zettel mit der neuen Zahl hinein. Am Ende weißt du genau, wie viele Tore es
 > waren – ohne mitzuzählen!

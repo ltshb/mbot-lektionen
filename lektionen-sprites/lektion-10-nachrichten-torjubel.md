@@ -22,8 +22,8 @@ und läuft zurück, der Torwart ist **traurig**. Damit ist dein Fußballspiel
 > **Schiedsrichter**. Alle anderen bekommen ein geheimes Kommando, was sie tun
 > sollen, wenn sie ein bestimmtes Wort hören. Zum Beispiel:
 >
-> - Bei **„Tor!“** → Arme hochreißen und jubeln.
-> - Bei **„Tor!“** → hinsetzen und traurig gucken.
+> - **Spieler:** Bei **„Tor!“** → Arme hochreißen und jubeln.
+> - **Torwart:** Bei **„Tor!“** → hinsetzen und traurig gucken.
 >
 > Der Schiedsrichter ruft nur **ein Wort**: „Tor!“ Und jeder macht **seine
 > eigene** Sache. Der Schiedsrichter muss gar nicht wissen, was die anderen
@@ -36,8 +36,8 @@ In mBlock geht das mit zwei Blöcken aus **Ereignisse**:
 | **„sende [Tor] an alle“** | ruft die Nachricht **Tor** laut über das ganze Spielfeld |
 | **„wenn ich [Tor] empfange“** | ein Hut: Das Programm darunter startet, sobald jemand **Tor** ruft |
 
-Bis jetzt hat jede Figur nur auf **sich selbst** geschaut. Mit Nachrichten
-können sie sich **absprechen**.
+Bis jetzt hat jede Figur nur **selbst nachgeschaut**, ob sie etwas berührt.
+Mit Nachrichten können Figuren sich gegenseitig **Bescheid sagen**.
 
 ## Schritt für Schritt
 
@@ -100,8 +100,8 @@ wenn ich [Tor] empfange
 
 ## Probier es aus!
 
-Klicke auf die grüne **Fahne** 🏁 und dribble den Ball ins Tor! In dem Moment, in dem der
-Ball das Tor berührt, passiert alles gleichzeitig:
+Klicke auf die grüne **Fahne** 🏁 und dribble den Ball ins Tor! In dem Moment,
+in dem der Ball das Tor berührt, passiert alles gleichzeitig:
 
 - Die Anzeigetafel zählt **+1**.
 - Der Ball springt zum Anstoßpunkt.
@@ -149,11 +149,14 @@ auch einen „wenn ich [Tor] empfange“-Hut.
   - **„setze Stoppuhr zurück“** (Fühlen)
   - **„warte bis < >“** (Steuerung) mit **„( ) > (50)“** (Operatoren). Links
     kommt der runde Block **(Stoppuhr)** aus **Fühlen** hinein, rechts **60**.
-  - **„sende [Abpfiff] an alle“** (eine neue Nachricht!)
+  - **„sende [Abpfiff] an alle und warte“** (Ereignisse, mit einer neuen
+    Nachricht **Abpfiff**). „und warte“ heißt: Der Ball wartet, bis alle mit
+    ihrer Reaktion fertig sind.
+  - **„stopp [alle / alles]“** (Steuerung) – das Spiel ist aus.
 
-  Welche Figur soll dann was tun? Vielleicht sagt der Spieler: *„Endstand:“*
-  und die Anzahl der Tore. Und zum Schluss stoppt **„stopp [alle / alles]“**
-  aus **Steuerung** das ganze Spiel.
+  Welche Figur soll beim Abpfiff was tun? Vielleicht sagt der Spieler für 2
+  Sekunden die Anzahl der Tore. (Tipp: der runde Block **(Tore)** im
+  „gebe“-Block, wie in Lektion 8.)
 
 ## Dein Abzeichen 🏅
 

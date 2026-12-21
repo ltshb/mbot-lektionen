@@ -44,7 +44,7 @@ können sie sich **absprechen**.
 ### Teil 1: Der Ball ruft „Tor!“
 
 1. Klicke auf den **Ball** und suche sein Programm mit **„berührt [Tor]?“**.
-2. Nimm den Block **„gebe (Tor!) für (1) Sekunden aus“** heraus und wirf ihn
+2. Nimm den Block **„gebe (Tore) für (1) Sekunden aus“** heraus und wirf ihn
    weg (nach links auf die Blockpalette). Jubeln macht ab jetzt der Spieler!
 3. Kategorie **Ereignisse** → Ziehe **„sende [Nachricht1] an alle“** in das
    „dann“, direkt **unter** „ändere [Tore] um (1)“.
@@ -99,7 +99,7 @@ wenn ich [Tor] empfange
 
 ## Probier es aus!
 
-Klicke auf die grüne **Fahne** 🏁 und schieß ein Tor! In dem Moment, in dem der
+Klicke auf die grüne **Fahne** 🏁 und dribble den Ball ins Tor! In dem Moment, in dem der
 Ball das Tor berührt, passiert alles gleichzeitig:
 
 - Die Anzeigetafel zählt **+1**.
@@ -118,8 +118,8 @@ Zeig es deiner Familie oder deinen Freunden. Wer schafft die meisten Tore?
 - **Nur der Spieler jubelt, der Torwart nicht?** Hast du den „wenn ich [Tor]
   empfange“-Hut auch wirklich beim **Torwart** gebaut? Klicke ihn an und schau
   nach.
-- **Der Ball ruft immer noch „Tor!“?** Dann hast du den alten „gebe“-Block noch
-  nicht weggeworfen. Das ist aber nicht schlimm – nur doppelt gefreut. 😄
+- **Der Ball sagt immer noch den Spielstand?** Dann hast du den alten
+  „gebe“-Block noch nicht weggeworfen. Das ist aber nicht schlimm. 😄
 
 ## Was ist passiert?
 

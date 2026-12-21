@@ -10,7 +10,8 @@ Heute lernst du: Ein Projekt kann **mehrere Figuren** haben. **Jede Figur hat
 ihr eigenes Programm** – und alle Programme laufen **gleichzeitig**.
 
 Am Ende steuerst du einen **Spieler** mit den Pfeiltasten, und wenn er den
-**Ball** berührt, rollt der Ball davon.
+**Ball** berührt, hüpft der Ball ein Stück weiter. So kann dein Spieler
+**dribbeln**!
 
 ## Was du brauchst
 
@@ -23,7 +24,7 @@ Am Ende steuerst du einen **Spieler** mit den Pfeiltasten, und wenn er den
 > die andere der **Ball**. Jede bekommt einen eigenen Zettel mit ihrer Regel:
 >
 > - Zettel **Spieler**: *„Geh dahin, wo dein Trainer hinzeigt.“*
-> - Zettel **Ball**: *„Immer wenn der Spieler dich berührt, mach 5 Schritte
+> - Zettel **Ball**: *„Immer wenn der Spieler dich berührt, mach 3 Schritte
 >   von ihm weg.“*
 >
 > Jetzt spielt los! Jeder schaut **nur auf seinen eigenen Zettel** – und
@@ -88,14 +89,15 @@ weg! Es gehört nur zur anderen Figur.
 14. Kategorie **Steuerung** → **„wenn < >, dann“** in die Schleife. In die Lücke
     kommt **„berührt [Mauszeiger]?“** aus **Fühlen**. Klicke auf das Feld und
     wähle **Spieler**.
-15. Jetzt kommt der **Schuss**! In die Öffnung von „dann“ steckst du
-    nacheinander:
-    - **„zeige auf [Spieler]“** (Bewegung) – der Ball schaut zum Spieler …
-    - **„drehe ↻ um (180) Grad“** (Bewegung) – … und dreht sich um. Jetzt
-      schaut er **weg** vom Spieler.
-    - **„wiederhole (10)“** (Steuerung), und darin **„gehe (10) Schritte“** und
-      **„pralle vom Rand ab“** (beide Bewegung). So rollt der Ball ein Stück
-      und prallt an der Bande ab.
+15. Jetzt bringst du dem Ball das **Wegspringen** bei. In die Öffnung von
+    „dann“ steckst du nacheinander vier Blöcke aus **Bewegung**:
+    - **„zeige auf [Spieler]“** – der Ball schaut zum Spieler …
+    - **„drehe ↻ um (180) Grad“** – … und dreht sich um. Jetzt schaut er
+      **weg** vom Spieler. (180 Grad ist eine halbe Drehung, das kennst du aus
+      Lektion 2.)
+    - **„gehe (30) Schritte“** – der Ball hüpft ein Stück weg.
+    - **„pralle vom Rand ab“** – ein neuer Block: Kommt der Ball an den Rand
+      der Bühne, prallt er ab wie an einer Bande.
 
 ## Dein fertiges Programm
 
@@ -121,16 +123,16 @@ wenn [grüne Flagge] geklickt wird
     wenn <berührt [Spieler]?>, dann
       zeige auf [Spieler]
       drehe ↻ um (180) Grad
-      wiederhole (10)
-        gehe (10) Schritte
-        pralle vom Rand ab
+      gehe (30) Schritte
+      pralle vom Rand ab
 ```
 
 ## Probier es aus!
 
 Klicke auf die grüne **Fahne** 🏁. Der Spieler steht links, der Ball in der
-Mitte. Halte **Pfeil nach rechts** gedrückt: Der Spieler läuft zum Ball – und
-**schießt** ihn weg! ⚽💨 Lauf hinterher und schieß noch einmal.
+Mitte. Halte **Pfeil nach rechts** gedrückt: Der Spieler läuft zum Ball und
+schiebt ihn vor sich her – er **dribbelt**! ⚽💨 Lauf bis zum Rand: Dort prallt
+der Ball ab.
 
 Zum Beenden: roter **Stopp** ⏹️.
 
@@ -160,10 +162,16 @@ eigenes kleines Programm.
 
 ## Kleine Herausforderung 🌟
 
-- **Fester schießen:** Ändere im Ball die **10** bei **„wiederhole (10)“** auf
-  **20**. Was passiert?
-- **Torjubel-Klang:** Lass den Ball beim Schuss einen Klang spielen. (Tipp:
+- **Weiter oder kürzer:** Ändere im Ball die **30** auf **10** oder auf
+  **80**. Wie fühlt sich das Dribbeln jetzt an?
+- **Ein Klang:** Lass den Ball bei jeder Berührung einen Klang spielen. (Tipp:
   **„spiele ( )“** aus **Klang**.)
+- **Für Profis – ein echter Schuss:** Statt zu hüpfen, soll der Ball **rollen**.
+  Ersetze **„gehe (30) Schritte“** und **„pralle vom Rand ab“** durch
+  **„wiederhole (10)“** aus **Steuerung**, und steck beide Blöcke **in** diese
+  Schleife, mit **10** statt 30 Schritten. Jetzt läuft der Ball in 10 kleinen
+  Schritten davon. Willst du es behalten? Dann denk daran: Die Programme in den
+  nächsten Lektionen zeigen die einfache Version.
 
 ## Dein Abzeichen 🏅
 

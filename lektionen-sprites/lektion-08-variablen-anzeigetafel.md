@@ -65,15 +65,19 @@ das Häkchen **an**.
 
 Alle Schritte machst du beim **Ball**.
 
-1. Suche das **erste** Programm des Balls (das mit dem Schuss). Steck
+1. Suche das **erste** Programm des Balls (das mit dem Dribbeln). Steck
    **„setze [Tore] auf (0)“** aus **Variablen** direkt unter den grünen
    Fahnen-Hut, also noch **vor** die Schleife. So beginnt jedes Spiel bei 0.
    (Steht im Block ein anderer Name? Klicke auf das Feld und wähle **Tore**.)
 2. Suche das **zweite** Programm des Balls (das mit **„berührt [Tor]?“**).
    Steck **„ändere [Tore] um (1)“** ganz oben in die Öffnung von „dann“, noch
    **vor** „gebe (Tor!) für (1) Sekunden aus“.
+3. Jetzt soll der Ball den **Spielstand** verkünden. Ziehe den runden Block
+   **„(Tore)“** aus **Variablen** genau auf das Wort **Tor!** im „gebe“-Block.
+   Lass los, wenn das Feld weiß aufleuchtet. Jetzt steht dort **(Tore)** statt
+   „Tor!“.
 
-Das war's schon! Zwei Blöcke – und dein Spiel hat eine Anzeigetafel.
+Das war's schon! Drei Blöcke – und dein Spiel hat eine Anzeigetafel.
 
 ## Dein fertiges Programm
 
@@ -89,22 +93,22 @@ wenn [grüne Flagge] geklickt wird
     wenn <berührt [Spieler]?>, dann
       zeige auf [Spieler]
       drehe ↻ um (180) Grad
-      wiederhole (10)
-        gehe (10) Schritte
-        pralle vom Rand ab
+      gehe (30) Schritte
+      pralle vom Rand ab
 
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
     wenn <berührt [Tor]?>, dann
       ändere [Tore] um (1)
-      gebe (Tor!) für (1) Sekunden aus
+      gebe (Tore) für (1) Sekunden aus
       gehe zu x: (0) y: (0)
 ```
 
 ## Probier es aus!
 
 Klicke auf die grüne **Fahne** 🏁. Oben links auf der Bühne steht **Tore 0**.
-Schieß den Ball ins Tor – die Anzeige springt auf **1**! Noch ein Tor: **2**! 🎉
+Dribble den Ball ins Tor – die Anzeige springt auf **1**, und der Ball ruft
+**„1“**! Noch ein Tor: **2**! 🎉
 
 Klickst du wieder auf die grüne Fahne, geht es von vorne los: **Tore 0**.
 
@@ -116,12 +120,16 @@ Klickst du wieder auf die grüne Fahne, geht es von vorne los: **Tore 0**.
   um (1)“ **außerhalb** des „wenn“. Es muss **in** der Öffnung von „dann“
   stehen.
 - **Die Zahl wird nie wieder 0?** Fehlt **„setze [Tore] auf (0)“** am Anfang?
+- **Der Ball sagt „Tore“ statt einer Zahl?** Dann hast du das Wort **Tore**
+  eingetippt. Du musst den **runden Block** aus **Variablen** hineinziehen.
 
 ## Was ist passiert?
 
 Die Variable **Tore** ist wie die Schachtel aus dem Aufwärm-Spiel. Am Anfang
 legt **„setze [Tore] auf (0)“** eine 0 hinein. Bei jedem Tor nimmt **„ändere
-[Tore] um (1)“** die Zahl heraus, rechnet **+1** und legt sie zurück.
+[Tore] um (1)“** die Zahl heraus, rechnet **+1** und legt sie zurück. Und
+der runde Block **(Tore)** schaut in die Schachtel und sagt, was gerade
+drinliegt.
 
 Du benutzt Variablen übrigens schon dein ganzes Leben:
 
@@ -131,12 +139,12 @@ Du benutzt Variablen übrigens schon dein ganzes Leben:
 
 ## Kleine Herausforderung 🌟
 
-- **Schüsse zählen:** Lege eine zweite Variable **Schüsse** an. Sie soll bei
-  **jedem Schuss** um 1 größer werden – auch wenn er nicht ins Tor geht. (Tipp:
-  Der Schuss passiert im **ersten** Ball-Programm.)
-- **Der Ball verkündet den Spielstand:** Ziehe den runden Block **(Tore)** in
-  das weiße Feld von **„gebe (Tor!) für (1) Sekunden aus“**. Was sagt der Ball
-  jetzt?
+- **Ballkontakte zählen:** Lege eine zweite Variable **Kontakte** an. Sie soll
+  jedes Mal um 1 größer werden, wenn der Spieler den Ball berührt. (Tipp: Das
+  passiert im **ersten** Ball-Programm. Und vergiss nicht, sie am Anfang auf 0
+  zu setzen!)
+- **Anzeigetafel verstecken:** Nimm das Häkchen ☑️ vor **(Tore)** weg. Jetzt
+  verrät nur noch der Ball den Spielstand.
 
 ## Dein Abzeichen 🏅
 

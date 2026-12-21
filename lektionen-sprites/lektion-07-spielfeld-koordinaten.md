@@ -8,7 +8,7 @@ Heute lernst du, wie der Computer weiß, **wo** eine Figur auf der Bühne steht.
 Dafür gibt es zwei Zahlen: **x** und **y**. Man nennt sie **Koordinaten**.
 
 Damit kann dein Spieler in **alle vier Richtungen** laufen. Und du baust ein
-**Tor**: Trifft der Ball hinein, rollt er zurück zum **Anstoßpunkt**. 🥅
+**Tor**: Kommt der Ball hinein, springt er zurück zum **Anstoßpunkt**. 🥅
 
 ## Was du brauchst
 
@@ -81,9 +81,10 @@ weißt du, was die Zahlen bedeuten! Dazu kommen zwei neue Blöcke aus
 
 ### Teil 3: Der Ball erkennt das Tor
 
-Klicke auf den **Ball**. Sein Schuss-Programm bleibt, wie es ist. Wir bauen
-daneben ein **zweites** Programm für den Ball. Ja, das geht: Eine Figur kann
-mehrere Programme haben, und sie laufen auch gleichzeitig!
+Klicke auf den **Ball**. Sein Dribbel-Programm bleibt, wie es ist. Wir bauen
+daneben ein **zweites** Programm für den Ball. Erinnerst du dich an Lektion 6?
+Programme laufen **gleichzeitig**. Das klappt auch, wenn **eine** Figur zwei
+Programme hat.
 
 7. Ein **neuer** Block **„wenn [grüne Flagge] geklickt wird“** an eine freie
    Stelle.
@@ -128,9 +129,8 @@ wenn [grüne Flagge] geklickt wird
     wenn <berührt [Spieler]?>, dann
       zeige auf [Spieler]
       drehe ↻ um (180) Grad
-      wiederhole (10)
-        gehe (10) Schritte
-        pralle vom Rand ab
+      gehe (30) Schritte
+      pralle vom Rand ab
 
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -142,13 +142,13 @@ wenn [grüne Flagge] geklickt wird
 ## Probier es aus!
 
 Klicke auf die grüne **Fahne** 🏁. Jetzt kannst du mit allen vier Pfeiltasten
-übers Feld laufen. Lauf **hinter** den Ball (links von ihm) und schieß ihn nach
-rechts ins Tor. Der Ball ruft **„Tor!“** und springt zurück in die Mitte. ⚽🥅
+übers Feld laufen. Lauf **hinter** den Ball (links von ihm) und dribble ihn
+nach rechts ins Tor. Der Ball ruft **„Tor!“** und springt zurück in die Mitte. ⚽🥅
 
 ### Klappt es nicht? 🔍
 
-- **Der Ball fliegt am Tor vorbei?** Ziele genauer! Der Ball rollt immer **weg
-  vom Spieler**. Stell dich also genau auf die andere Seite.
+- **Der Ball hüpft am Tor vorbei?** Ziele genauer! Der Ball springt immer
+  **weg vom Spieler**. Stell dich also genau auf die andere Seite des Balls.
 - **Kein „Tor!“?** Steht im „berührt“-Block wirklich **Tor**? Und läuft das
   zweite Ball-Programm? (Es braucht seinen eigenen grünen Fahnen-Hut.)
 - **Das Tor steht nicht rechts?** Hast du beim Tor **210** bei x geschrieben
@@ -161,8 +161,9 @@ dein Spieler seine Koordinaten verändert – rechts, links, oben, unten. Mit
 **„gehe zu x: (0) y: (0)“** ist der Ball direkt zur Mitte gesprungen, ganz egal,
 wo er vorher war.
 
-Und noch etwas Neues: Der Ball hat jetzt **zwei Programme**. Eins kümmert sich
-um den Schuss, das andere passt auf das Tor auf. Beide laufen gleichzeitig.
+Der Ball hat jetzt **zwei Programme**. Eins kümmert sich ums Dribbeln, das
+andere passt auf das Tor auf. Beide laufen gleichzeitig – genau wie die
+Programme von Spieler und Ball in Lektion 6.
 
 ## Kleine Herausforderung 🌟
 

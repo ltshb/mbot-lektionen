@@ -78,16 +78,17 @@ Klicke auf den **Ball**. Er bekommt ein **drittes** Programm.
 10. Ein neuer **„wenn [grüne Flagge] geklickt wird“** an eine freie Stelle.
 11. Darunter **„wiederhole fortlaufend“**, darin **„wenn < >, dann“** mit
     **„berührt [Torwart]?“**.
-12. In die Öffnung von „dann“ kommt ein Abpraller – fast wie beim Schuss:
+12. In die Öffnung von „dann“ kommt ein Abpraller – genau wie beim Dribbeln,
+    nur vom **Torwart** weg und ein Stück weiter:
     - **„zeige auf [Torwart]“**
     - **„drehe ↻ um (180) Grad“**
-    - **„wiederhole (10)“** mit **„gehe (10) Schritte“** und **„pralle vom
-      Rand ab“** darin
+    - **„gehe (60) Schritte“**
+    - **„pralle vom Rand ab“**
 
 > 💡 **Tipp zum Abkürzen:** Mach einen **Rechtsklick** auf den Block „zeige auf
 > [Spieler]“ im ersten Ball-Programm und wähle **Duplizieren**. Jetzt hängen
-> alle Blöcke darunter an deiner Maus. Leg sie in das neue „dann“ und ändere
-> **Spieler** in **Torwart**.
+> alle Blöcke darunter an deiner Maus. Leg sie in das neue „dann“, ändere
+> **Spieler** in **Torwart** und **30** in **60**.
 
 ## Dein fertiges Programm
 
@@ -111,15 +112,14 @@ wenn [grüne Flagge] geklickt wird
     wenn <berührt [Torwart]?>, dann
       zeige auf [Torwart]
       drehe ↻ um (180) Grad
-      wiederhole (10)
-        gehe (10) Schritte
-        pralle vom Rand ab
+      gehe (60) Schritte
+      pralle vom Rand ab
 ```
 
 ## Probier es aus!
 
 Klicke auf die grüne **Fahne** 🏁. Der Torwart gleitet im Tor auf und ab –
-jedes Mal an einen anderen Platz. Schieß aufs Tor! Erwischt der Torwart den
+jedes Mal an einen anderen Platz. Dribble aufs Tor! Erwischt der Torwart den
 Ball, prallt der Ball zurück. Findest du eine Lücke, gibt es ein **Tor!** 🎉
 
 Spiel ein paar Runden. Merkst du, dass du nie genau weißt, wohin der Torwart

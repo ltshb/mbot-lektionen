@@ -25,6 +25,19 @@ Jede dauert etwa **30 bis 60 Minuten**.
 | 4 | [Die Figur fühlt](lektion-04-fuehlen-und-bedingungen.md) | Fühlen + „wenn … dann“ | Reagiert auf deine Tasten |
 | 5 | [Katz und Maus](lektion-05-katz-und-maus.md) | „wenn … sonst“ + Schleife zusammen | Jagt den Mauszeiger |
 
+### Dein eigenes Fußballspiel ⚽
+
+In den Lektionen 6 bis 10 baust du Schritt für Schritt ein kleines
+**Fußballspiel**. Jede Lektion macht es ein bisschen besser.
+
+| # | Lektion | Was du lernst | Was dein Spiel am Ende kann | Abzeichen |
+|---|---------|---------------|------------------------------|-----------|
+| 6 | [Anpfiff!](lektion-06-anpfiff-zwei-figuren.md) | Mehrere Figuren, jede mit eigenem Programm | Ein Spieler schießt den Ball | 🏅 Mannschafts-Kapitän |
+| 7 | [Die Karte vom Spielfeld](lektion-07-spielfeld-koordinaten.md) | Koordinaten: x und y | Spieler läuft überall hin, es gibt ein Tor | 🏅 Platzwart |
+| 8 | [Die Anzeigetafel](lektion-08-variablen-anzeigetafel.md) | Variablen | Zählt deine Tore | 🏅 Anzeigetafel-Profi |
+| 9 | [Der Torwart](lektion-09-zufall-torwart.md) | Zufall | Ein Torwart springt zufällig hin und her | 🏅 Glücksfee |
+| 10 | [Toooor!](lektion-10-nachrichten-torjubel.md) | Nachrichten an alle Figuren | Alle jubeln beim Tor – das Spiel ist fertig! | 🏅 Stadionsprecher |
+
 ## Zwei kleine Regeln
 
 1. **Trau dich auszuprobieren.** Wenn etwas nicht klappt, ist das kein Problem –

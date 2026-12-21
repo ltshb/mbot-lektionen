@@ -132,8 +132,12 @@ als Nächstes gleitet?
   zweimal dieselbe Zahl?
 - **Der Torwart gleitet aus dem Tor heraus?** Schau, ob im Gleiten-Block bei
   **x** die **170** steht.
-- **Der Ball fliegt durch den Torwart durch?** Steht im dritten Ball-Programm
+- **Der Ball hüpft durch den Torwart durch?** Steht im dritten Ball-Programm
   wirklich **„berührt [Torwart]?“**?
+- **Es zählt ein Tor, obwohl der Torwart den Ball berührt?** Dann stehen
+  Torwart und Tor zu nah beieinander. Schreib beim Torwart in **beide** Blöcke
+  **150** statt 170 bei x, oder mach das Tor kleiner (**„setze Größe auf (50)
+  %“** beim Tor).
 - **Viel zu schwer?** Mach den Torwart kleiner oder schreib **(2)** Sekunden
   statt **(1)** – dann gleitet er langsamer.
 

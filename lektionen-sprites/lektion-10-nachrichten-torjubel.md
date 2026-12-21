@@ -55,7 +55,8 @@ können sie sich **absprechen**.
 
 5. Klicke auf den **Spieler**.
 6. Kategorie **Ereignisse** → **„wenn ich [Tor] empfange“** an eine freie
-   Stelle.
+   Stelle. (Steht im Block ein anderer Name? Klicke auf das Feld und wähle
+   **Tor**.)
 7. Darunter:
    - **„gebe (Toooor!) für (2) Sekunden aus“** (Aussehen)
    - **„gehe zu x: (-150) y: (0)“** (Bewegung) – zurück an den Startplatz

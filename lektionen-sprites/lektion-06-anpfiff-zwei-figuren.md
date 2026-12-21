@@ -96,8 +96,8 @@ weg! Es gehört nur zur anderen Figur.
       **weg** vom Spieler. (180 Grad ist eine halbe Drehung, das kennst du aus
       Lektion 2.)
     - **„gehe (30) Schritte“** – der Ball hüpft ein Stück weg.
-    - **„pralle vom Rand ab“** – ein neuer Block: Kommt der Ball an den Rand
-      der Bühne, prallt er ab wie an einer Bande.
+    - **„pralle vom Rand ab“** – ein neuer Block: Er passt auf, dass der Ball
+      am Rand **ganz auf dem Spielfeld** bleibt, wie an einer Bande.
 
 ## Dein fertiges Programm
 
@@ -131,8 +131,8 @@ wenn [grüne Flagge] geklickt wird
 
 Klicke auf die grüne **Fahne** 🏁. Der Spieler steht links, der Ball in der
 Mitte. Halte **Pfeil nach rechts** gedrückt: Der Spieler läuft zum Ball und
-schiebt ihn vor sich her – er **dribbelt**! ⚽💨 Lauf bis zum Rand: Dort prallt
-der Ball ab.
+schiebt ihn vor sich her – er **dribbelt**! ⚽💨 Lauf bis zum Rand: Der Ball
+bleibt auf dem Spielfeld liegen. Mit **Pfeil nach links** läufst du zurück.
 
 Zum Beenden: roter **Stopp** ⏹️.
 
@@ -167,11 +167,12 @@ eigenes kleines Programm.
 - **Ein Klang:** Lass den Ball bei jeder Berührung einen Klang spielen. (Tipp:
   **„spiele ( )“** aus **Klang**.)
 - **Für Profis – ein echter Schuss:** Statt zu hüpfen, soll der Ball **rollen**.
-  Ersetze **„gehe (30) Schritte“** und **„pralle vom Rand ab“** durch
-  **„wiederhole (10)“** aus **Steuerung**, und steck beide Blöcke **in** diese
-  Schleife, mit **10** statt 30 Schritten. Jetzt läuft der Ball in 10 kleinen
-  Schritten davon. Willst du es behalten? Dann denk daran: Die Programme in den
-  nächsten Lektionen zeigen die einfache Version.
+  Hol dir **„wiederhole (10)“** aus **Steuerung** und leg es in das „dann“,
+  unter „drehe ↻ um (180) Grad“. Schieb dann **„gehe (30) Schritte“** und
+  **„pralle vom Rand ab“** **in** diese neue Schleife und ändere die **30** auf
+  **10**. Jetzt rollt der Ball in 10 kleinen Schritten davon – und prallt
+  sogar richtig an der Bande ab! Die nächsten Lektionen zeigen aber wieder die
+  einfache Version.
 
 ## Dein Abzeichen 🏅
 

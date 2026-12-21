@@ -23,7 +23,7 @@ Am Ende steuerst du einen **Spieler** mit den Pfeiltasten, und wenn er den
 > 🎲 **Spiel zum Aufwärmen:** Spielt zu zweit. Eine Person ist der **Spieler**,
 > die andere der **Ball**. Jede bekommt einen eigenen Zettel mit ihrer Regel:
 >
-> - Zettel **Spieler**: *„Geh dahin, wo dein Trainer hinzeigt.“*
+> - Zettel **Spieler**: *„Geh langsam auf den Ball zu.“*
 > - Zettel **Ball**: *„Immer wenn der Spieler dich berührt, mach 3 Schritte
 >   von ihm weg.“*
 >

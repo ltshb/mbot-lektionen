@@ -45,7 +45,8 @@ Mit Nachrichten können Figuren sich gegenseitig **Bescheid sagen**.
 
 1. Klicke auf den **Ball** und suche sein Programm mit **„berührt [Tor]?“**.
 2. Nimm den Block **„gebe (Tore) für (1) Sekunden aus“** heraus und wirf ihn
-   weg (nach links auf die Blockpalette). Jubeln macht ab jetzt der Spieler!
+   weg (ganz nach links zu den Blöcken ziehen). Jubeln macht ab jetzt der
+   Spieler!
 3. Kategorie **Ereignisse** → Ziehe **„sende [Nachricht1] an alle“** in das
    „dann“, direkt **unter** „ändere [Tore] um (1)“.
 4. Klicke auf das kleine Dreieck ▾ im Block und wähle **„Neue Nachricht“**.

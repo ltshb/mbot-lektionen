@@ -71,8 +71,8 @@ weißt du, was die Zahlen bedeuten! Dazu kommen zwei neue Blöcke aus
 ### Teil 2: Der Spieler läuft überall hin
 
 4. Klicke auf den **Spieler**. Nimm die beiden **„gehe (10) Schritte“**-Blöcke
-   aus den „wenn“-Blöcken heraus und wirf sie nach links auf die Blockpalette
-   (so löschst du Blöcke).
+   aus den „wenn“-Blöcken heraus und zieh sie ganz nach links zu den Blöcken
+   zurück. Lass sie dort los – so löschst du Blöcke.
 5. Steck stattdessen **„ändere x um (10)“** in das „wenn“ mit **Pfeil nach
    rechts** und **„ändere x um (-10)“** in das „wenn“ mit **Pfeil nach links**.
 6. Baue zwei neue **„wenn < >, dann“** dazu (noch in der Schleife):
@@ -169,9 +169,10 @@ Programme von Spieler und Ball in Lektion 6.
 
 - **Andere Startplätze:** Stell den Spieler am Anfang **unten links** auf.
   Welche Zahlen brauchst du bei x und y? (Tipp: Schau dir die Karte oben an.)
-- **Wo bin ich?** In **Bewegung** gibt es ganz unten die runden Blöcke
-  **(x-Position)** und **(y-Position)**. Setz ein Häkchen ☑️ davor. Jetzt siehst
-  du auf der Bühne, wo dein Spieler gerade steht!
+- **Wo bin ich?** Klicke auf den **Spieler**. In **Bewegung** gibt es ganz
+  unten die runden Blöcke **(x-Position)** und **(y-Position)**. Setz ein
+  Häkchen ☑️ davor. Jetzt siehst du auf der Bühne, wo dein Spieler gerade
+  steht!
 
 ## Dein Abzeichen 🏅
 

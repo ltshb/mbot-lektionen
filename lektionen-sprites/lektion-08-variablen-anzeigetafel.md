@@ -57,8 +57,11 @@ Neben dem runden Block **(Tore)** ist ein **Häkchen** ☑️. Ist es an, siehst
 die Variable oben links auf der **Bühne**. Das ist deine **Anzeigetafel**! Lass
 das Häkchen **an**.
 
+> 💡 Steht in einem Block ein anderer Name als **Tore**? Klicke auf das kleine
+> Dreieck ▾ im Block und wähle **Tore**.
+
 > 🧪 **Forscher-Aufgabe:** Klicke ein paarmal auf den Block **„ändere [Tore] um
-> (1)“** in der Blockpalette. Schau auf die Anzeigetafel! Dann klicke auf
+> (1)“** links bei den Blöcken. Schau auf die Anzeigetafel! Dann klicke auf
 > **„setze [Tore] auf (0)“**. Was passiert?
 
 ## Schritt für Schritt
@@ -154,6 +157,6 @@ Variablen anlegen, verändern und anzeigen.
 ## Nächste Lektion
 
 Bis jetzt ist das Tor leer – zu einfach! In
-**[Lektion 9](lektion-09-zufall-torwart.md)** stellst du einen **Torwart** ins
-Tor. Und der bewegt sich so, dass niemand weiß, wohin er als Nächstes springt:
-mit **Zufall**! 🧤🎲
+**[Lektion 9](lektion-09-zufall-torwart.md)** stellst du einen **Torwart** vor
+das Tor. Und der bewegt sich so, dass niemand weiß, wohin er als Nächstes
+gleitet: mit **Zufall**! 🧤🎲

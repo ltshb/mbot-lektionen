@@ -169,7 +169,7 @@ würfeln lassen.
 
 ## Nächste Lektion
 
-Wenn ein Tor fällt, freut sich bis jetzt nur der Ball. In
+Wenn ein Tor fällt, sagt bis jetzt nur der Ball etwas. In
 **[Lektion 10](lektion-10-nachrichten-torjubel.md)** lernst du, wie Figuren sich
 gegenseitig **Nachrichten** schicken. Dann jubelt das ganze Spiel – und dein
 Fußballspiel ist fertig! 🏆

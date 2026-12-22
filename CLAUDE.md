@@ -50,7 +50,16 @@ mBot track (`lektionen-mbot/`), one new concept per lesson:
 19. Zustände/Modi (+ `mod`) → Alles-Könner (final project, Diplom)
 
 `lektionen-mbot/block-spickzettel.md` maps every mBot-palette block to the lesson that teaches it.
-Keep it in sync when adding or changing lessons. The sprite track covers concepts 1–5 only.
+Keep it in sync when adding or changing lessons.
+
+Sprite track (`lektionen-sprites/`): lessons 1–5 mirror mBot concepts 1–5. Lessons 6–10 build one
+football game (Fußballspiel) step by step, each adding one concept to the same project:
+
+6. Mehrere Figuren, jede mit eigenem Programm → Spieler dribbelt Ball
+7. Koordinaten (`gehe zu x: y:`, `ändere x/y um`) → Tor, Anstoßpunkt
+8. Variablen → Anzeigetafel `Tore`
+9. Zufall (`gleite …` + `zufällige Zahl zwischen`) → Torwart
+10. Nachrichten (`sende … an alle`, `wenn ich … empfange`) → Torjubel, fertiges Spiel
 
 ## Repository structure
 
@@ -61,7 +70,8 @@ lektionen-mbot/          Lessons for the physical mBot robot
   lektion-01-*.md ...     One file per lesson (01–19)
   block-spickzettel.md   Kid-facing reference of all mBot blocks, linked to lessons
 lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figuren) on the stage
-  (same layout)          Concepts 1–5; "wenn [grüne Flagge] geklickt wird" instead of
+  (same layout)          Concepts 1–5, then a football game in lessons 6–10;
+                         "wenn [grüne Flagge] geklickt wird" instead of
                          "wenn mBot (mCore) startet", Fühlen blocks instead of mBot sensors
 beispiele/               Optional loadable .mblock example files (see below)
 ```

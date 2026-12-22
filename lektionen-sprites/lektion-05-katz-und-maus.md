@@ -94,3 +94,8 @@ selbstständig handelt.
 Du kennst jetzt die fünf wichtigsten Bausteine: **Befehle nacheinander**,
 **Bewegung**, **Schleifen**, **Bedingungen** und **„wenn … sonst“**. Damit
 kannst du schon richtige kleine Spiele bauen. Bravo!
+
+## Nächste Lektion
+
+In **[Lektion 6](lektion-06-anpfiff-zwei-figuren.md)** fängst du ein großes
+Projekt an: Du baust in fünf Lektionen ein eigenes **Fußballspiel**! ⚽

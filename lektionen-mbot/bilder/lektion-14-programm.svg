@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="442.04" height="934.5" viewBox="0 0 589.39 1246" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H219.34 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="205.34" lengthAdjust="spacingAndGlyphs">wenn mBot (mCore) startet</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V1200 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V1232 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="97.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H578.06 a4,4 0 0 1 4,4 V168 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V216 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H578.06 a4,4 0 0 1 4,4 V248 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="149.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,124 H498.94 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 135)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="128" width="116.02" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="149.6" fill="#fff" textLength="80.02" lengthAdjust="spacingAndGlyphs">nach oben</text>
+<path d="M223.91,141 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="250.91" y="149.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="526.94" y="149.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,176 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H397.6 a4,4 0 0 1 4,4 V216 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 187)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="74" y="180" width="146.26" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="84" y="201.6" fill="#fff" textLength="110.26" lengthAdjust="spacingAndGlyphs">fahre vorwärts</text>
+<path d="M201.26,193 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="228.26" y="201.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="260.26" y="180" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="271.36" y="201.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="308.26" y="201.6" fill="#fff" textLength="85.34" lengthAdjust="spacingAndGlyphs">% Leistung</text>
+<path d="M18,256 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H583.39 a4,4 0 0 1 4,4 V304 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V352 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H583.39 a4,4 0 0 1 4,4 V384 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="285.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,260 H504.27 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 271)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="264" width="121.34" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="285.6" fill="#fff" textLength="85.34" lengthAdjust="spacingAndGlyphs">nach unten</text>
+<path d="M229.24,277 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="256.24" y="285.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="532.27" y="285.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,312 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H435.84 a4,4 0 0 1 4,4 V352 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 323)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="74" y="316" width="184.5" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="84" y="337.6" fill="#fff" textLength="148.5" lengthAdjust="spacingAndGlyphs">rückwärts bewegen</text>
+<path d="M239.5,329 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="266.5" y="337.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="298.5" y="316" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="309.6" y="337.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="346.5" y="337.6" fill="#fff" textLength="85.34" lengthAdjust="spacingAndGlyphs">% Leistung</text>
+<path d="M18,392 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H534.51 a4,4 0 0 1 4,4 V440 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V488 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H534.51 a4,4 0 0 1 4,4 V520 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="421.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,396 H455.39 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 407)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="400" width="72.46" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="421.6" fill="#fff" textLength="36.46" lengthAdjust="spacingAndGlyphs">links</text>
+<path d="M180.36,413 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="207.36" y="421.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="483.39" y="421.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,448 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H371.82 a4,4 0 0 1 4,4 V488 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 459)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="74" y="452" width="120.48" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="84" y="473.6" fill="#fff" textLength="84.48" lengthAdjust="spacingAndGlyphs">drehe links</text>
+<path d="M175.48,465 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="202.48" y="473.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="234.48" y="452" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="245.58" y="473.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="282.48" y="473.6" fill="#fff" textLength="85.34" lengthAdjust="spacingAndGlyphs">% Leistung</text>
+<path d="M18,528 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H546.06 a4,4 0 0 1 4,4 V576 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V624 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H546.06 a4,4 0 0 1 4,4 V656 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="557.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,532 H466.94 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 543)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="536" width="84.02" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="557.6" fill="#fff" textLength="48.02" lengthAdjust="spacingAndGlyphs">rechts</text>
+<path d="M191.91,549 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="218.91" y="557.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="494.94" y="557.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,584 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H383.38 a4,4 0 0 1 4,4 V624 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 595)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="74" y="588" width="132.03" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="84" y="609.6" fill="#fff" textLength="96.03" lengthAdjust="spacingAndGlyphs">drehe rechts</text>
+<path d="M187.03,601 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="214.03" y="609.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="246.03" y="588" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="257.14" y="609.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="294.03" y="609.6" fill="#fff" textLength="85.34" lengthAdjust="spacingAndGlyphs">% Leistung</text>
+<path d="M18,664 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H547.84 a4,4 0 0 1 4,4 V712 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V760 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H547.84 a4,4 0 0 1 4,4 V792 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="693.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,668 H468.72 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 679)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="672" width="85.79" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="693.6" fill="#fff" textLength="49.79" lengthAdjust="spacingAndGlyphs">setzen</text>
+<path d="M193.69,685 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="220.69" y="693.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="496.72" y="693.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,720 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H215.79 a4,4 0 0 1 4,4 V760 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 731)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="745.6" fill="#fff" textLength="137.79" lengthAdjust="spacingAndGlyphs">stoppe Bewegung</text>
+<path d="M18,800 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V848 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V896 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V928 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="829.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,804 H430.48 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 815)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="808" width="47.55" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="829.6" fill="#fff" textLength="11.55" lengthAdjust="spacingAndGlyphs">A</text>
+<path d="M155.45,821 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="182.45" y="829.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="458.48" y="829.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,856 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H378.74 a4,4 0 0 1 4,4 V896 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(42 867)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="881.6" fill="#fff" textLength="85.36" lengthAdjust="spacingAndGlyphs">spiele Note</text>
+<rect x="167.36" y="860" width="56.45" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="177.36" y="881.6" fill="#fff" textLength="20.45" lengthAdjust="spacingAndGlyphs">C5</text>
+<path d="M204.81,873 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="231.81" y="881.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="261.14" y="860" width="44.24" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="272.14" y="881.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.5</text>
+<text x="313.38" y="881.6" fill="#fff" textLength="61.36" lengthAdjust="spacingAndGlyphs">Schläge</text>
+<path d="M18,936 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V984 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V1032 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V1064 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="965.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,940 H430.48 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 951)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="944" width="47.55" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="965.6" fill="#fff" textLength="11.55" lengthAdjust="spacingAndGlyphs">B</text>
+<path d="M155.45,957 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="182.45" y="965.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="458.48" y="965.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,992 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H394.96 a4,4 0 0 1 4,4 V1032 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(42 1003)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="1017.6" fill="#fff" textLength="32" lengthAdjust="spacingAndGlyphs">LED</text>
+<rect x="114" y="996" width="62.69" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="124" y="1017.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">alle</text>
+<path d="M157.69,1009 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="184.69" y="1017.6" fill="#fff" textLength="62.24" lengthAdjust="spacingAndGlyphs">in Farbe</text>
+<rect x="254.93" y="996" width="40" height="32" rx="16" fill="#ff0000" stroke="#fff"/>
+<text x="302.93" y="1017.6" fill="#fff" textLength="88.03" lengthAdjust="spacingAndGlyphs">einschalten</text>
+<path d="M18,1072 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V1120 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V1168 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H509.6 a4,4 0 0 1 4,4 V1200 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="1101.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,1076 H430.48 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(94.9 1087)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<rect x="126.9" y="1080" width="47.55" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="136.9" y="1101.6" fill="#fff" textLength="11.55" lengthAdjust="spacingAndGlyphs">C</text>
+<path d="M155.45,1093 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="182.45" y="1101.6" fill="#fff" textLength="248.03" lengthAdjust="spacingAndGlyphs">der IR-Fernbedienung gedrückt?</text>
+<text x="458.48" y="1101.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,1128 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H394.96 a4,4 0 0 1 4,4 V1168 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(42 1139)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="1153.6" fill="#fff" textLength="32" lengthAdjust="spacingAndGlyphs">LED</text>
+<rect x="114" y="1132" width="62.69" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="124" y="1153.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">alle</text>
+<path d="M157.69,1145 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="184.69" y="1153.6" fill="#fff" textLength="62.24" lengthAdjust="spacingAndGlyphs">in Farbe</text>
+<rect x="254.93" y="1132" width="40" height="32" rx="16" fill="#00ff00" stroke="#fff"/>
+<text x="302.93" y="1153.6" fill="#fff" textLength="88.03" lengthAdjust="spacingAndGlyphs">einschalten</text>
+<g transform="translate(157.58 1211)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+</svg>

@@ -105,12 +105,19 @@ drehen. Dadurch bleibt er jedes Mal an einer **anderen Stelle** stehen.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-08-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [Leertaste] Taste gedrückt wird
   Einschalten [alle] Licht mit Farbe Rot (zufällige Zahl zwischen (0) und (255)) Grün (zufällige Zahl zwischen (0) und (255)) Blau (zufällige Zahl zwischen (0) und (255))
   nach rechts drehen mit (60)% Leistung für (zufällige Zahl zwischen (1.5) und (4.5)) sek
   spiele Note [C5] für (0.5) Schläge
 ```
+
+</details>
 
 ## Probier es aus!
 

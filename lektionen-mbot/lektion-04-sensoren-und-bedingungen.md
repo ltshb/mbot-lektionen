@@ -101,6 +101,11 @@ eine Wand) davor hältst.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-04-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   wiederhole fortlaufend
@@ -108,6 +113,8 @@ wenn mBot (mCore) startet
       LED [alle] in Farbe [rot] einschalten
       spiele Note [C4] für (0.25) Schläge
 ```
+
+</details>
 
 ## Probier es aus!
 

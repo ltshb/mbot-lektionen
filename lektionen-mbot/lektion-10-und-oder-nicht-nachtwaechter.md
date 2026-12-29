@@ -131,6 +131,11 @@ Immer wieder:
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-10-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -142,6 +147,8 @@ wenn [grüne Flagge] geklickt wird
     sonst
       Einschalten [alle] Licht mit Farbe Rot (0) Grün (0) Blau (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

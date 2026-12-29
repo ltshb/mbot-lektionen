@@ -112,6 +112,11 @@ LÖSCH-Programm (wenn ich "Löschen" empfange):
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-17-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   sende [Blaulicht] an alle
@@ -139,6 +144,8 @@ wenn ich [Löschen] empfange
     Spiele Ton in Frequenz (600) Hz für (0.3) Sek
     nach rechts drehen mit (50)% Leistung für (0.2) sek
 ```
+
+</details>
 
 ## Probier es aus!
 

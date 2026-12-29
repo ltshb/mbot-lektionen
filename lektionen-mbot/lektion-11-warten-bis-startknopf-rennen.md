@@ -112,6 +112,11 @@ Der Block fängt zwar mit „wenn“ an, ist aber **kein** Steuer-Block, sondern
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-11-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   LED [alle] in Farbe [rot] einschalten
@@ -130,6 +135,8 @@ wenn mBot (mCore) startet
   spiele Note [G5] für (0.25) Schläge
   spiele Note [C6] für (1) Schläge
 ```
+
+</details>
 
 ## Probier es aus – ohne Kabel!
 

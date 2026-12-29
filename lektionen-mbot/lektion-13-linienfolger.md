@@ -130,6 +130,11 @@ Rollstuhl:
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-13-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -144,6 +149,8 @@ wenn [grüne Flagge] geklickt wird
         sonst
           [rückwärts bewegen] mit (30) % Leistung
 ```
+
+</details>
 
 ## Probier es aus!
 

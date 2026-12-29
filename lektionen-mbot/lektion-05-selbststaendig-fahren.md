@@ -87,6 +87,11 @@ Immer wieder:
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-05-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   wiederhole fortlaufend
@@ -97,6 +102,8 @@ wenn mBot (mCore) startet
     sonst
       mit (40)% Leistung für (0.2) Sekunden vorwärts fahren
 ```
+
+</details>
 
 ## Probier es aus!
 

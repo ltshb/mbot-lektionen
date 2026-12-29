@@ -107,12 +107,19 @@ ist, spielt er.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-09-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
     wenn < (ultrasonic sensor [port3] distance(cm)) < (40) >, dann
       Spiele Ton in Frequenz ((ultrasonic sensor [port3] distance(cm)) * (20)) Hz für (0.1) Sek
 ```
+
+</details>
 
 ## Probier es aus!
 

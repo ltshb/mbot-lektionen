@@ -96,6 +96,11 @@ wird **453**. Dafür gibt es in **Operatoren** den Block **„runde ( )“**.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-12-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   Einschalten [alle] Licht mit Farbe Rot (0) Grün (0) Blau (0)
@@ -107,6 +112,8 @@ wenn [grüne Flagge] geklickt wird
   spiele Note [C5] für (0.25) Schläge
   Einschalten [alle] Licht mit Farbe Rot (0) Grün (0) Blau (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

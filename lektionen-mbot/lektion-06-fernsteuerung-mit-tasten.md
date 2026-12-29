@@ -92,7 +92,8 @@ Und zum Anhalten nehmen wir den bekannten Block **„stoppe Bewegung“**.
 
 ## Dein fertiges Programm
 
-Diesmal hast du **fünf kleine Programme** nebeneinander. Das ist richtig so!
+Diesmal hast du **fünf kleine Programme**. Das ist richtig so! Im Bild stehen sie
+untereinander. In mBlock ist es egal, wo sie liegen.
 
 ![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-06-programm.svg)
 

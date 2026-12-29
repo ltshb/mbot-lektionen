@@ -38,7 +38,7 @@
 <rect x="425.17" y="284" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
 <text x="436.17" y="305.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.6</text>
 <text x="477.41" y="305.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">sek</text>
-<text x="26" y="345.6" fill="#fff" textLength="42.67" lengthAdjust="spacingAndGlyphs">sonst</text>
+<text x="26" y="349.6" fill="#fff" textLength="42.67" lengthAdjust="spacingAndGlyphs">sonst</text>
 <path d="M34,360 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H530.3 a4,4 0 0 1 4,4 V400 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
 <g transform="translate(42 371)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
 <text x="74" y="385.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>

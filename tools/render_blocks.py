@@ -47,7 +47,8 @@ KEYS = ["Leertaste", "Pfeil nach links", "Pfeil nach rechts", "Pfeil nach unten"
 PORTS = ["port1", "port2", "port3", "port4"]
 NAME = None  # free name: variable, list or message
 
-NUM, BOOL, COLOR, FLAG = "num", "bool", "color", "flag"
+# NUM fields take numbers only, TEXT fields also words; both accept round blocks.
+NUM, TEXT, BOOL, COLOR, FLAG = "num", "text", "bool", "color", "flag"
 
 
 def menu(options, translations=None, round_=False):
@@ -109,14 +110,14 @@ BLOCKS = [
     ("OPERATORS_MULTIPLY", "operatoren", "reporter", "%1 * %2", [NUM, NUM]),
     ("OPERATORS_MOD", "operatoren", "reporter", "%1 mod %2", [NUM, NUM]),
     ("OPERATORS_ROUND", "operatoren", "reporter", "runde %1", [NUM]),
-    ("OPERATORS_LT", "operatoren", "boolean", "%1 < %2", [NUM, NUM]),
-    ("OPERATORS_GT", "operatoren", "boolean", "%1 > %2", [NUM, NUM]),
-    ("OPERATORS_EQUALS", "operatoren", "boolean", "%1 = %2", [NUM, NUM]),
+    ("OPERATORS_LT", "operatoren", "boolean", "%1 < %2", [TEXT, TEXT]),
+    ("OPERATORS_GT", "operatoren", "boolean", "%1 > %2", [TEXT, TEXT]),
+    ("OPERATORS_EQUALS", "operatoren", "boolean", "%1 = %2", [TEXT, TEXT]),
     ("OPERATORS_AND", "operatoren", "boolean", "%1 und %2", [BOOL, BOOL]),
     ("OPERATORS_NOT", "operatoren", "boolean", "nicht %1", [BOOL]),
-    ("DATA_SETVARIABLETO", "variablen", "stack", "setze %1 auf %2", [menu(NAME), NUM]),
+    ("DATA_SETVARIABLETO", "variablen", "stack", "setze %1 auf %2", [menu(NAME), TEXT]),
     ("DATA_CHANGEVARIABLEBY", "variablen", "stack", "ändere %1 um %2", [menu(NAME), NUM]),
-    ("DATA_ADDTOLIST", "listen", "stack", "füge %1 zu %2 hinzu", [NUM, menu(NAME)]),
+    ("DATA_ADDTOLIST", "listen", "stack", "füge %1 zu %2 hinzu", [TEXT, menu(NAME)]),
     ("DATA_DELETEALLOFLIST", "listen", "stack", "lösche alle Elemente von %1", [menu(NAME)]),
     ("DATA_ITEMOFLIST", "listen", "reporter", "Element %1 von %2", [NUM, menu(NAME)]),
     ("DATA_LENGTHOFLIST", "listen", "reporter", "Länge von %1", [menu(NAME)]),
@@ -203,7 +204,7 @@ class Parser:
             m = re.match(r"\s+".join(map(re.escape, value.split())), text)
             tail = self.match(rest, text[m.end():]) if m else None
             return None if tail is None else [("text", value)] + tail
-        if not text.startswith("(" if value == NUM else "<" if value == BOOL else "["):
+        if not text.startswith("(" if value in (NUM, TEXT) else "<" if value == BOOL else "["):
             return None
         for end in closings(text):
             tail = self.match(rest, text[end + 1:])
@@ -213,7 +214,7 @@ class Parser:
         return None
 
     def fill(self, slot, text):
-        if slot == NUM:
+        if slot in (NUM, TEXT):
             if text in self.params:
                 return param(text)
             if text in self.variables:
@@ -221,8 +222,9 @@ class Parser:
             inner = self.find(text, ("reporter",))
             if inner:
                 return ("block", inner)
-            # A field holds a number or a single lower-case word, for example (vor).
-            return ("field", text) if re.fullmatch(r"-?\d+(\.\d+)?|[a-zäöüß]+", text) else None
+            # Words are lower-case, for example (vor), so a mistyped variable is an error.
+            allowed = r"-?\d+(\.\d+)?" + (r"|[a-zäöüß]+" if slot == TEXT else "")
+            return ("field", text) if re.fullmatch(allowed, text) else None
         if slot == BOOL:
             inner = self.find(text, ("boolean",))
             return ("block", inner) if inner else None
@@ -494,7 +496,8 @@ def draw_statement(block, x, y):
     inner = x + MOUTH_X
     for index, body in enumerate(bodies(block)):
         if index:
-            out.append(draw_text(ELSE[1], x + PAD, bottom - FOOT / 2))
+            # A little below the middle, clear of the bump of the block above.
+            out.append(draw_text(ELSE[1], x + PAD, bottom - FOOT / 2 + 4))
         d += f" V{n(bottom - 4)} a4,4 0 0 1 -4,4 H{n(inner + 48)} {NOTCH_BACK} h-8 a4,4 0 0 0 -4,4"
         out += draw_stack(body, inner, bottom)
         bottom += mouth_height(body)

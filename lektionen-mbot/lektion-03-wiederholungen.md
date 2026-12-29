@@ -98,7 +98,8 @@ Jetzt bauen wir etwas, das **für immer** läuft: eine Blink-Disco.
 
 ## Dein fertiges Programm
 
-Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme nebeneinander:
+Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme. Im Bild stehen sie
+untereinander. In mBlock ist es egal, wo sie liegen:
 
 ![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-03-programm.svg)
 

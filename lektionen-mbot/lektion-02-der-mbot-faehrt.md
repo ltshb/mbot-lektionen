@@ -86,6 +86,11 @@ eine Vierteldrehung, und das viermal.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-02-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   mit (50)% Leistung für (1) Sekunden vorwärts fahren
@@ -98,6 +103,8 @@ wenn mBot (mCore) startet
   nach rechts drehen mit (50)% Leistung für (0.5) sek
   stoppe Bewegung
 ```
+
+</details>
 
 ## Probier es aus!
 

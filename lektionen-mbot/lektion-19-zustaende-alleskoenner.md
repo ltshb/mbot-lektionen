@@ -143,6 +143,11 @@ Leg mit **Meine Blöcke** → **„Neuer Block“** vier eigene Blöcke an:
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-19-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 definiere Pause
   stoppe Bewegung
@@ -188,6 +193,8 @@ wenn mBot (mCore) startet
     wenn < (Modus) = (3) >, dann
       Wächter
 ```
+
+</details>
 
 ## Probier es aus!
 
@@ -247,9 +254,16 @@ die du **reihum** an 4 Kinder verteilst. Beim 5. Keks bist du wieder beim
 Statt „ändere um 1“ und „wenn größer als 3“ kannst du auch **einen** Block
 schreiben:
 
+![Der Block mit „mod“ als mBlock-Blöcke](bilder/lektion-19-mod.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 setze [Modus] auf (((Modus) + (1)) mod (4))
 ```
+
+</details>
 
 Probier es aus! Das Ergebnis ist genau dasselbe – nur kürzer.
 

@@ -92,6 +92,11 @@ genau hin: Im Hut steckt ein kleines rundes Feld **(Anzahl)**. Das ist der
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-16-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 definiere piepe (Anzahl) mal
   wiederhole (Anzahl)
@@ -107,6 +112,8 @@ wenn [Leertaste] Taste gedrückt wird
   warte (1) Sekunde(n)
   piepe (Wurf) mal
 ```
+
+</details>
 
 ## Probier es aus!
 

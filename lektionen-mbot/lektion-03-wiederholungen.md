@@ -59,12 +59,19 @@ Beide Schleifen sehen aus wie ein **C** oder eine **Klammer**: Sie haben ein
 
 Das war's! Nur **zwei** Fahr-Blöcke statt acht.
 
+![Das Viereck mit der Schleife als mBlock-Blöcke](bilder/lektion-03-teil-1.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   wiederhole (4)
     mit (50)% Leistung für (1) Sekunden vorwärts fahren
     nach rechts drehen mit (50)% Leistung für (0.5) sek
 ```
+
+</details>
 
 Probiere es aus (Live-Modus, verbunden, auf **„wenn mBot (mCore) startet“**
 klicken). Der mBot fährt wieder ein Viereck – aber dein Programm ist **viel
@@ -91,7 +98,13 @@ Jetzt bauen wir etwas, das **für immer** läuft: eine Blink-Disco.
 
 ## Dein fertiges Programm
 
-Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme nebeneinander:
+Auf deiner Arbeitsfläche liegen jetzt **zwei** Programme. Im Bild stehen sie
+untereinander. In mBlock ist es egal, wo sie liegen:
+
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-03-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn mBot (mCore) startet
@@ -106,6 +119,8 @@ wenn mBot (mCore) startet
     LED [alle] in Farbe [blau] einschalten
     warte (0.3) Sekunde(n)
 ```
+
+</details>
 
 ## Probier es aus!
 

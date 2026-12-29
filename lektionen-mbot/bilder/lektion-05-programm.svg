@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="478.07" height="358.5" viewBox="0 0 637.42 478" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H219.34 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="205.34" lengthAdjust="spacingAndGlyphs">wenn mBot (mCore) startet</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V432 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V464 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="97.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H631.42 a4,4 0 0 1 4,4 V176 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V320 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H631.42 a4,4 0 0 1 4,4 V352 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V400 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H631.42 a4,4 0 0 1 4,4 V432 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="153.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M98.9,124 H548.3 l24,24 l-24,24 H98.9 l-24,-24 z" fill="#59c059" stroke="#389438"/>
+<path d="M118.9,128 H462.96 a20,20 0 0 1 0,40 H118.9 a20,20 0 0 1 0,-40 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(112.9 139)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="144.9" y="153.6" fill="#fff" textLength="133.38" lengthAdjust="spacingAndGlyphs">ultrasonic sensor</text>
+<rect x="286.27" y="132" width="76" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="296.27" y="153.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port3</text>
+<path d="M343.27,145 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="370.27" y="153.6" fill="#fff" textLength="98.69" lengthAdjust="spacingAndGlyphs">distance(cm)</text>
+<text x="490.96" y="153.6" fill="#fff" textLength="9.34" lengthAdjust="spacingAndGlyphs">&lt;</text>
+<rect x="508.3" y="132" width="40" height="32" rx="16" fill="#fff" stroke="#389438"/>
+<text x="519.41" y="153.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">15</text>
+<text x="580.3" y="153.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,184 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H215.79 a4,4 0 0 1 4,4 V224 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 195)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="209.6" fill="#fff" textLength="137.79" lengthAdjust="spacingAndGlyphs">stoppe Bewegung</text>
+<path d="M34,232 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H496.53 a4,4 0 0 1 4,4 V272 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 243)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="257.6" fill="#fff" textLength="162.7" lengthAdjust="spacingAndGlyphs">Rückwärts fahren mit</text>
+<rect x="244.7" y="236" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="255.81" y="257.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">40</text>
+<text x="292.7" y="257.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="411.82" y="236" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="422.82" y="257.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.5</text>
+<text x="464.06" y="257.6" fill="#fff" textLength="28.46" lengthAdjust="spacingAndGlyphs">Sek</text>
+<path d="M34,280 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H508.1 a4,4 0 0 1 4,4 V320 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 291)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="305.6" fill="#fff" textLength="176.05" lengthAdjust="spacingAndGlyphs">nach rechts drehen mit</text>
+<rect x="258.05" y="284" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="269.15" y="305.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">40</text>
+<text x="306.05" y="305.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="425.17" y="284" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="436.17" y="305.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.6</text>
+<text x="477.41" y="305.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">sek</text>
+<text x="26" y="349.6" fill="#fff" textLength="42.67" lengthAdjust="spacingAndGlyphs">sonst</text>
+<path d="M34,360 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H530.3 a4,4 0 0 1 4,4 V400 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 371)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="385.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="106" y="364" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="117.1" y="385.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">40</text>
+<text x="154" y="385.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="273.12" y="364" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="284.12" y="385.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.2</text>
+<text x="325.36" y="385.6" fill="#fff" textLength="200.94" lengthAdjust="spacingAndGlyphs">Sekunden vorwärts fahren</text>
+<g transform="translate(157.58 443)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+</svg>

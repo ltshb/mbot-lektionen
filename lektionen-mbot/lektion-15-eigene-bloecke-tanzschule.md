@@ -107,6 +107,11 @@ Zwei Dinge sind passiert:
 Diesmal besteht dein Programm aus **fünf** Teilen: vier Tanzschritten und der
 Choreografie.
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-15-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 definiere Hüftschwung
   wiederhole (2)
@@ -133,6 +138,8 @@ wenn [grüne Flagge] geklickt wird
   Hüftschwung
   Tusch
 ```
+
+</details>
 
 Schau dir die Choreografie an: Man kann sie lesen wie ein **Tanz-Rezept**!
 Jeder versteht sofort, was der mBot tun wird.

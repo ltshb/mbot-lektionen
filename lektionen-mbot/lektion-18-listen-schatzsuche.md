@@ -143,6 +143,11 @@ von Zeile zu Zeile wandert. 👆
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-18-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   lösche alle Elemente von [Schritte]
@@ -171,6 +176,8 @@ wenn [Leertaste] Taste gedrückt wird
     ändere [Nummer] um (1)
   spiele Note [C5] für (1) Schläge
 ```
+
+</details>
 
 ## Probier es aus: die Schatzsuche! 💎
 

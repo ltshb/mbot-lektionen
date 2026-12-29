@@ -92,7 +92,13 @@ Und zum Anhalten nehmen wir den bekannten Block **„stoppe Bewegung“**.
 
 ## Dein fertiges Programm
 
-Diesmal hast du **fünf kleine Programme** nebeneinander. Das ist richtig so!
+Diesmal hast du **fünf kleine Programme**. Das ist richtig so! Im Bild stehen sie
+untereinander. In mBlock ist es egal, wo sie liegen.
+
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-06-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [Pfeil nach oben] Taste gedrückt wird
@@ -111,6 +117,8 @@ wenn [Leertaste] Taste gedrückt wird
   stoppe Bewegung
   spiele Note [C4] für (0.25) Schläge
 ```
+
+</details>
 
 ## Probier es aus!
 
@@ -163,11 +171,18 @@ einmal** starten willst – alle Flaggen-Hüte starten gleichzeitig.
 
 Probier es aus:
 
+![Das Programm mit der grünen Flagge als mBlock-Blöcke](bilder/lektion-06-flagge.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   LED [alle] in Farbe [grün] einschalten
   spiele Note [C5] für (0.5) Schläge
 ```
+
+</details>
 
 Klick auf die grüne Flagge: Dein Rennauto meldet sich **startklar**! 🟢
 

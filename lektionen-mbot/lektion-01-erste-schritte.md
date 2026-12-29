@@ -46,6 +46,10 @@ In den Lektionen schreiben wir die Blöcke mit Klammern auf:
 Die Blöcke für den mBot haben vorne ein **kleines Bildchen vom mBot**. So
 erkennst du sie sofort.
 
+Dein **fertiges Programm** siehst du immer auch als **Bild** mit bunten Blöcken.
+Vergleiche es mit deinem Programm in mBlock. Ist ein Bild zu klein? Dann klicke
+darauf. Unter dem Bild kannst du **„Das Programm als Text“** aufklappen.
+
 ## Schritt für Schritt
 
 Wir bauen ein Programm, bei dem der mBot **rot leuchtet**, kurz **wartet**,
@@ -78,6 +82,11 @@ dann **grün leuchtet** und dazu einen **Ton** spielt.
 
 So sieht dein zusammengestecktes Programm aus:
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-01-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   LED [alle] in Farbe [rot] einschalten
@@ -85,6 +94,8 @@ wenn mBot (mCore) startet
   LED [alle] in Farbe [grün] einschalten
   spiele Note [C4] für (0.5) Schläge
 ```
+
+</details>
 
 ## Probier es aus!
 

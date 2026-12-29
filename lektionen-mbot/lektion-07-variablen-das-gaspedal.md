@@ -91,6 +91,11 @@ gerade in der Schachtel liegt!
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-07-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   setze [Tempo] auf (0)
@@ -107,6 +112,8 @@ wenn [Pfeil nach unten] Taste gedrückt wird
 wenn [Leertaste] Taste gedrückt wird
   setze [Tempo] auf (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

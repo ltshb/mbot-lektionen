@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="334.68" height="63" viewBox="0 0 446.24 84" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,6 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H440.24 a4,4 0 0 1 4,4 V70 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="10" y="43.6" fill="#fff" textLength="40.02" lengthAdjust="spacingAndGlyphs">setze</text>
+<rect x="58.02" y="22" width="87.55" height="32" rx="4" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="68.02" y="43.6" fill="#fff" textLength="51.55" lengthAdjust="spacingAndGlyphs">Modus</text>
+<path d="M126.57,35 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="153.57" y="43.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<path d="M213.57,10 H408.24 a28,28 0 0 1 0,56 H213.57 a28,28 0 0 1 0,-56 z" fill="#59c059" stroke="#389438"/>
+<path d="M213.57,14 H318.46 a24,24 0 0 1 0,48 H213.57 a24,24 0 0 1 0,-48 z" fill="#59c059" stroke="#389438"/>
+<path d="M213.57,18 H253.12 a20,20 0 0 1 0,40 H213.57 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="207.57" y="43.6" fill="#fff" textLength="51.55" lengthAdjust="spacingAndGlyphs">Modus</text>
+<text x="281.12" y="43.6" fill="#fff" textLength="9.34" lengthAdjust="spacingAndGlyphs">+</text>
+<rect x="298.46" y="22" width="40" height="32" rx="16" fill="#fff" stroke="#389438"/>
+<text x="314.02" y="43.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="350.46" y="43.6" fill="#fff" textLength="33.78" lengthAdjust="spacingAndGlyphs">mod</text>
+<rect x="392.24" y="22" width="40" height="32" rx="16" fill="#fff" stroke="#389438"/>
+<text x="407.79" y="43.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">4</text>
+</svg>

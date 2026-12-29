@@ -69,10 +69,12 @@ lektionen-mbot/          Lessons for the physical mBot robot
   00-vorbereitung.md     One-time setup (referenced by every lesson, keeps them short)
   lektion-01-*.md ...     One file per lesson (01–19)
   block-spickzettel.md   Kid-facing reference of all mBot blocks, linked to lessons
+  bilder/                Generated SVG images of the programs
 lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figuren) on the stage
   (same layout)          Concepts 1–5, then a football game in lessons 6–10;
                          "wenn [grüne Flagge] geklickt wird" instead of
                          "wenn mBot (mCore) startet", Fühlen blocks instead of mBot sensors
+tools/render_blocks.py   Draws the block images from the text listings in the lessons
 beispiele/               Optional loadable .mblock example files (see below)
 ```
 
@@ -84,7 +86,8 @@ Each lesson file follows the same skeleton (keeps lessons predictable for a chil
 - **Was du brauchst** (short; defer full setup to `00-vorbereitung.md`)
 - **Das neue Wort / die neue Idee** — the concept explained with an analogy
 - **Schritt für Schritt** — numbered build steps naming the exact block *and* its category
-- **Dein fertiges Programm** — the whole script shown as an ASCII/indented block listing
+- **Dein fertiges Programm** — the whole script as an SVG image of the blocks, followed by the
+  indented text listing in a `<details>` element (see "Block images" below)
 - **Probier es aus!** — how to run (Live-Modus vs. Hochladen)
 - **Was ist passiert?** — plain explanation of why it works
 - **Kleine Herausforderung** — an optional extension
@@ -97,6 +100,14 @@ and `### Klappt es nicht? 🔍` (troubleshooting for the likely mistakes).
 
 Block notation in lessons: `( )` number/text field, `[ ]` dropdown/colour field, `< >` hexagonal
 boolean slot. Decimal numbers are written with a point (`0.5`), as typed in mBlock.
+
+### Block images (mBot track)
+
+The images in `lektionen-mbot/bilder/` are generated; never edit them by hand. The text listing in
+the lesson is the source: an image link `![…](bilder/NAME.svg)` shows the next fenced code block
+below it. After changing a listing, run `python3 tools/render_blocks.py` and commit the images
+(`--check` reports outdated ones). A new block must first be added to `BLOCKS` in that script with
+its official German label; `--check-labels` compares all labels with mBlock's translation CDN.
 
 ## mBlock / mBot technical notes
 

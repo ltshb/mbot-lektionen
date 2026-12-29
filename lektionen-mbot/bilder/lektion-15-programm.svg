@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="378.23" height="940.5" viewBox="0 0 504.3 1254" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,22 a20,20 0 0 1 20,-20 H190.02 a20,20 0 0 1 20,20 V70 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="43.6" fill="#fff" textLength="66.69" lengthAdjust="spacingAndGlyphs">definiere</text>
+<path d="M84.69,18 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H198.02 a4,4 0 0 1 4,4 V58 a4,4 0 0 1 -4,4 H132.69 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H88.69 a4,4 0 0 1 -4,-4 z" fill="#ff4d6a" stroke="#ff3355"/>
+<text x="92.69" y="43.6" fill="#fff" textLength="101.33" lengthAdjust="spacingAndGlyphs">Hüftschwung</text>
+<path d="M2,78 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H158 a4,4 0 0 1 4,4 V118 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V214 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H158 a4,4 0 0 1 4,4 V246 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="103.6" fill="#fff" textLength="83.58" lengthAdjust="spacingAndGlyphs">wiederhole</text>
+<rect x="101.58" y="82" width="40" height="32" rx="16" fill="#fff" stroke="#cf8b17"/>
+<text x="117.14" y="103.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">2</text>
+<path d="M18,126 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H486.77 a4,4 0 0 1 4,4 V166 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(26 137)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="58" y="151.6" fill="#fff" textLength="164.5" lengthAdjust="spacingAndGlyphs">nach links drehen mit</text>
+<rect x="230.5" y="130" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="241.6" y="151.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">60</text>
+<text x="278.5" y="151.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="397.62" y="130" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="408.62" y="151.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.2</text>
+<text x="449.86" y="151.6" fill="#fff" textLength="32.91" lengthAdjust="spacingAndGlyphs">Sek.</text>
+<path d="M18,174 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H492.1 a4,4 0 0 1 4,4 V214 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(26 185)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="58" y="199.6" fill="#fff" textLength="176.05" lengthAdjust="spacingAndGlyphs">nach rechts drehen mit</text>
+<rect x="242.05" y="178" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="253.15" y="199.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">60</text>
+<text x="290.05" y="199.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="409.17" y="178" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="420.17" y="199.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.2</text>
+<text x="461.41" y="199.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">sek</text>
+<g transform="translate(130 225)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+<path d="M2,304 a20,20 0 0 1 20,-20 H177.58 a20,20 0 0 1 20,20 V352 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="325.6" fill="#fff" textLength="66.69" lengthAdjust="spacingAndGlyphs">definiere</text>
+<path d="M84.69,300 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V340 a4,4 0 0 1 -4,4 H132.69 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H88.69 a4,4 0 0 1 -4,-4 z" fill="#ff4d6a" stroke="#ff3355"/>
+<text x="92.69" y="325.6" fill="#fff" textLength="88.9" lengthAdjust="spacingAndGlyphs">Hin und her</text>
+<path d="M2,360 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H498.3 a4,4 0 0 1 4,4 V400 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(10 371)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="385.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">mit</text>
+<rect x="74" y="364" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="85.1" y="385.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="122" y="385.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="241.12" y="364" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="252.12" y="385.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.4</text>
+<text x="293.36" y="385.6" fill="#fff" textLength="200.94" lengthAdjust="spacingAndGlyphs">Sekunden vorwärts fahren</text>
+<path d="M2,408 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H464.53 a4,4 0 0 1 4,4 V448 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(10 419)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="433.6" fill="#fff" textLength="162.7" lengthAdjust="spacingAndGlyphs">Rückwärts fahren mit</text>
+<rect x="212.7" y="412" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="223.81" y="433.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="260.7" y="433.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="379.82" y="412" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="390.82" y="433.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.4</text>
+<text x="432.06" y="433.6" fill="#fff" textLength="28.46" lengthAdjust="spacingAndGlyphs">Sek</text>
+<path d="M2,506 a20,20 0 0 1 20,-20 H158.03 a20,20 0 0 1 20,20 V554 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="527.6" fill="#fff" textLength="66.69" lengthAdjust="spacingAndGlyphs">definiere</text>
+<path d="M84.69,502 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H166.03 a4,4 0 0 1 4,4 V542 a4,4 0 0 1 -4,4 H132.69 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H88.69 a4,4 0 0 1 -4,-4 z" fill="#ff4d6a" stroke="#ff3355"/>
+<text x="92.69" y="527.6" fill="#fff" textLength="69.34" lengthAdjust="spacingAndGlyphs">Pirouette</text>
+<path d="M2,562 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H362.96 a4,4 0 0 1 4,4 V602 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(10 573)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="587.6" fill="#fff" textLength="32" lengthAdjust="spacingAndGlyphs">LED</text>
+<rect x="82" y="566" width="62.69" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="92" y="587.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">alle</text>
+<path d="M125.69,579 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="152.69" y="587.6" fill="#fff" textLength="62.24" lengthAdjust="spacingAndGlyphs">in Farbe</text>
+<rect x="222.93" y="566" width="40" height="32" rx="16" fill="#cc33ff" stroke="#fff"/>
+<text x="270.93" y="587.6" fill="#fff" textLength="88.03" lengthAdjust="spacingAndGlyphs">einschalten</text>
+<path d="M2,610 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H476.1 a4,4 0 0 1 4,4 V650 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(10 621)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="635.6" fill="#fff" textLength="176.05" lengthAdjust="spacingAndGlyphs">nach rechts drehen mit</text>
+<rect x="226.05" y="614" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="237.15" y="635.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">70</text>
+<text x="274.05" y="635.6" fill="#fff" textLength="111.12" lengthAdjust="spacingAndGlyphs">% Leistung für</text>
+<rect x="393.17" y="614" width="44.24" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="404.17" y="635.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">1.5</text>
+<text x="445.41" y="635.6" fill="#fff" textLength="26.69" lengthAdjust="spacingAndGlyphs">sek</text>
+<path d="M2,708 a20,20 0 0 1 20,-20 H136.69 a20,20 0 0 1 20,20 V756 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="729.6" fill="#fff" textLength="66.69" lengthAdjust="spacingAndGlyphs">definiere</text>
+<path d="M84.69,704 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H144.69 a4,4 0 0 1 4,4 V744 a4,4 0 0 1 -4,4 H132.69 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H88.69 a4,4 0 0 1 -4,-4 z" fill="#ff4d6a" stroke="#ff3355"/>
+<text x="92.69" y="729.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">Tusch</text>
+<path d="M2,764 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H355.63 a4,4 0 0 1 4,4 V804 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(10 775)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="789.6" fill="#fff" textLength="85.36" lengthAdjust="spacingAndGlyphs">spiele Note</text>
+<rect x="135.36" y="768" width="56.45" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="145.36" y="789.6" fill="#fff" textLength="20.45" lengthAdjust="spacingAndGlyphs">C5</text>
+<path d="M172.81,781 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="199.81" y="789.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="229.14" y="768" width="53.14" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="240.14" y="789.6" fill="#575e75" textLength="31.14" lengthAdjust="spacingAndGlyphs">0.25</text>
+<text x="290.27" y="789.6" fill="#fff" textLength="61.36" lengthAdjust="spacingAndGlyphs">Schläge</text>
+<path d="M2,812 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H354.75 a4,4 0 0 1 4,4 V852 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(10 823)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="837.6" fill="#fff" textLength="85.36" lengthAdjust="spacingAndGlyphs">spiele Note</text>
+<rect x="135.36" y="816" width="55.57" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="145.36" y="837.6" fill="#fff" textLength="19.57" lengthAdjust="spacingAndGlyphs">E5</text>
+<path d="M171.93,829 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="198.93" y="837.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="228.26" y="816" width="53.14" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="239.26" y="837.6" fill="#575e75" textLength="31.14" lengthAdjust="spacingAndGlyphs">0.25</text>
+<text x="289.39" y="837.6" fill="#fff" textLength="61.36" lengthAdjust="spacingAndGlyphs">Schläge</text>
+<path d="M2,860 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H347.63 a4,4 0 0 1 4,4 V900 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(10 871)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="885.6" fill="#fff" textLength="85.36" lengthAdjust="spacingAndGlyphs">spiele Note</text>
+<rect x="135.36" y="864" width="57.34" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="145.36" y="885.6" fill="#fff" textLength="21.34" lengthAdjust="spacingAndGlyphs">G5</text>
+<path d="M173.7,877 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="200.7" y="885.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="230.03" y="864" width="44.24" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="241.03" y="885.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.5</text>
+<text x="282.27" y="885.6" fill="#fff" textLength="61.36" lengthAdjust="spacingAndGlyphs">Schläge</text>
+<path d="M2,956 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V1000 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="985.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 969)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="985.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,1008 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H115.33 a4,4 0 0 1 4,4 V1048 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="1033.6" fill="#fff" textLength="101.33" lengthAdjust="spacingAndGlyphs">Hüftschwung</text>
+<path d="M2,1056 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H102.9 a4,4 0 0 1 4,4 V1096 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="1081.6" fill="#fff" textLength="88.9" lengthAdjust="spacingAndGlyphs">Hin und her</text>
+<path d="M2,1104 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H83.34 a4,4 0 0 1 4,4 V1144 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="1129.6" fill="#fff" textLength="69.34" lengthAdjust="spacingAndGlyphs">Pirouette</text>
+<path d="M2,1152 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H115.33 a4,4 0 0 1 4,4 V1192 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="1177.6" fill="#fff" textLength="101.33" lengthAdjust="spacingAndGlyphs">Hüftschwung</text>
+<path d="M2,1200 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H62 a4,4 0 0 1 4,4 V1240 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff6680" stroke="#ff3355"/>
+<text x="10" y="1225.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">Tusch</text>
+</svg>

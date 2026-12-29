@@ -95,6 +95,11 @@ Immer wieder:
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-14-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn mBot (mCore) startet
   wiederhole fortlaufend
@@ -115,6 +120,8 @@ wenn mBot (mCore) startet
     wenn < [C] der IR-Fernbedienung gedrückt? >, dann
       LED [alle] in Farbe [grün] einschalten
 ```
+
+</details>
 
 ## Probier es aus!
 

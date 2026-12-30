@@ -49,6 +49,12 @@ mBot track (`lektionen-mbot/`), one new concept per lesson:
 18. Listen (Live only) → Schatzsuche
 19. Zustände/Modi (+ `mod`) → Alles-Könner (final project, Diplom)
 
+Bonus lessons (Teil 4), need the "Servo Pack" add-on; the Diplom does not depend on them:
+
+20. Servo + Winkel (+ RGB-LED-Modul) → Kopfschüttel-Katze
+21. Messen, merken, vergleichen (Sensor auf dem Servo) → Radar-Kopf
+22. Regelkreis → folgt der Hand
+
 `lektionen-mbot/block-spickzettel.md` maps every mBot-palette block to the lesson that teaches it.
 Keep it in sync when adding or changing lessons.
 
@@ -67,9 +73,10 @@ football game (Fußballspiel) step by step, each adding one concept to the same 
 lektionen-mbot/          Lessons for the physical mBot robot
   README.md              Lernpfad / index of all lessons
   00-vorbereitung.md     One-time setup (referenced by every lesson, keeps them short)
-  lektion-01-*.md ...     One file per lesson (01–19)
+  lektion-01-*.md ...     One file per lesson (01–22)
   block-spickzettel.md   Kid-facing reference of all mBot blocks, linked to lessons
   bilder/                Generated SVG images of the programs
+  zeichnungen/           Hand-made SVG drawings (cable plan, plug check); not touched by the script
 lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figuren) on the stage
   (same layout)          Concepts 1–5, then a football game in lessons 6–10;
                          "wenn [grüne Flagge] geklickt wird" instead of
@@ -120,6 +127,13 @@ its official German label; `--check-labels` compares all labels with mBlock's tr
   Add-ons in the standard kit: ultrasonic sensor (usually port 3) and line follower (usually port 2).
   Lessons 4–5 and many later ones need the ultrasonic sensor; lesson 13 needs the line follower;
   lesson 14 the IR remote that ships with the kit.
+- **Servo Pack add-on (lessons 20–22):** built as the manual's "Head-Shaking Cat": servo at the front
+  carrying the ultrasonic sensor, RGB LED module (4 LEDs) at the back as tail light. Wiring in all
+  three lessons: RGB LED module port 1, line follower port 2, ultrasonic port 3, RJ25 adapter port 4
+  with the servo in slot 2. The manual wires ultrasonic to 1 and the LED module to 3; the lessons
+  swap these so the ultrasonic sensor stays on port 3 as in lessons 1–19. Angles: 90 ahead, 130
+  left, 50 right (not tested on hardware; lesson 20 lets the child check the direction and swap
+  the values).
 - **German block labels — use the exact mBlock wording.** mBlock overrides Scratch's built-in German
   translations with its own, so labels differ from Scratch (e.g. `wenn < >, dann`, *not* `falls`;
   `wiederhole (10)`, *not* `wiederhole … mal`; `gebe … aus`, *not* `sage`). The source of truth is
@@ -136,7 +150,9 @@ its official German label; `--check-labels` compares all labels with mBlock's tr
   `mit (50)% Leistung für (1) Sekunden vorwärts fahren`, `Rückwärts fahren mit (50)% Leistung für (1) Sek`,
   `nach links drehen mit (50)% Leistung für (1) Sek.`, `nach rechts drehen mit (50)% Leistung für (1) sek`,
   `[fahre vorwärts] mit (50) % Leistung`, `linkes Rad dreht mit (50)% der Leistung, rechtes Rad mit (50) %`,
-  `stoppe Bewegung`, `ultrasonic sensor [port3] distance(cm)` (untranslated in German!),
+  `stoppe Bewegung`, `Servo [port4] [slot2] auf (90) Grad eingestellt`,
+  `RGB-LED [port1] leuchtet an Position [alle / alles] in den Farben Rot (255) Grün (0) Blau (0)`,
+  `ultrasonic sensor [port3] distance(cm)` (untranslated in German!),
   `Licht-Sensor [on-board] Lichtstärke`, `Linien-Verfolgungs-Sensor [port2] gebe Wert`,
   `Ist Linien-Verfolgungs-Sensor [port2] [linke Seite] auf [schwarz] gesetzt?`,
   `wenn OnBoard Taste [gedrückt]?` (a boolean, despite starting with "wenn"),

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="353.05" height="94.5" viewBox="0 0 470.74 126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H219.34 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="205.34" lengthAdjust="spacingAndGlyphs">wenn mBot (mCore) startet</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H464.74 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(10 83)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="42" y="97.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="94.46" y="76" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="104.46" y="97.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M151.46,89 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="178.46" y="76" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="188.46" y="97.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M232.81,89 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="259.81" y="97.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="291.81" y="76" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="302.91" y="97.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">90</text>
+<text x="339.81" y="97.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+</svg>

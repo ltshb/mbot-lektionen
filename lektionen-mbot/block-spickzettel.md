@@ -9,7 +9,8 @@ hast, was er macht.
 `( )` = Feld für eine Zahl oder ein Wort · `[ ]` = Feld zum Auswählen ·
 `< >` = sechseckige Lücke für eine Frage
 
-**Abkürzungen:** **L3** = Lektion 3 · 🔌 = funktioniert **nur im Live-Modus**
+**Abkürzungen:** **L3** = Lektion 3 · 🔌 = funktioniert **nur im Live-Modus** ·
+🐱 = braucht das **Servo-Paket** (Zusatz-Paket)
 
 ---
 
@@ -32,6 +33,7 @@ hast, was er macht.
 | „LED [alle] in Farbe [ ] einschalten“ | schaltet die LEDs in einer Farbe ein (alle, links oder rechts) | [L1](lektion-01-erste-schritte.md) |
 | „LED [alle] in Farbe [ ] für (1) Sekunden einschalten“ | leuchtet eine Weile, dann wieder aus | [L1](lektion-01-erste-schritte.md) |
 | „Einschalten [alle] Licht mit Farbe Rot (255) Grün (0) Blau (0)“ | mischt eine Farbe aus Rot, Grün und Blau (0 bis 255). **0, 0, 0 = aus** | [L8](lektion-08-zufall-flaschendrehen.md) |
+| „RGB-LED [port1] leuchtet an Position [alle / alles] in den Farben Rot (255) Grün (0) Blau (0)“ 🐱 | mischt eine Farbe für das RGB-LED-Modul mit den 4 Lichtern. **0, 0, 0 = aus** | [L20](lektion-20-servo-kopfschuettel-katze.md) |
 | „spiele Note [C4] für (0.25) Schläge“ | spielt eine Musik-Note | [L1](lektion-01-erste-schritte.md) |
 | „Spiele Ton in Frequenz (700) Hz für (1) Sek“ | spielt einen Ton mit einer bestimmten Höhe (kleine Zahl = tief, große Zahl = hoch) | [L9](lektion-09-rechnen-hand-theremin.md) |
 
@@ -46,6 +48,7 @@ hast, was er macht.
 | „[fahre vorwärts] mit (50) % Leistung“ | fährt **ohne Ende**, bis ein anderer Befehl kommt (vorwärts, rückwärts, links, rechts) | [L6](lektion-06-fernsteuerung-mit-tasten.md) |
 | „linkes Rad dreht mit (50)% der Leistung, rechtes Rad mit (50) %“ | steuert jedes Rad einzeln – für Kurven | [L13](lektion-13-linienfolger.md) |
 | „stoppe Bewegung“ | hält sofort an | [L2](lektion-02-der-mbot-faehrt.md) |
+| „Servo [port4] [slot2] auf (90) Grad eingestellt“ 🐱 | dreht den Servo auf einen Winkel von 0 bis 180 | [L20](lektion-20-servo-kopfschuettel-katze.md) |
 
 ## Fühlen – die Sensoren 👀
 
@@ -140,11 +143,14 @@ nichts:
 
 - **Aussehen**: alle Blöcke mit **„LED-Panel“** oder **„LED-Matrix“** (ein
   Zusatz-Bildschirm für Gesichter und Text).
-- Blöcke für **Servo**, **Ventilator (Fan)**, **Gleichstrommotor** an weiteren
-  Anschlüssen, **LED-Streifen**, **RGB-LED** an einem Anschluss,
-  **Sieben-Segment-Anzeige**, **Temperatur-**, **Feuchtigkeits-**, **Schall-**,
-  **Gas-**, **Flammen-** und **Bewegungs-Sensor**, **Joystick**,
-  **Potentiometer**, **Kompass** und **Gyroskop**.
+- Blöcke für **Ventilator (Fan)**, **Gleichstrommotor** an weiteren
+  Anschlüssen, **LED-Streifen**, **Sieben-Segment-Anzeige**, **Temperatur-**,
+  **Feuchtigkeits-**, **Schall-**, **Gas-**, **Flammen-** und
+  **Bewegungs-Sensor**, **Joystick**, **Potentiometer**, **Kompass** und
+  **Gyroskop**.
+
+Die Blöcke mit 🐱 (**Servo** und **RGB-LED** an einem Anschluss) brauchst du nur
+mit dem **Servo-Paket**, ab [Lektion 20](lektion-20-servo-kopfschuettel-katze.md).
 
 Hast du später mal so ein Zusatz-Teil, kannst du diese Blöcke genauso benutzen
 wie die anderen – du weißt ja jetzt, wie es geht! 😉

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="680" viewBox="0 0 760 680" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#222">
+<rect width="760" height="680" fill="#fff"/>
+
+<path d="M262 238H190V113" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round"/><path d="M262 238H190V113" fill="none" stroke="#9a9a9a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M262 308H150V600H290" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round"/><path d="M262 308H150V600H290" fill="none" stroke="#a45ee5" stroke-width="7" stroke-linejoin="round"/>
+<path d="M498 238H535V168H350V112" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round"/><path d="M498 238H535V168H350V112" fill="none" stroke="#2f7fd6" stroke-width="7" stroke-linejoin="round"/>
+<path d="M498 308H590V390" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round"/><path d="M498 308H590V390" fill="none" stroke="#35a853" stroke-width="7" stroke-linejoin="round"/>
+<path d="M685 392V77H505" fill="none" stroke="#222" stroke-width="3"/>
+<path d="M690 392V72H505" fill="none" stroke="#e02020" stroke-width="3"/>
+<path d="M695 392V67H505" fill="none" stroke="#c9c9e6" stroke-width="3"/>
+<rect x="270" y="190" width="220" height="290" rx="14" fill="#3f3e44" stroke="#222" stroke-width="1.5"/>
+<circle cx="284" cy="204" r="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="476" cy="204" r="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="284" cy="466" r="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="476" cy="466" r="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="380" y="330" text-anchor="middle" font-size="22" fill="#fff" font-weight="bold">mBot</text>
+<text x="380" y="352" text-anchor="middle" font-size="14" fill="#fff">(von oben)</text>
+<rect x="256" y="210" width="56" height="56" rx="4" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<rect x="261" y="215" width="23" height="23" fill="#e6ea35" stroke="#222"/>
+<rect x="284" y="215" width="23" height="23" fill="#4fa0de" stroke="#222"/>
+<rect x="261" y="238" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<rect x="284" y="238" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<circle cx="284" cy="238" r="13" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="284" y="244" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">2</text>
+<rect x="256" y="280" width="56" height="56" rx="4" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<rect x="261" y="285" width="23" height="23" fill="#e6ea35" stroke="#222"/>
+<rect x="284" y="285" width="23" height="23" fill="#4fa0de" stroke="#222"/>
+<rect x="261" y="308" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<rect x="284" y="308" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<circle cx="284" cy="308" r="13" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="284" y="314" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">1</text>
+<rect x="448" y="210" width="56" height="56" rx="4" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<rect x="453" y="215" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<rect x="476" y="215" width="23" height="23" fill="#3b3a3f" stroke="#222"/>
+<rect x="453" y="238" width="23" height="23" fill="#4fa0de" stroke="#222"/>
+<rect x="476" y="238" width="23" height="23" fill="#e6ea35" stroke="#222"/>
+<circle cx="476" cy="238" r="13" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="476" y="244" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">3</text>
+<rect x="448" y="280" width="56" height="56" rx="4" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<rect x="453" y="285" width="23" height="23" fill="#ffffff" stroke="#222"/>
+<rect x="476" y="285" width="23" height="23" fill="#3b3a3f" stroke="#222"/>
+<rect x="453" y="308" width="23" height="23" fill="#4fa0de" stroke="#222"/>
+<rect x="476" y="308" width="23" height="23" fill="#e6ea35" stroke="#222"/>
+<circle cx="476" cy="308" r="13" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="476" y="314" text-anchor="middle" font-size="18" fill="#222" font-weight="bold">4</text>
+<rect x="262" y="352" width="34" height="20" rx="4" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<rect x="262" y="378" width="34" height="20" rx="4" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="304" y="381" text-anchor="start" font-size="13" fill="#fff">Motoren</text>
+<rect x="262" y="418" width="34" height="22" rx="4" fill="#bbb" stroke="#222" stroke-width="1.5"/>
+<text x="304" y="434" text-anchor="start" font-size="13" fill="#fff">Schalter</text>
+<rect x="450" y="356" width="54" height="48" rx="4" fill="#cfcfcf" stroke="#222" stroke-width="1.5"/>
+<text x="477" y="385" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">USB</text>
+<rect x="276" y="28" width="150" height="84" rx="10" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="314" cy="64" r="25" fill="#d5d5d5" stroke="#222" stroke-width="1.5"/>
+<circle cx="388" cy="64" r="25" fill="#d5d5d5" stroke="#222" stroke-width="1.5"/>
+<circle cx="314" cy="64" r="15" fill="#999" stroke="#222" stroke-width="1.5"/>
+<circle cx="388" cy="64" r="15" fill="#999" stroke="#222" stroke-width="1.5"/>
+<rect x="338" y="98" width="26" height="16" rx="4" fill="#e6ea35" stroke="#222" stroke-width="1.5"/>
+<text x="351" y="20" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">Ultraschallsensor</text>
+<rect x="440" y="48" width="66" height="46" rx="5" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<circle cx="460" cy="71" r="11" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="473" y="40" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">Servo</text>
+<rect x="130" y="56" width="120" height="56" rx="8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<rect x="177" y="98" width="26" height="16" rx="4" fill="#4fa0de" stroke="#222" stroke-width="1.5"/>
+<text x="190" y="48" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">Linienfolger</text>
+<text x="190" y="86" text-anchor="middle" font-size="13" fill="#fff">(unten am mBot)</text>
+<rect x="292" y="566" width="180" height="68" rx="8" fill="#f4f4f4" stroke="#222" stroke-width="1.5"/>
+<rect x="280" y="588" width="24" height="26" rx="4" fill="#e6ea35" stroke="#222" stroke-width="1.5"/>
+<circle cx="335" cy="600" r="12" fill="#ff5050" stroke="#222" stroke-width="1.5"/>
+<circle cx="371" cy="600" r="12" fill="#ffb020" stroke="#222" stroke-width="1.5"/>
+<circle cx="407" cy="600" r="12" fill="#40c060" stroke="#222" stroke-width="1.5"/>
+<circle cx="443" cy="600" r="12" fill="#5080ff" stroke="#222" stroke-width="1.5"/>
+<text x="382" y="656" text-anchor="middle" font-size="15" fill="#222" font-weight="bold">RGB-LED-Modul (Rücklicht)</text>
+<rect x="560" y="392" width="170" height="92" rx="8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<rect x="577" y="384" width="26" height="20" rx="4" fill="#3b3a3f" stroke="#222" stroke-width="1.5"/>
+<rect x="578" y="386" width="12" height="16" rx="0" fill="#4fa0de" stroke="#222" stroke-width="1.5"/>
+<rect x="590" y="386" width="12" height="16" rx="0" fill="#e6ea35" stroke="#222" stroke-width="1.5"/>
+<rect x="665" y="398" width="50" height="24" rx="4" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="690" y="415" text-anchor="middle" font-size="13" fill="#222" font-weight="bold">Slot 2</text>
+<rect x="665" y="446" width="50" height="24" rx="4" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="690" y="463" text-anchor="middle" font-size="13" fill="#222">Slot 1</text>
+<text x="610" y="440" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">Adapter</text>
+<text x="20" y="30" text-anchor="start" font-size="16" fill="#777" font-weight="bold">VORNE</text>
+<text x="20" y="665" text-anchor="start" font-size="16" fill="#777" font-weight="bold">HINTEN</text>
+</svg>

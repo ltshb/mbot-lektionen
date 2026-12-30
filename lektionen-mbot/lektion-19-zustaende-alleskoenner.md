@@ -303,5 +303,9 @@ Erfinde eigene Projekte! Ein paar Ideen:
 - 🎯 Ein **Geschicklichkeitsspiel** mit Punkten und Stoppuhr
 - 🐕 Ein **Roboter-Haustier**, das schläft, spielt und „Hunger“ hat
 
+Hast du das **Zusatz-Paket mit dem Servo**? Dann geht es mit drei Bonus-Lektionen
+weiter: In **[Lektion 20](lektion-20-servo-kopfschuettel-katze.md)** bekommt dein
+mBot einen Katzenkopf, der sich dreht! 🐱
+
 Alle Blöcke auf einen Blick findest du im
 **[Block-Spickzettel](block-spickzettel.md)**. Viel Spaß beim Erfinden! 🚀

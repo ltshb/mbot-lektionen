@@ -9,7 +9,8 @@ Konzept ein und endet mit einem kleinen Programm, das direkt auf dem mBot läuft
 
 Es gibt zwei Lernpfade:
 
-- 🤖 **Mit dem mBot-Roboter (19 Lektionen, von null bis zum eigenen Roboter-Projekt):**
+- 🤖 **Mit dem mBot-Roboter (19 Lektionen, von null bis zum eigenen Roboter-Projekt,
+  plus 3 Bonus-Lektionen mit dem Servo-Zusatz-Paket):**
   [lektionen-mbot/README.md](lektionen-mbot/README.md)
   (Einrichtung: [lektionen-mbot/00-vorbereitung.md](lektionen-mbot/00-vorbereitung.md),
   Nachschlagen: [lektionen-mbot/block-spickzettel.md](lektionen-mbot/block-spickzettel.md))

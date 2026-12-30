@@ -54,6 +54,18 @@ Ende macht dein mBot jedes Mal etwas Cooles.
 | 18 | [Die Schatzsuche](lektion-18-listen-schatzsuche.md) | Listen | Merkt sich einen Weg und fährt ihn nach | 🏅 Gedächtnis-Künstler |
 | 19 | [Der Alles-Könner](lektion-19-zustaende-alleskoenner.md) | Zustände (Modi) | Wechselt per Knopf zwischen vier Modi | 🎓 Diplom! |
 
+### Teil 4: Bonus mit dem Servo-Paket 🐱
+
+Für diese Lektionen brauchst du ein **Zusatz-Paket**: das *mBot Add-on Pack
+„Servo Pack“* (auch „Cat Robot 3-in-1“). Es ist **nicht** im normalen
+mBot-Karton. Du hast es nicht? Kein Problem, dein Diplom bekommst du auch ohne.
+
+| # | Lektion | Was du lernst | Was dein mBot am Ende macht | Abzeichen |
+|---|---------|---------------|------------------------------|-----------|
+| 20 | [Die Kopfschüttel-Katze](lektion-20-servo-kopfschuettel-katze.md) | Servo-Motor + Winkel | Schüttelt den Kopf, wenn du zu nahe kommst | 🏅 Katzen-Mechaniker |
+| 21 | [Der Radar-Kopf](lektion-21-radar-kopf.md) | Messen, merken, vergleichen | Findet heraus, auf welcher Seite deine Hand ist | 🏅 Radar-Forscher |
+| 22 | [Folge der Hand!](lektion-22-folge-der-hand.md) | Regelkreis | Folgt deiner Hand durch das Zimmer | 🏅 Katzen-Flüsterer |
+
 ### Zum Nachschlagen
 
 - **[Block-Spickzettel](block-spickzettel.md)** – alle mBot-Blöcke auf einen
@@ -63,7 +75,9 @@ Ende macht dein mBot jedes Mal etwas Cooles.
 
 Am Ende jeder Lektion bekommst du ein **Abzeichen**. Mal dir eine
 Abzeichen-Karte auf ein Blatt Papier und mal jedes Abzeichen ab, das du
-geschafft hast. Wer alle 18 Abzeichen hat und Lektion 19 schafft, bekommt das **mBot-Programmier-Diplom**! 🎓
+geschafft hast. Wer die 18 Abzeichen aus Teil 1 bis 3 hat und
+Lektion 19 schafft, bekommt das **mBot-Programmier-Diplom**! 🎓 In Teil 4 warten
+noch drei Bonus-Abzeichen.
 
 ## Zwei kleine Regeln
 

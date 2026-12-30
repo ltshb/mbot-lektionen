@@ -45,6 +45,7 @@ LEDS = ["alle", "links", "rechts"]
 PRESSED = ["gedrückt", "loslassen"]
 KEYS = ["Leertaste", "Pfeil nach links", "Pfeil nach rechts", "Pfeil nach unten", "Pfeil nach oben"]
 PORTS = ["port1", "port2", "port3", "port4"]
+SLOTS = ["slot1", "slot2"]
 NAME = None  # free name: variable, list or message
 
 # NUM fields take numbers only, TEXT fields also words; both accept round blocks.
@@ -71,6 +72,9 @@ BLOCKS = [
     ("mcore_show_led_rgb", "zeigen", "stack",
      "[ICON]Einschalten [LED_POSTION] Licht mit Farbe Rot [R] Grün [G] Blau [B]",
      [menu(LEDS, "MCORE_SHOW_LED_TIME_LED_POSTION_"), NUM, NUM, NUM]),
+    ("mcore_show_external_led_rgb", "zeigen", "stack",
+     "[ICON]RGB-LED [PORT] leuchtet an Position [LED_POSTION] in den Farben Rot [R] Grün [G] Blau [B]",
+     [menu(PORTS), menu(["alle / alles", *"1234"], "MCORE_SHOW_EXTERNAL_LED_TIME_LED_POSTION_"), NUM, NUM, NUM]),
     ("mcore_sound_play_note", "zeigen", "stack", "[ICON] spiele Note [NOTE] für [BEAT] Schläge",
      [menu(NOTES, "MCORE_SOUND_PLAY_NOTE_NOTE_"), NUM]),
     ("mcore_sound_play_hz", "zeigen", "stack", "[ICON]Spiele Ton in Frequenz [HZ] Hz für [TIME] Sek", [NUM, NUM]),
@@ -83,7 +87,10 @@ BLOCKS = [
     ("mcore_move_wheel_speed", "aktion", "stack",
      "[ICON]linkes Rad dreht mit [POWER_LEFT]% der Leistung, rechtes Rad mit [POWER_RIGHT] %", [NUM, NUM]),
     ("mcore_move_stop", "aktion", "stack", "[ICON] stoppe Bewegung", []),
-    # The ports of these two sensors have no German translation of their own.
+    # The ports and slots of the servo, the RGB LED module and the next two sensors have no
+    # German translation of their own.
+    ("mcore_run_servo", "aktion", "stack", "[ICON]Servo[PORT] [SLOT] auf [DEGREE] Grad eingestellt",
+     [menu(PORTS), menu(SLOTS), NUM]),
     ("mcore_detect_external_ultrasonic", "fuehlen", "reporter", "[ICON]ultrasonic sensor [PORT] distance(cm)", [menu(PORTS)]),
     ("mcore_event_external_linefollower", "fuehlen", "boolean",
      "[ICON]Ist Linien-Verfolgungs-Sensor [PORT] [LINEFOLLOW_STATE] auf [BLACK_WHITE] gesetzt?",
@@ -114,6 +121,7 @@ BLOCKS = [
     ("OPERATORS_GT", "operatoren", "boolean", "%1 > %2", [TEXT, TEXT]),
     ("OPERATORS_EQUALS", "operatoren", "boolean", "%1 = %2", [TEXT, TEXT]),
     ("OPERATORS_AND", "operatoren", "boolean", "%1 und %2", [BOOL, BOOL]),
+    ("OPERATORS_OR", "operatoren", "boolean", "%1 oder %2", [BOOL, BOOL]),
     ("OPERATORS_NOT", "operatoren", "boolean", "nicht %1", [BOOL]),
     ("DATA_SETVARIABLETO", "variablen", "stack", "setze %1 auf %2", [menu(NAME), TEXT]),
     ("DATA_CHANGEVARIABLEBY", "variablen", "stack", "ändere %1 um %2", [menu(NAME), NUM]),

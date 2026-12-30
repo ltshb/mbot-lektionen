@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="698.11" height="796.5" viewBox="0 0 930.82 1062" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H219.34 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="205.34" lengthAdjust="spacingAndGlyphs">wenn mBot (mCore) startet</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V1016 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V1048 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="97.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H489.42 a4,4 0 0 1 4,4 V160 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(26 131)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="58" y="145.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="110.46" y="124" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="120.46" y="145.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M167.46,137 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="194.46" y="124" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="204.46" y="145.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M248.81,137 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="275.81" y="145.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="307.81" y="124" width="48.69" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="318.81" y="145.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">130</text>
+<text x="364.5" y="145.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+<path d="M18,168 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H219.15 a4,4 0 0 1 4,4 V208 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="193.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">warte</text>
+<rect x="75.79" y="172" width="44.24" height="32" rx="16" fill="#fff" stroke="#cf8b17"/>
+<text x="86.79" y="193.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.4</text>
+<text x="128.03" y="193.6" fill="#fff" textLength="87.12" lengthAdjust="spacingAndGlyphs">Sekunde(n)</text>
+<path d="M18,216 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H579.87 a4,4 0 0 1 4,4 V264 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="26" y="245.6" fill="#fff" textLength="40.02" lengthAdjust="spacingAndGlyphs">setze</text>
+<rect x="74.02" y="224" width="77.79" height="32" rx="4" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="84.02" y="245.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">Links</text>
+<path d="M132.81,237 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="159.81" y="245.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<path d="M211.81,220 H555.87 a20,20 0 0 1 0,40 H211.81 a20,20 0 0 1 0,-40 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(205.81 231)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="237.81" y="245.6" fill="#fff" textLength="133.38" lengthAdjust="spacingAndGlyphs">ultrasonic sensor</text>
+<rect x="379.18" y="224" width="76" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="389.18" y="245.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port3</text>
+<path d="M436.18,237 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="463.18" y="245.6" fill="#fff" textLength="98.69" lengthAdjust="spacingAndGlyphs">distance(cm)</text>
+<path d="M18,272 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H480.74 a4,4 0 0 1 4,4 V312 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(26 283)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="58" y="297.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="110.46" y="276" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="120.46" y="297.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M167.46,289 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="194.46" y="276" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="204.46" y="297.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M248.81,289 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="275.81" y="297.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="307.81" y="276" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="318.91" y="297.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="355.81" y="297.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+<path d="M18,320 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H219.15 a4,4 0 0 1 4,4 V360 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="345.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">warte</text>
+<rect x="75.79" y="324" width="44.24" height="32" rx="16" fill="#fff" stroke="#cf8b17"/>
+<text x="86.79" y="345.6" fill="#575e75" textLength="22.24" lengthAdjust="spacingAndGlyphs">0.4</text>
+<text x="128.03" y="345.6" fill="#fff" textLength="87.12" lengthAdjust="spacingAndGlyphs">Sekunde(n)</text>
+<path d="M18,368 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H591.42 a4,4 0 0 1 4,4 V416 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="26" y="397.6" fill="#fff" textLength="40.02" lengthAdjust="spacingAndGlyphs">setze</text>
+<rect x="74.02" y="376" width="89.34" height="32" rx="4" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="84.02" y="397.6" fill="#fff" textLength="53.34" lengthAdjust="spacingAndGlyphs">Rechts</text>
+<path d="M144.36,389 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="171.36" y="397.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<path d="M223.36,372 H567.42 a20,20 0 0 1 0,40 H223.36 a20,20 0 0 1 0,-40 z" fill="#4cbfe6" stroke="#2a9dc4"/>
+<g transform="translate(217.36 383)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="249.36" y="397.6" fill="#fff" textLength="133.38" lengthAdjust="spacingAndGlyphs">ultrasonic sensor</text>
+<rect x="390.74" y="376" width="76" height="32" rx="4" fill="#4cbfe6" stroke="#2a9dc4"/>
+<text x="400.74" y="397.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port3</text>
+<path d="M447.74,389 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="474.74" y="397.6" fill="#fff" textLength="98.69" lengthAdjust="spacingAndGlyphs">distance(cm)</text>
+<path d="M18,424 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H581.17 a4,4 0 0 1 4,4 V488 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V584 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H581.17 a4,4 0 0 1 4,4 V616 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V936 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H581.17 a4,4 0 0 1 4,4 V968 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="461.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M102.9,428 H494.05 l28,28 l-28,28 H102.9 l-28,-28 z" fill="#59c059" stroke="#389438"/>
+<path d="M110.9,432 H246.03 l24,24 l-24,24 H110.9 l-24,-24 z" fill="#59c059" stroke="#389438"/>
+<path d="M130.9,436 H160.69 a20,20 0 0 1 0,40 H130.9 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="124.9" y="461.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">Links</text>
+<text x="188.69" y="461.6" fill="#fff" textLength="9.34" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<rect x="206.03" y="440" width="40" height="32" rx="16" fill="#fff" stroke="#389438"/>
+<text x="217.14" y="461.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="278.03" y="461.6" fill="#fff" textLength="29.33" lengthAdjust="spacingAndGlyphs">und</text>
+<path d="M339.36,432 H486.05 l24,24 l-24,24 H339.36 l-24,-24 z" fill="#59c059" stroke="#389438"/>
+<path d="M359.36,436 H400.7 a20,20 0 0 1 0,40 H359.36 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="353.36" y="461.6" fill="#fff" textLength="53.34" lengthAdjust="spacingAndGlyphs">Rechts</text>
+<text x="428.7" y="461.6" fill="#fff" textLength="9.34" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<rect x="446.05" y="440" width="40" height="32" rx="16" fill="#fff" stroke="#389438"/>
+<text x="457.15" y="461.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="530.05" y="461.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,496 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H496.74 a4,4 0 0 1 4,4 V536 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(42 507)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="521.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="126.46" y="500" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="136.46" y="521.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M183.46,513 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="210.46" y="500" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="220.46" y="521.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M264.81,513 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="291.81" y="521.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="323.81" y="500" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="334.91" y="521.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">90</text>
+<text x="371.81" y="521.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+<path d="M34,544 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H891.44 a4,4 0 0 1 4,4 V584 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(42 555)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="74" y="569.6" fill="#fff" textLength="72.88" lengthAdjust="spacingAndGlyphs">RGB-LED</text>
+<rect x="154.88" y="548" width="76" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="164.88" y="569.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port1</text>
+<path d="M211.88,561 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="238.88" y="569.6" fill="#fff" textLength="152.03" lengthAdjust="spacingAndGlyphs">leuchtet an Position</text>
+<rect x="398.91" y="548" width="111.62" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="408.91" y="569.6" fill="#fff" textLength="75.62" lengthAdjust="spacingAndGlyphs">alle / alles</text>
+<path d="M491.53,561 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="518.53" y="569.6" fill="#fff" textLength="136.02" lengthAdjust="spacingAndGlyphs">in den Farben Rot</text>
+<rect x="662.54" y="548" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="678.1" y="569.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="710.54" y="569.6" fill="#fff" textLength="38.22" lengthAdjust="spacingAndGlyphs">Grün</text>
+<rect x="756.77" y="548" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="772.32" y="569.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="804.77" y="569.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Blau</text>
+<rect x="847.44" y="548" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="862.99" y="569.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="26" y="613.6" fill="#fff" textLength="42.67" lengthAdjust="spacingAndGlyphs">sonst</text>
+<path d="M34,624 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H374.5 a4,4 0 0 1 4,4 V680 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V776 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H374.5 a4,4 0 0 1 4,4 V808 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V904 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H374.5 a4,4 0 0 1 4,4 V936 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="42" y="657.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M114.9,628 H291.38 l24,24 l-24,24 H114.9 l-24,-24 z" fill="#59c059" stroke="#389438"/>
+<path d="M134.9,632 H164.69 a20,20 0 0 1 0,40 H134.9 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="128.9" y="657.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">Links</text>
+<text x="192.69" y="657.6" fill="#fff" textLength="9.34" lengthAdjust="spacingAndGlyphs">&lt;</text>
+<path d="M230.03,632 H271.38 a20,20 0 0 1 0,40 H230.03 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="224.03" y="657.6" fill="#fff" textLength="53.34" lengthAdjust="spacingAndGlyphs">Rechts</text>
+<text x="323.38" y="657.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M50,688 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H521.42 a4,4 0 0 1 4,4 V728 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H54 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(58 699)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="90" y="713.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="142.46" y="692" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="152.46" y="713.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M199.46,705 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="226.46" y="692" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="236.46" y="713.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M280.81,705 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="307.81" y="713.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="339.81" y="692" width="48.69" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="350.81" y="713.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">130</text>
+<text x="396.5" y="713.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+<path d="M50,736 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H916.13 a4,4 0 0 1 4,4 V776 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H54 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(58 747)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="90" y="761.6" fill="#fff" textLength="72.88" lengthAdjust="spacingAndGlyphs">RGB-LED</text>
+<rect x="170.88" y="740" width="76" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="180.88" y="761.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port1</text>
+<path d="M227.88,753 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="254.88" y="761.6" fill="#fff" textLength="152.03" lengthAdjust="spacingAndGlyphs">leuchtet an Position</text>
+<rect x="414.91" y="740" width="111.62" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="424.91" y="761.6" fill="#fff" textLength="75.62" lengthAdjust="spacingAndGlyphs">alle / alles</text>
+<path d="M507.53,753 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="534.53" y="761.6" fill="#fff" textLength="136.02" lengthAdjust="spacingAndGlyphs">in den Farben Rot</text>
+<rect x="678.54" y="740" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="694.1" y="761.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="726.54" y="761.6" fill="#fff" textLength="38.22" lengthAdjust="spacingAndGlyphs">Grün</text>
+<rect x="772.77" y="740" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="788.32" y="761.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="820.77" y="761.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Blau</text>
+<rect x="863.44" y="740" width="48.69" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="874.44" y="761.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">255</text>
+<text x="42" y="805.6" fill="#fff" textLength="42.67" lengthAdjust="spacingAndGlyphs">sonst</text>
+<path d="M50,816 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H512.74 a4,4 0 0 1 4,4 V856 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H54 a4,4 0 0 1 -4,-4 z" fill="#4a90e2" stroke="#2f74c4"/>
+<g transform="translate(58 827)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="90" y="841.6" fill="#fff" textLength="44.46" lengthAdjust="spacingAndGlyphs">Servo</text>
+<rect x="142.46" y="820" width="76" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="152.46" y="841.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port4</text>
+<path d="M199.46,833 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<rect x="226.46" y="820" width="73.34" height="32" rx="4" fill="#4a90e2" stroke="#2f74c4"/>
+<text x="236.46" y="841.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">slot2</text>
+<path d="M280.81,833 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="307.81" y="841.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="339.81" y="820" width="40" height="32" rx="16" fill="#fff" stroke="#2f74c4"/>
+<text x="350.91" y="841.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">50</text>
+<text x="387.81" y="841.6" fill="#fff" textLength="120.93" lengthAdjust="spacingAndGlyphs">Grad eingestellt</text>
+<path d="M50,864 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H924.82 a4,4 0 0 1 4,4 V904 a4,4 0 0 1 -4,4 H98 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H54 a4,4 0 0 1 -4,-4 z" fill="#9013fe" stroke="#7508d6"/>
+<g transform="translate(58 875)" fill="#fff"><path fill-rule="evenodd" d="M5 0h14a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zM8.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6zM15.5 2.2a2.8 2.8 0 1 0 0 5.6a2.8 2.8 0 1 0 0-5.6z"/><circle cx="8.5" cy="5" r="1.2"/><circle cx="15.5" cy="5" r="1.2"/><path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>
+<text x="90" y="889.6" fill="#fff" textLength="72.88" lengthAdjust="spacingAndGlyphs">RGB-LED</text>
+<rect x="170.88" y="868" width="76" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="180.88" y="889.6" fill="#fff" textLength="40" lengthAdjust="spacingAndGlyphs">port1</text>
+<path d="M227.88,881 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="254.88" y="889.6" fill="#fff" textLength="152.03" lengthAdjust="spacingAndGlyphs">leuchtet an Position</text>
+<rect x="414.91" y="868" width="111.62" height="32" rx="4" fill="#9013fe" stroke="#7508d6"/>
+<text x="424.91" y="889.6" fill="#fff" textLength="75.62" lengthAdjust="spacingAndGlyphs">alle / alles</text>
+<path d="M507.53,881 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="534.53" y="889.6" fill="#fff" textLength="136.02" lengthAdjust="spacingAndGlyphs">in den Farben Rot</text>
+<rect x="678.54" y="868" width="48.69" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="689.54" y="889.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">255</text>
+<text x="735.23" y="889.6" fill="#fff" textLength="38.22" lengthAdjust="spacingAndGlyphs">Grün</text>
+<rect x="781.46" y="868" width="48.69" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="792.46" y="889.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">150</text>
+<text x="838.14" y="889.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Blau</text>
+<rect x="880.82" y="868" width="40" height="32" rx="16" fill="#fff" stroke="#7508d6"/>
+<text x="896.37" y="889.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<path d="M18,976 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H214.91 a4,4 0 0 1 4,4 V1016 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="1001.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">warte</text>
+<rect x="75.79" y="980" width="40" height="32" rx="16" fill="#fff" stroke="#cf8b17"/>
+<text x="91.34" y="1001.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="123.79" y="1001.6" fill="#fff" textLength="87.12" lengthAdjust="spacingAndGlyphs">Sekunde(n)</text>
+<g transform="translate(157.58 1027)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+</svg>

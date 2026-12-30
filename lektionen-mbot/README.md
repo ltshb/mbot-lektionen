@@ -59,6 +59,8 @@ Ende macht dein mBot jedes Mal etwas Cooles.
 Für diese Lektionen brauchst du ein **Zusatz-Paket**: das *mBot Add-on Pack
 „Servo Pack“* (auch „Cat Robot 3-in-1“). Es ist **nicht** im normalen
 mBot-Karton. Du hast es nicht? Kein Problem, dein Diplom bekommst du auch ohne.
+Die passenden Blöcke holst du dir in mBlock als **Erweiterung** dazu. Wie das
+geht, zeigt dir Lektion 20.
 
 | # | Lektion | Was du lernst | Was dein mBot am Ende macht | Abzeichen |
 |---|---------|---------------|------------------------------|-----------|

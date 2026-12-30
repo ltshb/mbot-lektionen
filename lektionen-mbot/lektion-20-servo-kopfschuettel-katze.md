@@ -34,7 +34,8 @@ Bauanleitung. Dabei kommt
 > Servo auf **90 Grad** steht. So gehst du vor:
 >
 > 1. Steck nur den **Adapter** in Buchse **4** und den **Servo** in **Slot 2**.
-> 2. Mach unten **Teil 1: Den Kopf gerade stellen**.
+> 2. Mach unten **„Vorher: Die Servo-Blöcke holen“** und **Teil 1: Den Kopf
+>    gerade stellen**.
 > 3. Bau die Katze fertig. Komm dann hierher zurück und steck alle Kabel ein.
 >
 > Ist deine Katze schon **fertig** gebaut? Auch gut! Dann lies einfach weiter.
@@ -95,8 +96,10 @@ Die Motoren an den Rädern drehen sich immer **rundherum**. Ein **Servo** ist
 anders: Er dreht sich **zu einer Stelle** und bleibt dort stehen. So wie dein
 Kopf: Der dreht sich ja auch nicht im Kreis (zum Glück 😄).
 
-Die Stelle sagst du ihm mit einem **Winkel**. Den misst man in **Grad**. Unser
-Servo kann von **0 bis 180 Grad**, das ist ein **halber Kreis**:
+Die Stelle sagst du ihm mit einem **Winkel**. Den misst man in **Grad**. Ein
+Servo kann sich von **0 bis 180 Grad** drehen, das ist ein **halber Kreis**. In
+deiner Katze stößt der Kopf aber an den Enden an. Darum nimmst du nur Winkel von
+**15 bis 165**:
 
 | Winkel | Wohin der Kopf schaut |
 |--------|-----------------------|
@@ -107,6 +110,9 @@ Servo kann von **0 bis 180 Grad**, das ist ein **halber Kreis**:
 „Links“ und „rechts“ meinen immer: so, wie es **der mBot** sieht. Stell dich
 **hinter** ihn, dann stimmt es auch für dich.
 
+> ⚠️ **Nie kleiner als 15 und nie größer als 165!** Sonst drückt der Kopf gegen
+> die Katze und bleibt hängen. Der Servo brummt dann und kann kaputtgehen.
+
 > 🎲 **Spiel zum Aufwärmen:** Du bist der Servo! Stell dich gerade hin und schau
 > nach vorne. Das ist **90**. Ein Freund ruft Zahlen zwischen **50** und
 > **130**, und du drehst nur den **Kopf**. Bei 130 schaust du nach links, bei 50
@@ -114,11 +120,30 @@ Servo kann von **0 bis 180 Grad**, das ist ein **halber Kreis**:
 
 ## Schritt für Schritt
 
+### Vorher: Die Servo-Blöcke holen
+
+Den Servo-Block und den RGB-LED-Block findest du **nicht** in den normalen
+Kategorien. Sie stecken in einer **Erweiterung**. Das ist ein Zusatz-Paket mit
+Blöcken für mBlock, passend zu deinem Zusatz-Paket für den mBot. 🧩
+
+1. Unten links müssen **„Geräte“** und dein **mBot** ausgewählt sein.
+2. Ganz unten in der Liste mit den Kategorien, unter **Meine Blöcke**, gibt es
+   den Knopf **„+ Erweiterung“**. Klicke darauf.
+3. Ein Fenster mit vielen Erweiterungen geht auf. Such die Karte
+   **„Servo Pack“** und klicke darauf auf **„Hinzufügen“**.
+4. Schließ das Fenster wieder. Links gibt es jetzt ganz unten die neue Kategorie
+   **„Servo Pack“** mit einem grünen Punkt. Darin liegen der **Servo**-Block und
+   drei **RGB-LED**-Blöcke. Du erkennst sie am kleinen **Puzzle-Teil** vorne am
+   Block.
+
+> 💡 Fehlt die Kategorie **Servo Pack** einmal, zum Beispiel in einem neuen
+> Projekt? Dann hol sie einfach wieder, so wie hier.
+
 ### Teil 1: Den Kopf gerade stellen
 
 1. **Ereignisse** → **„wenn mBot (mCore) startet“** in die Mitte ziehen.
-2. **Aktion** → **„Servo [port1] [slot1] auf (90) Grad eingestellt“** darunter.
-   Wähle **port4** und **slot2** aus und schreib **90** in das Feld.
+2. **Servo Pack** → **„Servo [port1] [slot1] auf (90) Grad eingestellt“**
+   darunter. Wähle **port4** und **slot2** aus und schreib **90** in das Feld.
 
 ![Den Servo auf 90 Grad stellen als mBlock-Blöcke](bilder/lektion-20-teil-1.svg)
 
@@ -155,8 +180,9 @@ wenn mBot (mCore) startet
 Jetzt prüft dein mBot seine Kabel selbst! Der Servo-Block muss wieder auf **90**
 stehen. Bau darunter:
 
-6. **Zeigen** → **„RGB-LED [port1] leuchtet an Position [alle / alles] in den
-   Farben Rot (255) Grün (0) Blau (0)“**. Das ist das **Rücklicht**. Farben
+6. **Servo Pack** → **„RGB-LED [port1] leuchtet an Position [alle / alles] in
+   den Farben Rot (255) Grün (0) Blau (0)“**. Nimm den RGB-LED-Block, in dem
+   **Rot**, **Grün** und **Blau** stehen. Das ist das **Rücklicht**. Farben
    mischen kennst du aus Lektion 8.
 7. Servo-Block mit **70**, **Steuerung** → **„warte (0.5) Sekunde(n)“**,
    Servo-Block mit **110**, **„warte (0.5) Sekunde(n)“** und Servo-Block mit
@@ -209,7 +235,7 @@ darunter hängt, geht mit und verschwindet. Nur der Hut und der erste Servo-Bloc
     kommt die Frage aus Lektion 4:
     **„(ultrasonic sensor [port3] distance(cm)) < (20)“**.
 11. Ins obere Maul (**dann**) kommt das Schimpfen:
-    - **Zeigen** → **RGB-LED**-Block mit Rot **255**, Grün **0**, Blau **0**
+    - **Servo Pack** → **RGB-LED**-Block mit Rot **255**, Grün **0**, Blau **0**
     - **Steuerung** → **„wiederhole (3)“**. In diese Schleife:
       - Servo-Block mit **60**
       - **Steuerung** → **„warte (0.3) Sekunde(n)“**
@@ -262,6 +288,9 @@ Zum Stoppen oben auf **Stopp** ⏹️ klicken.
 
 ### Klappt es nicht? 🔍
 
+- **Du findest den Servo-Block nicht?** Hol zuerst die Erweiterung
+  **Servo Pack**, wie oben bei
+  **[Vorher: Die Servo-Blöcke holen](#vorher-die-servo-blöcke-holen)**.
 - **Du bist nicht sicher, woran es liegt?** Mach noch einmal den **Kabel-Test**
   aus Teil 2.
 - **Der Kopf bewegt sich nicht?** Steht **port4** und **slot2** im Block? Steckt
@@ -271,7 +300,8 @@ Zum Stoppen oben auf **Stopp** ⏹️ klicken.
   Block mit **90** an, schalte den mBot aus, schraub den Arm ab und setz ihn
   gerade wieder auf.
 - **Der Servo brummt oder der mBot geht plötzlich aus?** Meistens sind die
-  **Batterien** schwach. Oder der Kopf stößt irgendwo an.
+  **Batterien** schwach. Oder der Kopf stößt irgendwo an. Steht in einem
+  Servo-Block eine Zahl **kleiner als 15** oder **größer als 165**?
 - **Das Rücklicht bleibt dunkel?** Prüfe, ob das Modul in Buchse **1** steckt.
   Hast du den Block mit **„RGB-LED [port1]“** genommen? Der Block „LED [alle]“
   ist für die zwei Lichter **vorne auf dem Board**.
@@ -298,8 +328,8 @@ Servos stecken in ganz vielen Dingen: in Roboter-Armen, in ferngesteuerten Autos
 
 ## Dein Abzeichen 🏅
 
-Du hast das Abzeichen **„Katzen-Mechaniker“** verdient! Du kannst jetzt einen
-Servo auf jeden Winkel stellen.
+Du hast das Abzeichen **„Katzen-Mechaniker“** verdient! Du kannst jetzt den
+Kopf deiner Katze auf jeden Winkel von 15 bis 165 stellen.
 
 ## Nächste Lektion
 

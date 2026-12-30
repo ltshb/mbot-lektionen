@@ -133,7 +133,15 @@ its official German label; `--check-labels` compares all labels with mBlock's tr
   with the servo in slot 2. The manual wires ultrasonic to 1 and the LED module to 3; the lessons
   swap these so the ultrasonic sensor stays on port 3 as in lessons 1–19. Angles: 90 ahead, 130
   left, 50 right (not tested on hardware; lesson 20 lets the child check the direction and swap
-  the values).
+  the values). **Never use angles below 15 or above 165:** mounted as the cat's head, the servo
+  blocks outside that range (`render_blocks.py` rejects such angles).
+- **Servo Pack blocks are an extension.** The servo and RGB LED module blocks are not in the mBot
+  palette; the child adds the **"Servo Pack"** device extension (Geräte tab → `+ Erweiterung` →
+  `Hinzufügen`, explained in lesson 20 "Vorher: Die Servo-Blöcke holen"). It adds a category
+  *Servo Pack* at the bottom (fill `#4eaa83`, white puzzle-piece icon on each block instead of
+  the mBot robot icon). The extension ships its own translations, so its labels can differ from
+  `mcore.json` (English IDE: "RGB LED … lights up", `mcore.json`: "light up"). The German labels
+  in the lessons are copied from `mcore.json` and **not verified** against the extension.
 - **German block labels — use the exact mBlock wording.** mBlock overrides Scratch's built-in German
   translations with its own, so labels differ from Scratch (e.g. `wenn < >, dann`, *not* `falls`;
   `wiederhole (10)`, *not* `wiederhole … mal`; `gebe … aus`, *not* `sage`). The source of truth is
@@ -143,6 +151,7 @@ its official German label; `--check-labels` compares all labels with mBlock's tr
 - **mBot palette categories (German):** *Zeigen* (LEDs, Töne), *Aktion* (Motoren), *Fühlen*
   (Sensoren, Stoppuhr), *Ereignisse*, *Steuerung*, *Operatoren*, *Variablen*, *Meine Blöcke*.
   *Aussehen* only holds LED-panel blocks (add-on hardware, not in the standard kit — don't use).
+  *Servo Pack* appears only after adding that extension (lessons 20–22).
 - **Verified mBot block labels:** `wenn mBot (mCore) startet`, `Wenn onboard-Taste [gedrückt]`,
   `LED [alle] in Farbe [ ] einschalten`, `LED [alle] in Farbe [ ] für (1) Sekunden einschalten`,
   `Einschalten [alle] Licht mit Farbe Rot (255) Grün (0) Blau (0)`,
@@ -150,8 +159,9 @@ its official German label; `--check-labels` compares all labels with mBlock's tr
   `mit (50)% Leistung für (1) Sekunden vorwärts fahren`, `Rückwärts fahren mit (50)% Leistung für (1) Sek`,
   `nach links drehen mit (50)% Leistung für (1) Sek.`, `nach rechts drehen mit (50)% Leistung für (1) sek`,
   `[fahre vorwärts] mit (50) % Leistung`, `linkes Rad dreht mit (50)% der Leistung, rechtes Rad mit (50) %`,
-  `stoppe Bewegung`, `Servo [port4] [slot2] auf (90) Grad eingestellt`,
-  `RGB-LED [port1] leuchtet an Position [alle / alles] in den Farben Rot (255) Grün (0) Blau (0)`,
+  `stoppe Bewegung`, `Servo [port4] [slot2] auf (90) Grad eingestellt` and
+  `RGB-LED [port1] leuchtet an Position [alle / alles] in den Farben Rot (255) Grün (0) Blau (0)`
+  (both from `mcore.json`; Servo Pack extension, see above),
   `ultrasonic sensor [port3] distance(cm)` (untranslated in German!),
   `Licht-Sensor [on-board] Lichtstärke`, `Linien-Verfolgungs-Sensor [port2] gebe Wert`,
   `Ist Linien-Verfolgungs-Sensor [port2] [linke Seite] auf [schwarz] gesetzt?`,

@@ -35,6 +35,8 @@ COLORS = {
     "variablen": ("#ff8c1a", "#ff8000", "#db6e00"),
     "listen": ("#ff661a", "#ff5500", "#e64d00"),
     "meine": ("#ff6680", "#ff4d6a", "#ff3355"),
+    # The "Servo Pack" device extension; sampled from a screenshot of the IDE.
+    "servopack": ("#4eaa83", "#46997a", "#3e8869"),
 }
 
 # Values of colour fields. The child picks them in the colour picker; the names are ours.
@@ -47,9 +49,12 @@ KEYS = ["Leertaste", "Pfeil nach links", "Pfeil nach rechts", "Pfeil nach unten"
 PORTS = ["port1", "port2", "port3", "port4"]
 SLOTS = ["slot1", "slot2"]
 NAME = None  # free name: variable, list or message
+# Mounted as the cat's head, the servo blocks outside this range.
+SERVO_MIN, SERVO_MAX = 15, 165
 
-# NUM fields take numbers only, TEXT fields also words; both accept round blocks.
-NUM, TEXT, BOOL, COLOR, FLAG = "num", "text", "bool", "color", "flag"
+# NUM fields take numbers only, TEXT fields also words; all three accept round blocks.
+# ANGLE is a NUM field for the servo that only takes numbers from SERVO_MIN to SERVO_MAX.
+NUM, TEXT, ANGLE, BOOL, COLOR, FLAG = "num", "text", "angle", "bool", "color", "flag"
 
 
 def menu(options, translations=None, round_=False):
@@ -72,7 +77,10 @@ BLOCKS = [
     ("mcore_show_led_rgb", "zeigen", "stack",
      "[ICON]Einschalten [LED_POSTION] Licht mit Farbe Rot [R] Grün [G] Blau [B]",
      [menu(LEDS, "MCORE_SHOW_LED_TIME_LED_POSTION_"), NUM, NUM, NUM]),
-    ("mcore_show_external_led_rgb", "zeigen", "stack",
+    # The servo and the RGB LED module are in the "Servo Pack" extension, not in the mBot palette.
+    # Their labels come from mcore.json. The extension has its own translations (the English IDE
+    # shows "lights up" where mcore.json has "light up"); its German labels are not verified.
+    ("mcore_show_external_led_rgb", "servopack", "stack",
      "[ICON]RGB-LED [PORT] leuchtet an Position [LED_POSTION] in den Farben Rot [R] Grün [G] Blau [B]",
      [menu(PORTS), menu(["alle / alles", *"1234"], "MCORE_SHOW_EXTERNAL_LED_TIME_LED_POSTION_"), NUM, NUM, NUM]),
     ("mcore_sound_play_note", "zeigen", "stack", "[ICON] spiele Note [NOTE] für [BEAT] Schläge",
@@ -89,8 +97,8 @@ BLOCKS = [
     ("mcore_move_stop", "aktion", "stack", "[ICON] stoppe Bewegung", []),
     # The ports and slots of the servo, the RGB LED module and the next two sensors have no
     # German translation of their own.
-    ("mcore_run_servo", "aktion", "stack", "[ICON]Servo[PORT] [SLOT] auf [DEGREE] Grad eingestellt",
-     [menu(PORTS), menu(SLOTS), NUM]),
+    ("mcore_run_servo", "servopack", "stack", "[ICON]Servo[PORT] [SLOT] auf [DEGREE] Grad eingestellt",
+     [menu(PORTS), menu(SLOTS), ANGLE]),
     ("mcore_detect_external_ultrasonic", "fuehlen", "reporter", "[ICON]ultrasonic sensor [PORT] distance(cm)", [menu(PORTS)]),
     ("mcore_event_external_linefollower", "fuehlen", "boolean",
      "[ICON]Ist Linien-Verfolgungs-Sensor [PORT] [LINEFOLLOW_STATE] auf [BLACK_WHITE] gesetzt?",
@@ -212,7 +220,7 @@ class Parser:
             m = re.match(r"\s+".join(map(re.escape, value.split())), text)
             tail = self.match(rest, text[m.end():]) if m else None
             return None if tail is None else [("text", value)] + tail
-        if not text.startswith("(" if value in (NUM, TEXT) else "<" if value == BOOL else "["):
+        if not text.startswith("(" if value in (NUM, TEXT, ANGLE) else "<" if value == BOOL else "["):
             return None
         for end in closings(text):
             tail = self.match(rest, text[end + 1:])
@@ -222,7 +230,7 @@ class Parser:
         return None
 
     def fill(self, slot, text):
-        if slot in (NUM, TEXT):
+        if slot in (NUM, TEXT, ANGLE):
             if text in self.params:
                 return param(text)
             if text in self.variables:
@@ -232,7 +240,11 @@ class Parser:
                 return ("block", inner)
             # Words are lower-case, for example (vor), so a mistyped variable is an error.
             allowed = r"-?\d+(\.\d+)?" + (r"|[a-zäöüß]+" if slot == TEXT else "")
-            return ("field", text) if re.fullmatch(allowed, text) else None
+            if not re.fullmatch(allowed, text):
+                return None
+            if slot == ANGLE and not SERVO_MIN <= float(text) <= SERVO_MAX:
+                raise LessonError(f"servo angle {text} is outside {SERVO_MIN} to {SERVO_MAX}")
+            return ("field", text)
         if slot == BOOL:
             inner = self.find(text, ("boolean",))
             return ("block", inner) if inner else None
@@ -345,6 +357,12 @@ def draw_icon(x, cy):
             '<path d="M1 11.5h14v5H1z"/><circle cx="20" cy="14" r="4"/></g>')
 
 
+def draw_puzzle(x, cy):
+    """The puzzle piece that mBlock puts on the blocks of an extension."""
+    return (f'<path transform="translate({n(x)} {n(cy - 12)})" fill="#fff" d="M0,4H7.5V2.5a2.5,2.5 0 0 1 5,0V4H20'
+            'V11.5H21.5a2.5,2.5 0 0 1 0,5H20V24H12.5V21.5a2.5,2.5 0 0 0 -5,0V24H0V16.5H1a2.5,2.5 0 0 0 0,-5H0z"/>')
+
+
 def draw_flag(x, cy):
     return (f'<g transform="translate({n(x)} {n(cy - 11)})"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" '
             'fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/>'
@@ -412,7 +430,7 @@ def draw_row(parts, x, cy, cat):
         if kind == "text":
             out.append(draw_text(value, x, cy))
         elif kind == "icon":
-            out.append(draw_icon(x, cy))
+            out.append(draw_puzzle(x, cy) if cat == "servopack" else draw_icon(x, cy))
         elif kind == "flag":
             out.append(draw_flag(x, cy))
         elif kind == "color":

@@ -25,6 +25,10 @@ Die neue Idee heißt **Regelkreis**: messen, vergleichen, handeln – immer wied
 > 💡 War bei dir in Lektion 20 links und rechts **vertauscht**? Dann tausche hier
 > wieder **50** und **130**.
 
+> 🧩 Den Servo-Block und den RGB-LED-Block findest du in der Kategorie
+> **Servo Pack**. Fehlt sie links? Dann hol sie wieder, wie in
+> **[Lektion 20](lektion-20-servo-kopfschuettel-katze.md#vorher-die-servo-blöcke-holen)**.
+
 ## Die neue Idee: der Regelkreis
 
 > 🎲 **Spiel zum Aufwärmen:** Stell dich vor einen Freund, eine **Armlänge**
@@ -74,7 +78,7 @@ schön kurz.
 2. **Meine Blöcke** → **„Neuer Block“**: Leg drei Stück an: **Abstand halten**,
    **Umschauen** und **Lenken**. Jetzt hast du drei „definiere“-Hüte.
 
-> 💡 **Das Rücklicht** ist immer der gleiche Block aus **Zeigen**:
+> 💡 **Das Rücklicht** ist immer der gleiche Block aus **Servo Pack**:
 > **„RGB-LED [port1] leuchtet an Position [alle / alles] in den Farben Rot ( )
 > Grün ( ) Blau ( )“**. Wir schreiben unten kurz: **Rücklicht 255, 0, 0**. Die
 > drei Zahlen sind Rot, Grün und Blau.

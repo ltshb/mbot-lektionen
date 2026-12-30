@@ -20,6 +20,10 @@ Am Ende spielst du mit deiner Katze: *„Wo ist meine Hand?“* 🐱✋
 > 💡 War bei dir in Lektion 20 links und rechts **vertauscht**? Dann tausche hier
 > überall **50** und **130**.
 
+> 🧩 Den Servo-Block und den RGB-LED-Block findest du in der Kategorie
+> **Servo Pack**. Fehlt sie links? Dann hol sie wieder, wie in
+> **[Lektion 20](lektion-20-servo-kopfschuettel-katze.md#vorher-die-servo-blöcke-holen)**.
+
 ## Die neue Idee: messen, merken, vergleichen
 
 > 🎲 **Spiel zum Aufwärmen:** Mach die Augen zu und halte dir ein **Ohr** zu. Ein
@@ -72,7 +76,7 @@ Immer wieder:
 2. **Ereignisse** → **„wenn mBot (mCore) startet“**.
 3. **Steuerung** → **„wiederhole fortlaufend“** darunter.
 4. In die Schleife kommt der Blick nach **links**:
-   - **Aktion** → **„Servo [port4] [slot2] auf (130) Grad eingestellt“**
+   - **Servo Pack** → **„Servo [port4] [slot2] auf (130) Grad eingestellt“**
    - **Steuerung** → **„warte (0.4) Sekunde(n)“**
    - **Variablen** → **„setze [Links] auf (0)“**. Zieh aus **Fühlen** den Block
      **„ultrasonic sensor [port3] distance(cm)“** auf die **0**.
@@ -99,8 +103,8 @@ Weiter in der Schleife, **unter** den Messungen:
    - in die rechte Lücke: **„(Rechts) > (30)“**
 7. Ins Maul **dann** (niemand da):
    - Servo-Block mit **90**
-   - **Zeigen** → **„RGB-LED [port1] leuchtet an Position [alle / alles] in den
-     Farben Rot (0) Grün (0) Blau (0)“**. Dreimal 0 heißt **aus**.
+   - **Servo Pack** → **„RGB-LED [port1] leuchtet an Position [alle / alles] in
+     den Farben Rot (0) Grün (0) Blau (0)“**. Dreimal 0 heißt **aus**.
 8. Ins Maul **sonst** kommt **noch ein** **„wenn < >, dann … sonst“** mit der
    Frage **„(Links) < (Rechts)“**. Verschachteln kennst du aus Lektion 13.
    - **dann:** Servo-Block mit **130** und RGB-LED-Block mit Rot **0**, Grün

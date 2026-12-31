@@ -83,6 +83,7 @@ lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figure
                          "wenn mBot (mCore) startet", Fühlen blocks instead of mBot sensors
   bilder/                Generated SVG images of the programs
 tools/render_blocks.py   Draws the block images from the text listings in both tracks
+.github/workflows/       CI: checks the block images on every pull request
 beispiele/               Optional loadable .mblock example files (see below)
 ```
 
@@ -113,7 +114,9 @@ boolean slot. Decimal numbers are written with a point (`0.5`), as typed in mBlo
 
 **Every program listing in every lesson of both tracks has a block image**: the finished program
 and every intermediate one (e.g. "Teil 1"), one image per listing. A new or changed lesson is not
-done until its images are generated and `python3 tools/render_blocks.py --check` passes.
+done until its images are generated and `python3 tools/render_blocks.py --check` passes. CI
+(`.github/workflows/block-images.yml`) runs `--check` and `--check-labels` on every pull request
+and push to `main`.
 
 - Put the image link `![… als mBlock-Blöcke](bilder/NAME.svg)` directly above the listing and wrap
   the listing in `<details>` with `<summary>Das Programm als Text</summary>` (copy it from an

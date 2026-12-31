@@ -49,6 +49,11 @@ Die Katze läuft **immer** auf den Mauszeiger zu. **Wenn** sie ihn berührt,
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-05-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -58,6 +63,8 @@ wenn [grüne Flagge] geklickt wird
       zeige auf [Mauszeiger]
       gehe (5) Schritte
 ```
+
+</details>
 
 ## Probier es aus!
 

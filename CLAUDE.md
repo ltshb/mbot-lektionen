@@ -81,7 +81,9 @@ lektionen-sprites/       Parallel track without hardware: mBlock sprites (Figure
   (same layout)          Concepts 1–5, then a football game in lessons 6–10;
                          "wenn [grüne Flagge] geklickt wird" instead of
                          "wenn mBot (mCore) startet", Fühlen blocks instead of mBot sensors
-tools/render_blocks.py   Draws the block images from the text listings in the lessons
+  bilder/                Generated SVG images of the programs
+tools/render_blocks.py   Draws the block images from the text listings in both tracks
+.github/workflows/       CI: checks the block images on every pull request
 beispiele/               Optional loadable .mblock example files (see below)
 ```
 
@@ -108,13 +110,30 @@ and `### Klappt es nicht? 🔍` (troubleshooting for the likely mistakes).
 Block notation in lessons: `( )` number/text field, `[ ]` dropdown/colour field, `< >` hexagonal
 boolean slot. Decimal numbers are written with a point (`0.5`), as typed in mBlock.
 
-### Block images (mBot track)
+### Block images (both tracks)
 
-The images in `lektionen-mbot/bilder/` are generated; never edit them by hand. The text listing in
-the lesson is the source: an image link `![…](bilder/NAME.svg)` shows the next fenced code block
-below it. After changing a listing, run `python3 tools/render_blocks.py` and commit the images
-(`--check` reports outdated ones). A new block must first be added to `BLOCKS` in that script with
-its official German label; `--check-labels` compares all labels with mBlock's translation CDN.
+**Every program listing in every lesson of both tracks has a block image**: the finished program
+and every intermediate one (e.g. "Teil 1"), one image per listing. A new or changed lesson is not
+done until its images are generated and `python3 tools/render_blocks.py --check` passes. CI
+(`.github/workflows/block-images.yml`) runs `--check` and `--check-labels` on every pull request
+and push to `main`.
+
+- Put the image link `![… als mBlock-Blöcke](bilder/NAME.svg)` directly above the listing and wrap
+  the listing in `<details>` with `<summary>Das Programm als Text</summary>` (copy it from an
+  existing lesson). Names: `lektion-NN-programm.svg` for the finished program,
+  `lektion-NN-teil-N.svg` for an intermediate one, `lektion-NN-<figur>.svg` for the programs of
+  one sprite (e.g. `lektion-07-ball.svg`).
+- A plain ```` ``` ```` block is always a program listing; `--check` fails if it has no image link
+  above it. Plans in plain words and drawings (e.g. the coordinate cross in sprite lesson 7) use
+  ```` ```text ```` instead.
+- The images in `lektionen-*/bilder/` are generated; never edit them by hand. The text listing is
+  the source. After changing a listing, run `python3 tools/render_blocks.py` and commit the images
+  (`--check` reports missing, outdated and unused images).
+- A new block must first be added to `BLOCKS` in that script with its official German label;
+  `--check-labels` compares all labels and dropdown options with mBlock's translation CDN. Robot
+  blocks (`mcore_*`) are only accepted in the mBot track, Bewegung/Aussehen/Klang and the sprite
+  Fühlen blocks only in the sprite track. A dropdown that lists sprites accepts the names in
+  `SPRITES`; add a new sprite name there.
 
 ## mBlock / mBot technical notes
 

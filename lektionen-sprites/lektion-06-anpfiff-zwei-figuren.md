@@ -103,6 +103,11 @@ weg! Es gehört nur zur anderen Figur.
 
 Figur **Spieler**:
 
+![Das Programm vom Spieler als mBlock-Blöcke](bilder/lektion-06-spieler.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gehe zu x: (-150) y: (0)
@@ -114,7 +119,14 @@ wenn [grüne Flagge] geklickt wird
       gehe (-10) Schritte
 ```
 
+</details>
+
 Figur **Ball**:
+
+![Das Programm vom Ball als mBlock-Blöcke](bilder/lektion-06-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -126,6 +138,8 @@ wenn [grüne Flagge] geklickt wird
       gehe (30) Schritte
       pralle vom Rand ab
 ```
+
+</details>
 
 ## Probier es aus!
 
@@ -165,7 +179,7 @@ eigenes kleines Programm.
 - **Weiter oder kürzer:** Ändere im Ball die **30** auf **10** oder auf
   **80**. Wie fühlt sich das Dribbeln jetzt an?
 - **Ein Klang:** Lass den Ball bei jeder Berührung einen Klang spielen. (Tipp:
-  **„spiele ( )“** aus **Klang**.)
+  **„spiele [ ]“** aus **Klang**.)
 - **Für Profis – ein echter Schuss:** Statt zu hüpfen, soll der Ball **rollen**.
   Hol dir **„wiederhole (10)“** aus **Steuerung** und leg es in das „dann“,
   unter „drehe ↻ um (180) Grad“. Schieb dann **„gehe (30) Schritte“** und

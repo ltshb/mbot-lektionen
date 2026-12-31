@@ -30,7 +30,7 @@ Die Bühne ist wie so ein Raster. Jeder Platz hat zwei Zahlen:
   ist **180**.
 - Genau in der **Mitte** ist **x: 0, y: 0**. Dort ist unser **Anstoßpunkt**.
 
-```
+```text
                  y: 180 (oben)
                       |
  x: -240 (links) ---- 0 ---- x: 240 (rechts)
@@ -70,9 +70,9 @@ weißt du, was die Zahlen bedeuten! Dazu kommen zwei neue Blöcke aus
 
 ### Teil 2: Der Spieler läuft überall hin
 
-4. Klicke auf den **Spieler**. Nimm die beiden **„gehe (10) Schritte“**-Blöcke
-   aus den „wenn“-Blöcken heraus und zieh sie ganz nach links zu den Blöcken
-   zurück. Lass sie dort los – so löschst du Blöcke.
+4. Klicke auf den **Spieler**. Nimm **„gehe (10) Schritte“** und
+   **„gehe (-10) Schritte“** aus den „wenn“-Blöcken heraus und zieh sie ganz
+   nach links zu den Blöcken zurück. Lass sie dort los – so löschst du Blöcke.
 5. Steck stattdessen **„ändere x um (10)“** in das „wenn“ mit **Pfeil nach
    rechts** und **„ändere x um (-10)“** in das „wenn“ mit **Pfeil nach links**.
 6. Baue zwei neue **„wenn < >, dann“** dazu (noch in der Schleife):
@@ -98,12 +98,24 @@ Programme hat.
 
 Figur **Tor**:
 
+![Das Programm vom Tor als mBlock-Blöcke](bilder/lektion-07-tor.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gehe zu x: (210) y: (0)
 ```
 
+</details>
+
 Figur **Spieler**:
+
+![Das Programm vom Spieler als mBlock-Blöcke](bilder/lektion-07-spieler.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -120,7 +132,15 @@ wenn [grüne Flagge] geklickt wird
       ändere y um (-10)
 ```
 
-Figur **Ball** (zwei Programme):
+</details>
+
+Figur **Ball** (zwei Programme). Im Bild stehen sie untereinander. In mBlock ist
+es egal, wo sie liegen:
+
+![Die zwei Programme vom Ball als mBlock-Blöcke](bilder/lektion-07-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -138,6 +158,8 @@ wenn [grüne Flagge] geklickt wird
       gebe (Tor!) für (1) Sekunden aus
       gehe zu x: (0) y: (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

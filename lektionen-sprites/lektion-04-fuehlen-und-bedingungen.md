@@ -59,10 +59,15 @@ gedrückt hältst, und **miaut**, wenn du die **Leertaste** drückst.
    der Schleife). Setze **„wurde Taste [Leertaste] gedrückt?“** ein und lass
    **Leertaste** stehen.
 
-7. Kategorie **Klang** → **„spiele (Miau) ganz“** in die Öffnung des
+7. Kategorie **Klang** → **„spiele [Miau] ganz“** in die Öffnung des
    zweiten „dann“.
 
 ## Dein fertiges Programm
+
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-04-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -72,6 +77,8 @@ wenn [grüne Flagge] geklickt wird
     wenn <wurde Taste [Leertaste] gedrückt?>, dann
       spiele [Miau] ganz
 ```
+
+</details>
 
 ## Probier es aus!
 

@@ -75,6 +75,11 @@ Mit Nachrichten können Figuren sich gegenseitig **Bescheid sagen**.
 Figur **Ball** – das erste und das dritte Programm bleiben wie in Lektion 9.
 Das zweite sieht jetzt so aus:
 
+![Das zweite Programm vom Ball als mBlock-Blöcke](bilder/lektion-10-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -84,7 +89,14 @@ wenn [grüne Flagge] geklickt wird
       gehe zu x: (0) y: (0)
 ```
 
+</details>
+
 Figur **Spieler** – das Programm aus Lektion 7 bleibt. Dazu kommt:
+
+![Das neue Programm vom Spieler als mBlock-Blöcke](bilder/lektion-10-spieler.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn ich [Tor] empfange
@@ -92,12 +104,21 @@ wenn ich [Tor] empfange
   gehe zu x: (-150) y: (0)
 ```
 
+</details>
+
 Figur **Torwart** – das Programm aus Lektion 9 bleibt. Dazu kommt:
+
+![Das neue Programm vom Torwart als mBlock-Blöcke](bilder/lektion-10-torwart.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn ich [Tor] empfange
   gebe (Oh nein!) für (2) Sekunden aus
 ```
+
+</details>
 
 ## Probier es aus!
 

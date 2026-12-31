@@ -96,6 +96,11 @@ Klicke auf den **Ball**. Er bekommt ein **drittes** Programm.
 
 Figur **Torwart**:
 
+![Das Programm vom Torwart als mBlock-Blöcke](bilder/lektion-09-torwart.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   setze Größe auf (50) %
@@ -104,7 +109,14 @@ wenn [grüne Flagge] geklickt wird
     gleite in (1) Sekunden nach x: (170) y: (zufällige Zahl zwischen (-70) und (70))
 ```
 
+</details>
+
 Figur **Ball** – die ersten zwei Programme bleiben wie in Lektion 8. Dazu kommt:
+
+![Das dritte Programm vom Ball als mBlock-Blöcke](bilder/lektion-09-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -115,6 +127,8 @@ wenn [grüne Flagge] geklickt wird
       gehe (60) Schritte
       pralle vom Rand ab
 ```
+
+</details>
 
 ## Probier es aus!
 

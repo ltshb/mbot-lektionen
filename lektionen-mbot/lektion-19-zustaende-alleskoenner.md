@@ -52,7 +52,7 @@ Mit dem **Knopf** auf dem Board zählst du sie hoch: 0 → 1 → 2 → 3 → und
 
 ## Der Plan
 
-```
+```text
 Beim Start: Modus = 0
 
 Immer wieder:

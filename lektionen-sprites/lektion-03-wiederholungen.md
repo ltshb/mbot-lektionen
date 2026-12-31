@@ -46,7 +46,12 @@ Es gibt zwei nützliche Schleifen:
 5. Kategorie **Bewegung** → **„drehe ↻ um (90) Grad“** direkt
    darunter, ebenfalls **innerhalb** der Schleife.
 
-Nur **zwei** Bewegungs-Blöcke statt acht!
+Nur **zwei** Blöcke zum Gehen und Drehen statt acht!
+
+![Das Viereck mit der Schleife als mBlock-Blöcke](bilder/lektion-03-teil-1.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -56,6 +61,8 @@ wenn [grüne Flagge] geklickt wird
     gehe (100) Schritte
     drehe ↻ um (90) Grad
 ```
+
+</details>
 
 Klicke auf die grüne Fahne 🏁. Die Katze läuft wieder ein Viereck – aber dein
 Programm ist **viel kürzer**! 🎉
@@ -78,6 +85,11 @@ Jetzt bauen wir etwas, das **für immer** läuft.
    - **„nächstes Kostüm“** (Aussehen)
    - **„warte (0.1) Sekunde(n)“** (Steuerung)
 
+![Der Kreistanz als mBlock-Blöcke](bilder/lektion-03-teil-2.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -86,6 +98,8 @@ wenn [grüne Flagge] geklickt wird
     nächstes Kostüm
     warte (0.1) Sekunde(n)
 ```
+
+</details>
 
 Die Katze läuft im **Kreis** und bewegt dabei die Beine! 🐱
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168.86" height="94.5" viewBox="0 0 225.15 126" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 33)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="49.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H219.15 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="10" y="97.6" fill="#fff" textLength="78.24" lengthAdjust="spacingAndGlyphs">gehe zu x:</text>
+<rect x="96.24" y="76" width="48.69" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="107.24" y="97.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">210</text>
+<text x="152.93" y="97.6" fill="#fff" textLength="14.22" lengthAdjust="spacingAndGlyphs">y:</text>
+<rect x="175.15" y="76" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="190.7" y="97.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+</svg>

@@ -1,0 +1,23 @@
+name: Block images
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Check block images
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Every program listing has an up-to-date image
+        run: python3 tools/render_blocks.py --check
+      - name: Block labels match mBlock's German translations
+        run: python3 tools/render_blocks.py --check-labels

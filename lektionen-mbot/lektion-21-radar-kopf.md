@@ -56,7 +56,7 @@ Die **kleinere** Zahl gewinnt. Denn klein heißt: Dort ist etwas **näher**.
 
 ## So denkt unser Roboter
 
-```
+```text
 Immer wieder:
     Kopf nach links drehen, messen, Zahl in "Links" merken.
     Kopf nach rechts drehen, messen, Zahl in "Rechts" merken.

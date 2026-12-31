@@ -86,7 +86,13 @@ Das war's schon! Drei Blöcke – und dein Spiel hat eine Anzeigetafel.
 
 Die Figuren **Tor** und **Spieler** bleiben wie in Lektion 7.
 
-Figur **Ball** (zwei Programme):
+Figur **Ball** (zwei Programme). Im Bild stehen sie untereinander. In mBlock ist
+es egal, wo sie liegen:
+
+![Die zwei Programme vom Ball als mBlock-Blöcke](bilder/lektion-08-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -106,6 +112,8 @@ wenn [grüne Flagge] geklickt wird
       gebe (Tore) für (1) Sekunden aus
       gehe zu x: (0) y: (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

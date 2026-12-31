@@ -50,7 +50,7 @@ Der Unterschied zwischen den beiden „sende“-Blöcken ist wichtig:
 
 ## Der Einsatz-Plan
 
-```
+```text
 EINSATZLEITER (grüne Flagge):
     ruft "Blaulicht"           -> und fährt GLEICHZEITIG los
     fährt zum Feuer

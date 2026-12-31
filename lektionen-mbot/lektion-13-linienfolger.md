@@ -74,7 +74,7 @@ Ein langer Name! Er bedeutet: *„Sieht der Linienfolger an Anschluss 2 mit der
 Für unseren Linienfolger gibt es **vier** Möglichkeiten. Mit einem einzigen
 „wenn … sonst“ geht das nicht – dafür stecken wir drei ineinander:
 
-```
+```text
 Sehen beide Augen Schwarz?
   JA   -> Die Linie ist genau unter mir: geradeaus! ⬆️
   NEIN -> Sieht nur das linke Auge Schwarz?

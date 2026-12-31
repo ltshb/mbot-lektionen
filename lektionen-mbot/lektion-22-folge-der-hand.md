@@ -56,7 +56,7 @@ Findet er die Hand beim Umschauen auch nicht, bleibt er stehen und sucht weiter.
 
 ## So denkt unser Roboter
 
-```
+```text
 Immer wieder:
     Schau nach vorne und miss.
     Ist die Hand näher als 40 cm?

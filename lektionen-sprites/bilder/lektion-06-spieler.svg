@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404.08" height="394.5" viewBox="0 0 538.77 526" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 33)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="49.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H224.48 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="10" y="97.6" fill="#fff" textLength="78.24" lengthAdjust="spacingAndGlyphs">gehe zu x:</text>
+<rect x="96.24" y="76" width="54.02" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="107.24" y="97.6" fill="#575e75" textLength="32.02" lengthAdjust="spacingAndGlyphs">-150</text>
+<text x="158.26" y="97.6" fill="#fff" textLength="14.22" lengthAdjust="spacingAndGlyphs">y:</text>
+<rect x="180.48" y="76" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="196.03" y="97.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<path d="M2,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H194.46 a4,4 0 0 1 4,4 V160 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="10" y="145.6" fill="#fff" textLength="132.46" lengthAdjust="spacingAndGlyphs">zeige in Richtung</text>
+<rect x="150.46" y="124" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="161.57" y="145.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">90</text>
+<path d="M2,168 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V208 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V480 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V512 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="193.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,216 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H532.77 a4,4 0 0 1 4,4 V264 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V312 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H532.77 a4,4 0 0 1 4,4 V344 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="245.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,220 H453.65 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#5cb1d6" stroke="#2e8eb8"/>
+<text x="94.9" y="245.6" fill="#fff" textLength="93.36" lengthAdjust="spacingAndGlyphs">wurde Taste</text>
+<rect x="196.26" y="224" width="172.05" height="32" rx="16" fill="#47a8d1" stroke="#2e8eb8"/>
+<text x="210.26" y="245.6" fill="#fff" textLength="128.05" lengthAdjust="spacingAndGlyphs">Pfeil nach rechts</text>
+<path d="M345.3,237 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="376.3" y="245.6" fill="#fff" textLength="77.34" lengthAdjust="spacingAndGlyphs">gedrückt?</text>
+<text x="481.65" y="245.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,272 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H198.91 a4,4 0 0 1 4,4 V312 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="297.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gehe</text>
+<rect x="87.34" y="276" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="98.45" y="297.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">10</text>
+<text x="135.34" y="297.6" fill="#fff" textLength="59.57" lengthAdjust="spacingAndGlyphs">Schritte</text>
+<path d="M18,352 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H521.22 a4,4 0 0 1 4,4 V400 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V448 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H521.22 a4,4 0 0 1 4,4 V480 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="381.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,356 H442.1 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#5cb1d6" stroke="#2e8eb8"/>
+<text x="94.9" y="381.6" fill="#fff" textLength="93.36" lengthAdjust="spacingAndGlyphs">wurde Taste</text>
+<rect x="196.26" y="360" width="160.5" height="32" rx="16" fill="#47a8d1" stroke="#2e8eb8"/>
+<text x="210.26" y="381.6" fill="#fff" textLength="116.5" lengthAdjust="spacingAndGlyphs">Pfeil nach links</text>
+<path d="M333.75,373 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="364.75" y="381.6" fill="#fff" textLength="77.34" lengthAdjust="spacingAndGlyphs">gedrückt?</text>
+<text x="470.1" y="381.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,408 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H204.03 a4,4 0 0 1 4,4 V448 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="433.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gehe</text>
+<rect x="87.34" y="412" width="45.12" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="98.34" y="433.6" fill="#575e75" textLength="23.12" lengthAdjust="spacingAndGlyphs">-10</text>
+<text x="140.46" y="433.6" fill="#fff" textLength="59.57" lengthAdjust="spacingAndGlyphs">Schritte</text>
+<g transform="translate(157.58 491)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+</svg>

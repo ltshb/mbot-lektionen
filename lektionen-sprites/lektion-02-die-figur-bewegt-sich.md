@@ -47,10 +47,15 @@ Wir lassen die Katze ein **Viereck** laufen.
    und vier Mal „drehen“ hast. (Kopieren geht schnell: mit der rechten
    Maustaste auf einen Block klicken und **„Duplizieren“** wählen.)
 
-7. Kategorie **Steuerung** → Füge zwischen die Bewegungen jeweils
+7. Kategorie **Steuerung** → Füge nach jedem **„gehe (100) Schritte“** ein
    **„warte (0.5) Sekunde(n)“** ein, damit du zuschauen kannst.
 
 ## Dein fertiges Programm
+
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-02-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -69,6 +74,8 @@ wenn [grüne Flagge] geklickt wird
   warte (0.5) Sekunde(n)
   drehe ↻ um (90) Grad
 ```
+
+</details>
 
 ## Probier es aus!
 

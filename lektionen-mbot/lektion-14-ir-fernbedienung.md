@@ -52,7 +52,7 @@ Im ersten Feld wählst du die Taste aus: **A** bis **F**, die Pfeile
 
 Der mBot soll **immer wieder** nachschauen, welche Taste gedrückt ist:
 
-```
+```text
 Immer wieder:
     Pfeil nach oben?   -> vorwärts fahren
     Pfeil nach unten?  -> rückwärts fahren

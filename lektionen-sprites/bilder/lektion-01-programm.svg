@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345.56" height="202.5" viewBox="0 0 460.75 270" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 33)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="49.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H454.75 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9966ff" stroke="#774dcb"/>
+<text x="10" y="97.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gebe</text>
+<rect x="55.34" y="76" width="201.6" height="32" rx="16" fill="#fff" stroke="#774dcb"/>
+<text x="66.34" y="97.6" fill="#575e75" textLength="179.6" lengthAdjust="spacingAndGlyphs">Hallo! Ich bin die Katze.</text>
+<text x="264.94" y="97.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="294.27" y="76" width="40" height="32" rx="16" fill="#fff" stroke="#774dcb"/>
+<text x="309.82" y="97.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="342.27" y="97.6" fill="#fff" textLength="108.48" lengthAdjust="spacingAndGlyphs">Sekunden aus</text>
+<path d="M2,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H198.91 a4,4 0 0 1 4,4 V160 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="145.6" fill="#fff" textLength="41.79" lengthAdjust="spacingAndGlyphs">warte</text>
+<rect x="59.79" y="124" width="40" height="32" rx="16" fill="#fff" stroke="#cf8b17"/>
+<text x="75.34" y="145.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="107.79" y="145.6" fill="#fff" textLength="87.12" lengthAdjust="spacingAndGlyphs">Sekunde(n)</text>
+<path d="M2,168 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H316.93 a4,4 0 0 1 4,4 V208 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#9966ff" stroke="#774dcb"/>
+<text x="10" y="193.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gebe</text>
+<rect x="55.34" y="172" width="63.78" height="32" rx="16" fill="#fff" stroke="#774dcb"/>
+<text x="66.34" y="193.6" fill="#575e75" textLength="41.78" lengthAdjust="spacingAndGlyphs">Miau!</text>
+<text x="127.12" y="193.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="156.45" y="172" width="40" height="32" rx="16" fill="#fff" stroke="#774dcb"/>
+<text x="172" y="193.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="204.45" y="193.6" fill="#fff" textLength="108.48" lengthAdjust="spacingAndGlyphs">Sekunden aus</text>
+<path d="M2,216 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H192.26 a4,4 0 0 1 4,4 V256 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#cf63cf" stroke="#bd42bd"/>
+<text x="10" y="241.6" fill="#fff" textLength="45.36" lengthAdjust="spacingAndGlyphs">spiele</text>
+<rect x="63.36" y="220" width="80.45" height="32" rx="16" fill="#c94fc9" stroke="#bd42bd"/>
+<text x="77.36" y="241.6" fill="#fff" textLength="36.45" lengthAdjust="spacingAndGlyphs">Miau</text>
+<path d="M120.81,233 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="151.81" y="241.6" fill="#fff" textLength="36.45" lengthAdjust="spacingAndGlyphs">ganz</text>
+</svg>

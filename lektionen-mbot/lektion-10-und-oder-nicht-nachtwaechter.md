@@ -85,7 +85,7 @@ Spiegel-Zauber. 🪞
 
 ## Der Wächter-Plan
 
-```
+```text
 Immer wieder:
     Ist es dunkel (Licht kleiner als 100)  UND  ist jemand nah (näher als 20 cm)?
         JA   -> Alarm! Rot-blaues Licht und Sirene

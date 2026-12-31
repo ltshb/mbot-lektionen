@@ -165,7 +165,7 @@ anderer Befehl kommt – zum Beispiel „drehe links“ oder „stoppe Bewegung�
 
 In der Kategorie **Ereignisse** gibt es auch den Hut
 **„wenn [grüne Flagge] geklickt wird“** (statt des Wortes siehst du dort eine
-kleine grüne Fahne). Er startet, wenn du über der Bühne auf die **grüne
+kleine grüne Fahne). Er startet, wenn du unter der Bühne auf die **grüne
 Flagge** klickst. Das ist praktisch, wenn du **mehrere** Programme **auf
 einmal** starten willst – alle Flaggen-Hüte starten gleichzeitig.
 

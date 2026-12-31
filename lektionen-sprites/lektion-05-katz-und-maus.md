@@ -1,17 +1,17 @@
-# Lektion 5 – Katz und Maus: „wenn … sonst“ 🐱🐭
+# Lektion 5 – Katz und Maus: „wenn … sonst“ 🐼🐭
 
 **Zeit:** etwa 50 Minuten
 
 ## Was du lernst
 
-Heute lernst du **„wenn … dann … sonst“**. Damit hat deine Figur **zwei
+Heute lernst du **„wenn < >, dann … sonst“**. Damit hat deine Figur **zwei
 Wege**: einen, wenn die Bedingung stimmt, und einen anderen, wenn sie **nicht**
 stimmt. Zusammen mit der Schleife wird die Figur **selbstständig**.
 
 ## Was du brauchst
 
 - mBlock auf Deutsch (siehe **[Vorbereitung](00-vorbereitung.md)**).
-- Die Katze als Figur.
+- Den **Panda** als Figur. Heute spielt er die Katze! 😺
 - Deine Maus (oder das Touchpad) als „Beute“.
 
 ## Die neue Idee: sonst
@@ -25,27 +25,33 @@ Es passiert **immer genau eins** von beiden. Nie beides, nie keins.
 Bei „wenn … dann“ (Lektion 4) hat die Figur bei „falsch“ **nichts** getan.
 Mit **„sonst“** tut sie dann etwas **anderes**.
 
+> 🎲 **Spiel zum Aufwärmen:** Spielt Fangen mit einer Regel: „**Wenn** ich dich
+> berühre, **dann** rufe ich *Gefangen!*, **sonst** laufe ich dir weiter
+> hinterher.“ Merkst du? Der Fänger macht immer genau eins von beiden.
+
 ## Schritt für Schritt
 
-Die Katze läuft **immer** auf den Mauszeiger zu. **Wenn** sie ihn berührt,
-**dann** ruft sie „Gefangen!“, **sonst** läuft sie weiter.
+Der Panda läuft **immer** auf den Mauszeiger zu. **Wenn** er ihn berührt,
+**dann** ruft er „Gefangen!“, **sonst** läuft er weiter.
 
-1. Kategorie **Ereignisse** → **„wenn [grüne Flagge] geklickt wird“** in die Mitte.
+1. Kategorie **Ereignisse** → **„wenn [grüne Flagge] geklickt wird“** in die
+   große Fläche.
 
 2. Kategorie **Steuerung** → **„wiederhole fortlaufend“** darunter.
 
 3. Kategorie **Steuerung** → **„wenn < >, dann … sonst“** **in die
    Schleife**. (Das ist der Block mit **zwei** Öffnungen.)
 
-4. Kategorie **Fühlen** → **„berührt [Mauszeiger]?“** in die spitze
+4. Kategorie **Fühlen** → **„berührt [Mauszeiger]?“** in die sechseckige
    Lücke bei „wenn“.
 
-5. **Dann-Teil** (die Katze hat die Maus): Kategorie **Aussehen** →
-   **„gebe (Gefangen!) für (1) Sekunden aus“** in die **obere** Öffnung.
+5. **Dann-Teil** (der Panda hat die Maus): Kategorie **Aussehen** →
+   **„gebe (Hallo!) für (2) Sekunden aus“** in die **obere** Öffnung. Schreibe
+   **Gefangen!** und **1** hinein.
 
-6. **Sonst-Teil** (die Katze jagt noch): Kategorie **Bewegung** →
+6. **Sonst-Teil** (der Panda jagt noch): Kategorie **Bewegung** →
    **„zeige auf [Mauszeiger]“** in die **untere** Öffnung, und
-   direkt darunter **„gehe (5) Schritte“**.
+   direkt darunter **„gehe (10) Schritte“**. Schreibe **5** hinein.
 
 ## Dein fertiges Programm
 
@@ -68,20 +74,29 @@ wenn [grüne Flagge] geklickt wird
 
 ## Probier es aus!
 
-Klicke auf die grüne **Fahne** 🏁 und bewege die Maus über die Bühne. Die
-Katze **jagt** den Mauszeiger! Erwischt sie ihn, ruft sie **„Gefangen!“**.
-Bewege die Maus schnell weg – dann läuft sie wieder hinterher. 🎉
+Klicke auf die grüne **Fahne** 🏁 und bewege die Maus über die Bühne. Der
+Panda **jagt** den Mauszeiger! Erwischt er ihn, ruft er **„Gefangen!“**.
+Bewege die Maus schnell weg – dann läuft er wieder hinterher. 🎉
 
 Zum Beenden: roter **Stopp** ⏹️.
+
+### Klappt es nicht? 🔍
+
+- **Der Panda bewegt sich nicht?** Liegen „zeige auf“ und „gehe“ in der
+  **unteren** Öffnung (bei „sonst“)? Und bewegst du die Maus **auf der Bühne**?
+- **Er ruft nie „Gefangen!“?** Steht im „berührt“-Block wirklich
+  **Mauszeiger**?
+- **Der Panda dreht sich auf den Kopf?** Das ist richtig so! „zeige auf“ dreht
+  die ganze Figur zur Maus – auch wenn die Maus über ihm ist.
 
 ## Was ist passiert?
 
 Die Schleife hat **immer wieder** gefragt: „Berühre ich den Mauszeiger?“
 
-- **Ja** → die Katze ruft „Gefangen!“ (der „dann“-Weg).
-- **Nein** → sie dreht sich zur Maus und macht 5 Schritte (der „sonst“-Weg).
+- **Ja** → der Panda ruft „Gefangen!“ (der „dann“-Weg).
+- **Nein** → er dreht sich zur Maus und macht 5 Schritte (der „sonst“-Weg).
 
-So entscheidet die Katze **ganz allein**, was sie tut – du musst nichts
+So entscheidet der Panda **ganz allein**, was er tut – du musst nichts
 drücken. Das ist die Grundidee hinter jedem Spiel und jedem Roboter, der
 selbstständig handelt.
 
@@ -92,15 +107,16 @@ selbstständig handelt.
 
 ## Kleine Herausforderung 🌟
 
-- Mach die Katze **schneller** oder **langsamer**, indem du die Schrittzahl
+- Mach den Panda **schneller** oder **langsamer**, indem du die Schrittzahl
   änderst. Was ist besser zum Spielen?
-- Lass die Katze zusätzlich **„Miau“** spielen, wenn sie die Maus fängt.
+- Lass den Panda zusätzlich **miauen**, wenn er die Maus fängt.
 
-## Geschafft! 🏆
+## Dein Abzeichen 🏅
 
-Du kennst jetzt die fünf wichtigsten Bausteine: **Befehle nacheinander**,
-**Bewegung**, **Schleifen**, **Bedingungen** und **„wenn … sonst“**. Damit
-kannst du schon richtige kleine Spiele bauen. Bravo!
+Du hast das Abzeichen **„Spiele-Erfinder“** verdient! Du kennst jetzt die fünf
+wichtigsten Bausteine: **Befehle nacheinander**, **Bewegung**, **Schleifen**,
+**Bedingungen** und **„wenn … sonst“**. Damit kannst du schon richtige kleine
+Spiele bauen. Bravo!
 
 ## Nächste Lektion
 

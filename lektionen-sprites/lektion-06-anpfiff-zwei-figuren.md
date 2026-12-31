@@ -42,18 +42,25 @@ Genau so ist es in mBlock:
 
 ### Teil 1: Das Spielfeld vorbereiten
 
-1. Fang mit einem **neuen Projekt** an. Deine Figur (Panda oder Katze) ist unser
+1. Fang mit einem **neuen Projekt** an. Deine Figur, der **Panda**, ist unser
    **Spieler**.
 2. **Gib ihr einen Namen:** Klicke im Bereich **Figuren** auf die Figur. Du
    siehst ihren Namen in einem Feld. Klicke hinein, lösche den alten Namen und
    schreibe **Spieler**.
 3. **Den Ball holen:** Klicke im Bereich **Figuren** auf **Hinzufügen** (das
    Plus-Zeichen ➕). Die **Figurenbibliothek** öffnet sich. Tippe oben in das
-   Suchfeld **Ball** und wähle einen Ball aus. Nenne die neue Figur **Ball**.
-4. *(Freiwillig, aber schön)* **Ein Rasen:** Klicke neben den Figuren auf
-   **Hintergrund** und dann auf **Hintergrund hinzufügen**. Suche nach einem
-   grünen Feld (probiere **Fußball** oder **Soccer**). Findest du keins, ist das
-   nicht schlimm – es geht auch ohne.
+   Suchfeld **Ball**, klicke einen Ball an (zum Beispiel **Soccer Ball**) und
+   dann unten auf **OK**. Nenne die neue Figur **Ball**.
+4. *(Freiwillig, aber schön)* **Ein Rasen:** Klicke über der Figurenliste auf
+   den Reiter **Hintergrund**. Dort siehst du ein kleines Bild mit einem runden
+   **+**. Klicke auf das **+**. Tippe in der **Hintergrund-Bibliothek**
+   **football** ins Suchfeld, klicke zum Beispiel **Football field1** an und
+   dann auf **OK**. Klicke danach wieder auf den Reiter **Figuren**.
+
+> 💡 **Die Namen in den Bibliotheken sind auf Englisch.** Ein deutsches Wort
+> wie „Fußball“ findet nichts, „football“ schon. Kennst du das englische Wort
+> nicht? Klicke oben auf eine Gruppe, zum Beispiel **Sport**, und schau dich
+> um.
 
 > 💡 **Figur zu groß?** Klicke sie an und benutze den Block
 > **„setze Größe auf (50) %“** aus **Aussehen**. Klicke einmal auf den Block –
@@ -69,7 +76,7 @@ Klicke im Bereich **Figuren** auf den **Spieler**. Jetzt baust du *sein* Program
 7. Kategorie **Bewegung** → **„zeige in Richtung (90)“** darunter. 90 heißt:
    nach rechts schauen.
 8. Kategorie **Steuerung** → **„wiederhole fortlaufend“** darunter.
-9. Kategorie **Steuerung** → **„wenn < >, dann“** in die Schleife. In die spitze
+9. Kategorie **Steuerung** → **„wenn < >, dann“** in die Schleife. In die sechseckige
    Lücke kommt **„wurde Taste [Pfeil nach rechts] gedrückt?“** aus **Fühlen**.
    In die Öffnung kommt **„gehe (10) Schritte“** aus **Bewegung**.
 10. Ein zweites **„wenn < >, dann“** darunter, noch in der Schleife: Taste

@@ -128,7 +128,7 @@ Stelle im Geräte-Bereich **Live** ein und achte darauf, dass dein mBot
 **verbunden** ist. Klicke dann auf den Hut-Block **über der Disco-Schleife**.
 Dein mBot blinkt jetzt **rot–blau–rot–blau …** ohne Ende. 🔴🔵
 
-> **Wie stoppe ich das wieder?** Klicke über der Bühne (dem Bild oben rechts)
+> **Wie stoppe ich das wieder?** Klicke unter der Bühne (dem Bild links oben)
 > auf das rote **Stopp-Zeichen** ⏹️. Bei einer „fortlaufend“-Schleife hört der
 > Roboter sonst nie auf.
 

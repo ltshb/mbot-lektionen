@@ -142,7 +142,8 @@ Drück immer wieder die Leertaste – jedes Mal ist es anders!
 - **Die Farbe ist immer gleich?** Prüfe, ob in **jedem** Farb-Feld ein
   Zufalls-Block liegt und ob überall **0** und **255** steht.
 - **Das Kabel wickelt sich auf?** Ja, das passiert beim Drehen! 😅 Wickle es ab
-  und wieder zurück – oder lies den Tipp in der Herausforderung.
+  – oder bau die Herausforderung **„Mal links, mal rechts“**. Dann dreht sich
+  der mBot mal hin und mal zurück, und das Kabel wickelt sich weniger auf.
 
 ## Was ist passiert?
 
@@ -165,7 +166,7 @@ einen Block wie du gerade.
   der mBot mit **„zufällige Zahl zwischen (1) und (3)“** und spielt je nach
   Zahl eine andere Note: bei **1** **„spiele Note [C4] für (0.25) Schläge“**,
   bei **2** **E4**, bei **3** **G4**. Tipp: Drei **„wenn < >, dann“**-Blöcke
-  mit **„( ) = ( )“** aus **Operatoren**. Klingt das wie ein Roboter, der
+  mit **„( ) = (50)“** aus **Operatoren**. Klingt das wie ein Roboter, der
   singt? 🤖
 
 ## Dein Abzeichen 🏅

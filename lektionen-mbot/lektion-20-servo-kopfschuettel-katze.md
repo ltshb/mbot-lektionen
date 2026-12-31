@@ -126,7 +126,7 @@ Den Servo-Block und den RGB-LED-Block findest du **nicht** in den normalen
 Kategorien. Sie stecken in einer **Erweiterung**. Das ist ein Zusatz-Paket mit
 Blöcken für mBlock, passend zu deinem Zusatz-Paket für den mBot. 🧩
 
-1. Unten links müssen **„Geräte“** und dein **mBot** ausgewählt sein.
+1. Links unter der Bühne müssen **„Geräte“** und dein **mBot** ausgewählt sein.
 2. Ganz unten in der Liste mit den Kategorien, unter **Meine Blöcke**, gibt es
    den Knopf **„+ Erweiterung“**. Klicke darauf.
 3. Ein Fenster mit vielen Erweiterungen geht auf. Such die Karte
@@ -296,9 +296,10 @@ Zum Stoppen oben auf **Stopp** ⏹️ klicken.
 - **Der Kopf bewegt sich nicht?** Steht **port4** und **slot2** im Block? Steckt
   der Servo fest im Adapter? Ist der mBot **eingeschaltet**? Das USB-Kabel
   allein hat zu wenig Kraft.
-- **Der Kopf schaut bei 90 schief?** Dann sitzt der Servo-Arm schief. Klicke den
-  Block mit **90** an, schalte den mBot aus, schraub den Arm ab und setz ihn
-  gerade wieder auf.
+- **Der Kopf schaut bei 90 schief?** Dann sitzt der Servo-Arm schief. Zieh einen
+  neuen Servo-Block auf eine freie Stelle, stell **port4**, **slot2** und **90**
+  ein und klicke ihn an. Schalte dann den mBot aus, schraub den Arm ab und setz
+  ihn gerade wieder auf.
 - **Der Servo brummt oder der mBot geht plötzlich aus?** Meistens sind die
   **Batterien** schwach. Oder der Kopf stößt irgendwo an. Steht in einem
   Servo-Block eine Zahl **kleiner als 15** oder **größer als 165**?

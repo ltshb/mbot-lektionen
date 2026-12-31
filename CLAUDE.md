@@ -138,7 +138,28 @@ and push to `main`.
 ## mBlock / mBot technical notes
 
 - **IDE:** browser-only at <https://ide.mblock.cc/> (or desktop app). Connect mBot via USB or
-  Bluetooth. Set the IDE language to **Deutsch** so block labels match the lessons.
+  Bluetooth. Set the IDE language to **Deutsch** so block labels match the lessons (globe icon
+  next to the mBlock logo, top left).
+- **IDE layout (checked in the web IDE, Dec 2026):** the **stage is top left**; the stop and
+  green-flag buttons sit **under** the stage (right side); under them the tabs *Geräte*,
+  *Figuren*, *Hintergrund*. The category column (coloured dots) and the block palette are in
+  the middle, the script area fills the right. Write "unter der Bühne" for the flag/stop buttons,
+  never "über der Bühne" or "Bühne rechts oben".
+- **Connecting (checked in the web IDE, Dec 2026):** the device panel shows *Verbindung* with two
+  buttons, `Bluetooth` and `Seriennummer` (mBlock's German for "Serial" = USB cable, Web Serial in
+  Chrome/Edge), so **mLink is not required**. `Zu mLink wechseln` switches to the mLink path; there
+  the button reads `Verbinden`, and without mLink running a dialog asks to start mLink 2 first.
+  `Zur direkten Verbindung wechseln` switches back. Not checked (no mBot attached): the browser's
+  port chooser, the mLink USB dialog and the firmware dialog after connecting.
+- **Sprite facts (checked in the web IDE, Dec 2026):** a new project's sprite is a **Panda** (not
+  the Scratch cat) with one sound, `meow`, and two costumes, `costume1`/`costume2`. The sprite
+  blocks (*Bewegung*, *Aussehen*, *Klang*, …) only show after clicking the *Figuren* tab; with
+  *Geräte* selected the palette shows the mBot categories. The sprite and backdrop libraries
+  (*Figurenbibliothek*, *Hintergrund-Bibliothek*) search **English names only** ("cat" finds
+  `Cat1`, "Katze" nothing). Useful finds: `Ball`, `Soccer Ball`, `Goalie`, `Door1`, `Tree`, backdrop
+  `Football field1`; there is **no football goal and no flag** sprite. Picking an item needs a
+  click on `OK`. A backdrop is added with the round `+` on the backdrop picture in the
+  *Hintergrund* tab.
 - **Two run modes:** *Live* (blocks run from the computer while tethered — best for testing/learning)
   and *Hochladen/Upload* (firmware flashed so mBot runs untethered). Lessons default to Live and note
   when Upload is nicer.
@@ -191,7 +212,7 @@ and push to `main`.
   `wenn mBot (mCore) startet` hat works (no green flag / key hats), and **list blocks are not
   supported**. Variable monitors on the stage only exist in Live. IR-remote blocks are only reliable in
   Upload. After an upload, Live mode needs the "Online Firmware" re-flashed (documented in
-  `00-vorbereitung.md#zurück-zum-live-modus`). The web IDE needs the **mLink 2** helper to connect.
+  `00-vorbereitung.md#zurück-zum-live-modus`).
 
 ### `.mblock` example files (`beispiele/`)
 

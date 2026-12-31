@@ -19,8 +19,8 @@ Das ist unser Programm. Es heißt **mBlock**. Du musst nichts installieren.
 
 ## Schritt 2: Die Sprache auf Deutsch stellen
 
-1. Klicke oben in der Ecke auf das kleine **Erdkugel-Symbol** 🌐 (oder auf
-   „English“).
+1. Klicke oben links, gleich neben dem Wort **mBlock**, auf das kleine
+   **Erdkugel-Symbol** 🌐.
 2. Wähle in der Liste **„Deutsch“** aus.
 
 Jetzt sind alle Blöcke auf Deutsch. 👍
@@ -32,23 +32,32 @@ Jetzt sind alle Blöcke auf Deutsch. 👍
 
 Schau dir den Bildschirm an. Er hat drei wichtige Teile:
 
-- **Die Bühne** (rechts oben): Das ist wie ein Theater. Hier passiert alles,
+- **Die Bühne** (links oben): Das ist wie ein Theater. Hier passiert alles,
   was du programmierst.
 - **Die Figur** (Englisch: *Sprite*): Der kleine Schauspieler auf der Bühne.
-  Am Anfang ist das meistens eine **Katze** oder ein Panda. Du programmierst
-  immer die Figur, die **ausgewählt** ist (sie hat einen blauen Rahmen).
-- **Die Blöcke** (links) und die **Programmierfläche** (in der Mitte): Aus den
-  Blöcken baust du dein Programm.
+  Am Anfang ist das ein **Panda**. Du programmierst immer die Figur, die
+  **ausgewählt** ist.
+- **Die Blöcke** (in der Mitte) und die **Programmierfläche** (die große Fläche
+  rechts): Aus den Blöcken baust du dein Programm.
 
-## Schritt 4: Nur die Figur benutzen
+## Schritt 4: Die Figur auswählen
 
-Wenn unten links noch ein Gerät (zum Beispiel ein Roboter) eingestellt ist,
-brauchst du es hier nicht. Du arbeitest in diesen Lektionen nur mit der
-**Figur** und der **Bühne**.
+Unter der Bühne gibt es drei Reiter: **„Geräte“**, **„Figuren“** und
+**„Hintergrund“**. Einen Roboter brauchst du in diesen Lektionen nicht.
+
+1. Klicke auf den Reiter **„Figuren“**.
+2. Klicke darunter auf den **Panda**.
+
+Jetzt siehst du in der Spalte mit den bunten Punkten die Kategorien
+**Bewegung**, **Aussehen**, **Klang** und noch mehr. 👍
+
+> **Du siehst stattdessen „Zeigen“ und „Aktion“?** Dann ist noch der Reiter
+> **„Geräte“** ausgewählt. Das sind die Blöcke für den mBot-Roboter. Klicke auf
+> **„Figuren“**.
 
 ## Dein Programm starten und stoppen
 
-- Mit der grünen **Fahne** 🏁 über der Bühne **startest** du dein Programm.
+- Mit der grünen **Fahne** 🏁 **unter** der Bühne **startest** du dein Programm.
 - Mit dem roten **Stopp-Zeichen** ⏹️ daneben **hörst du auf**.
 
 ## Fertig!

@@ -33,17 +33,21 @@ der Lektion, wenn es so weit ist.)
 
 ## Schritt 3: Den mBot als Gerät hinzufügen
 
+Schau dir zuerst den Bildschirm an: **Links oben** ist die **Bühne**, ein weißes
+Bild, meistens mit einem Panda darauf. **Unter** der Bühne gibt es drei Reiter:
+**„Geräte“**, **„Figuren“** und **„Hintergrund“**.
+
 mBlock muss wissen, dass du einen **mBot** hast:
 
-1. Unten links siehst du zwei Reiter: **„Geräte“** und **„Figuren“**. Klicke auf
-   **„Geräte“**.
-2. Ist dort schon ein anderer Roboter? Fahre mit der Maus über sein Bild und
-   klicke auf das kleine **×** (oder **Löschen**), um ihn zu entfernen.
-3. Klicke auf **„+ hinzufügen“**.
-4. Suche in der Liste den **„mBot“** (mit dem blauen oder rosa Roboter-Bild),
-   klicke ihn an und dann auf **„OK“**.
+1. Klicke auf den Reiter **„Geräte“**.
+2. Steht dort schon ein **mBot**? Super, dann geht es gleich mit Schritt 4
+   weiter. Ist dort ein anderer Roboter? Fahre mit der Maus über sein Bild und
+   klicke auf das kleine **×**, um ihn zu entfernen.
+3. Klicke auf **„Hinzufügen“** (das Plus-Zeichen).
+4. Suche in der Liste den **„mBot“**, klicke ihn an und dann auf **„OK“**.
 
-Jetzt erscheinen links neue Kategorien mit den besonderen mBot-Blöcken:
+In der Spalte mit den bunten Punkten siehst du jetzt die Kategorien mit den
+besonderen mBot-Blöcken:
 
 | Kategorie | Was du dort findest |
 |-----------|---------------------|
@@ -60,32 +64,39 @@ Jetzt erscheinen links neue Kategorien mit den besonderen mBot-Blöcken:
 > **LED-Panel**. Das ist ein Zusatz-Bildschirm, der **nicht** im normalen
 > mBot-Karton ist. Diese Blöcke brauchen wir nicht.
 
-## Schritt 4: mLink installieren (nur einmal)
-
-Damit der Browser mit dem mBot sprechen darf, braucht dein Computer ein kleines
-Hilfsprogramm. Es heißt **mLink 2**.
-
-1. Klicke unten im Geräte-Bereich auf **„Verbinden“**.
-2. Wenn mBlock meldet, dass **mLink 2** fehlt, klicke auf den Knopf zum
-   **Herunterladen** und installiere es.
-3. Starte danach den Browser einmal neu und öffne wieder https://ide.mblock.cc/.
-
-> 🙋 Fragt der Computer beim Installieren nach einem **Passwort**? Dann hol
-> kurz einen Erwachsenen dazu, dem der Computer gehört.
-
-## Schritt 5: Den mBot mit dem Computer verbinden
+## Schritt 4: Den mBot mit dem Computer verbinden
 
 1. Stecke das **USB-Kabel** in den mBot und in den Computer.
 2. Schalte den mBot **ein** (der kleine Schalter am Roboter).
-3. Klicke in mBlock unten im Geräte-Bereich auf **„Verbinden“**.
-4. Ein Fenster geht auf. Wähle den Reiter **USB**, dann den Anschluss, der
-   angezeigt wird (meistens gibt es nur einen), und klicke auf **„Verbinden“**.
+3. Schau im Geräte-Bereich unter **„Verbindung“**. Dort gibt es zwei Knöpfe:
+   **„Bluetooth“** und **„Seriennummer“**. Klicke auf **„Seriennummer“**. (Das
+   Wort ist ein bisschen komisch. Gemeint ist: verbinden über das **Kabel**.)
+4. Der Browser zeigt dir eine kleine Liste mit Anschlüssen. Wähle den Anschluss
+   aus (meistens gibt es nur einen) und klicke auf **„Verbinden“**.
 
 Wenn mBlock **„Gerät verbunden“** meldet, hat alles geklappt! 🎉
 
 > **Klappt es nicht?** Prüfe, ob der mBot eingeschaltet ist und das Kabel
-> richtig steckt. Läuft mLink 2? Manchmal hilft es, den mBot aus- und wieder
-> einzuschalten oder das Kabel in eine andere USB-Buchse zu stecken.
+> richtig steckt. Benutzt du **Chrome** oder **Edge**? Andere Browser können
+> das nicht. Manchmal hilft es, den mBot aus- und wieder einzuschalten oder das
+> Kabel in eine andere USB-Buchse zu stecken.
+
+### Plan B: das Hilfsprogramm mLink 2
+
+Klappt es über „Seriennummer“ gar nicht? Dann gibt es noch einen zweiten Weg,
+mit einem kleinen Hilfsprogramm. Es heißt **mLink 2** und muss einmal auf dem
+Computer installiert werden. Hol dafür einen Erwachsenen dazu, dem der Computer
+gehört.
+
+1. Klicke im Geräte-Bereich auf **„Zu mLink wechseln“**.
+2. Klicke auf **„Verbinden“**. Läuft mLink 2 noch nicht, sagt dir mBlock, dass
+   du es zuerst einschalten musst.
+3. Der Erwachsene lädt mLink 2 von der Seite von Makeblock herunter, installiert
+   es und startet es.
+4. Klicke wieder auf **„Verbinden“**. Wähle im Fenster den Reiter **USB**, dann
+   den Anschluss (meistens gibt es nur einen), und klicke auf **„Verbinden“**.
+
+Zurück zum ersten Weg kommst du mit **„Zur direkten Verbindung wechseln“**.
 
 > **mBlock will die Firmware aktualisieren?** Die **Firmware** ist das kleine
 > Grund-Programm, das im mBot wohnt. Klicke einfach auf **„Aktualisieren“** und
@@ -93,7 +104,8 @@ Wenn mBlock **„Gerät verbunden“** meldet, hat alles geklappt! 🎉
 
 ## Zwei Arten, dein Programm zu starten
 
-Im Geräte-Bereich gibt es einen Schalter mit zwei Möglichkeiten:
+Im Geräte-Bereich gibt es unter **„Modus wechseln“** einen Schalter mit zwei
+Möglichkeiten:
 
 - **Live** – Der Roboter macht sofort mit, während er am Kabel hängt. Du klickst
   auf ein Programm, und der mBot führt es aus. Das ist super zum Ausprobieren

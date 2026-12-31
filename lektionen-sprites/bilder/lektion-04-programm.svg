@@ -28,11 +28,11 @@
 <path d="M288.39,277 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
 <text x="319.39" y="285.6" fill="#fff" textLength="77.34" lengthAdjust="spacingAndGlyphs">gedrückt?</text>
 <text x="424.74" y="285.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
-<path d="M34,312 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H224.26 a4,4 0 0 1 4,4 V352 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#cf63cf" stroke="#bd42bd"/>
+<path d="M34,312 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H233.15 a4,4 0 0 1 4,4 V352 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#cf63cf" stroke="#bd42bd"/>
 <text x="42" y="337.6" fill="#fff" textLength="45.36" lengthAdjust="spacingAndGlyphs">spiele</text>
-<rect x="95.36" y="316" width="80.45" height="32" rx="16" fill="#c94fc9" stroke="#bd42bd"/>
-<text x="109.36" y="337.6" fill="#fff" textLength="36.45" lengthAdjust="spacingAndGlyphs">Miau</text>
-<path d="M152.81,329 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
-<text x="183.81" y="337.6" fill="#fff" textLength="36.45" lengthAdjust="spacingAndGlyphs">ganz</text>
+<rect x="95.36" y="316" width="89.34" height="32" rx="16" fill="#c94fc9" stroke="#bd42bd"/>
+<text x="109.36" y="337.6" fill="#fff" textLength="45.34" lengthAdjust="spacingAndGlyphs">meow</text>
+<path d="M161.7,329 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="192.7" y="337.6" fill="#fff" textLength="36.45" lengthAdjust="spacingAndGlyphs">ganz</text>
 <g transform="translate(157.58 395)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
 </svg>

@@ -167,9 +167,13 @@ still. Genau das bedeutet **und**: **beide** Antworten müssen Ja sein.
 
 ### Klappt es nicht? 🔍
 
-- **Er schlägt nie Alarm?** Klick einzeln auf den Licht-Block, während es dunkel
-  ist. Ist die Zahl wirklich **kleiner** als deine Grenze? Wenn nicht, mach die
-  Grenze größer.
+- **Er schlägt nie Alarm?** Zieh einen neuen **„Licht-Sensor [on-board]
+  Lichtstärke“** aus **Fühlen** auf eine freie Stelle und klicke darauf, während
+  es dunkel ist. Ist die Zahl wirklich **kleiner** als deine Grenze? Wenn nicht,
+  mach die Grenze größer.
+- **Der Alarm stottert?** Das kann passieren: Die hellen LEDs leuchten auch auf
+  den Lichtsensor, und für einen Moment ist es für ihn „hell“. Für einen Wächter
+  ist das nicht schlimm – ein stotternder Alarm ist auch ein Alarm! 😄
 - **Er schlägt schon bei Licht Alarm?** Dann ist deine Grenze zu groß. Mach sie
   kleiner.
 - **Unter dem Karton funktioniert der Ultraschall nicht?** Die Augen müssen frei
@@ -193,6 +197,9 @@ ist UND sich etwas bewegt**. Sonst würde sie am Tag sinnlos leuchten.
 - **Nachtlicht mit „nicht“:** Bau ein Nachtlicht, das **weiß** leuchtet, wenn es
   **nicht hell** ist: **wenn < nicht < (Licht-Sensor [on-board] Lichtstärke) >
   (100) > >, dann** Licht an (Rot 255, Grün 255, Blau 255), **sonst** aus.
+  Flackert dein Nachtlicht an und aus? Dann blendet sein eigenes Licht den
+  Lichtsensor, und er denkt, es ist hell. Nimm schwächeres Licht, zum Beispiel
+  Rot **50**, Grün **50**, Blau **50**.
 - **Super-Wächter:** Mach den Alarm lauter und wilder: Lass den mBot beim Alarm
   kurz nach links und rechts **wackeln**.
 

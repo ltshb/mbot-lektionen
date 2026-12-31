@@ -141,8 +141,10 @@ Zum Beenden: **Stopp** ⏹️.
 - **Der mBot piept die ganze Zeit, auch ohne Hand?** Ist vielleicht eine Wand
   oder ein Möbelstück näher als 40 cm? Dreh den mBot in einen freien Bereich.
 - **Der Ton ändert sich nicht?** Liegt der **Sensor-Block im Mal-Block** und der
-  **Mal-Block im Ton-Block**? Klick einmal einzeln auf den Mal-Block – zeigt die
-  Sprechblase eine Zahl, die sich ändert, wenn du die Hand bewegst?
+  **Mal-Block im Ton-Block**? Bau zum Testen noch einen Mal-Block mit dem Sensor
+  und der **20** auf eine **freie Stelle** daneben und klicke darauf. Zeigt die
+  Sprechblase eine Zahl, die sich ändert, wenn du die Hand bewegst? (Klickst du
+  auf einen Block **im** Programm, startet oder stoppt das ganze Programm.)
 - **Es klingt abgehackt?** Das ist bei diesem Instrument normal: Jeder Ton ist
   nur **0.1** Sekunden lang, dann misst der mBot neu. So kann er schnell auf
   deine Hand reagieren.

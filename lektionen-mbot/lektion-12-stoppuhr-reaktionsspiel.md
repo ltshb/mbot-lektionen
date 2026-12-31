@@ -172,9 +172,11 @@ Siehst du, wie die Ideen jetzt zusammenpassen wie Puzzleteile? 🧩
   **„stopp [alle / alles]“** aus **Steuerung**. Der Block **„stopp [alle / alles]“** hält
   sofort **alle** Programme an – wie die rote Stopp-Taste, nur von innen.
 - **Rekord-Halter:** Leg eine zweite Variable **Rekord** an. Setz sie **einmal**
-  auf **9999**. Nach jeder Runde: **wenn** Reaktionszeit **kleiner als** Rekord
-  ist, **dann** setze Rekord auf Reaktionszeit – und spiele eine
-  Siegermelodie! 🥇
+  auf **9999**: Zieh **„setze [Rekord] auf (9999)“** auf eine freie Stelle und
+  klicke **einmal** darauf. Steck ihn **nicht** ins Programm, sonst fängt der
+  Rekord jede Runde wieder bei 9999 an. Nach jeder Runde: **wenn**
+  Reaktionszeit **kleiner als** Rekord ist, **dann** setze Rekord auf
+  Reaktionszeit – und spiele eine Siegermelodie! 🥇
 - **10-Sekunden-Gefühl:** Baue ein Spiel: Die Stoppuhr startet bei grün. Du
   musst **ohne** auf die Uhr zu schauen nach genau **10 Sekunden** die Hand vor
   den mBot halten. Wer kommt am nächsten an 10000 Millisekunden?

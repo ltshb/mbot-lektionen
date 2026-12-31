@@ -84,8 +84,9 @@ LÖSCH-Programm (wenn ich "Löschen" empfange):
 
 ### Teil 2: Das Lösch-Programm
 
-4. **Ereignisse** → noch ein **„wenn ich [ ] empfange“**. Wähle **„Neue
-   Nachricht“** → **Löschen** → **„OK“**.
+4. **Ereignisse** → noch ein **„wenn ich [Nachricht1] empfange“** (vielleicht
+   steht dort schon **Blaulicht** – das ist egal). Klicke auf das Feld, wähle
+   **„Neue Nachricht“** → **Löschen** → **„OK“**.
 5. Darunter:
    - **Steuerung** → **„wiederhole (3)“**
    - in die Schleife, abwechselnd Sirene und Wasserstrahl:

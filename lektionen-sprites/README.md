@@ -15,21 +15,21 @@ wie du mBlock öffnest, es auf Deutsch stellst und die Bühne kennenlernst.
 ## Dein Lernpfad
 
 Mach die Lektionen **der Reihe nach**. Jede baut auf der vorherigen auf.
-Jede dauert etwa **30 bis 60 Minuten**.
+Jede dauert etwa **30 bis 60 Minuten**. Für jede geschaffte Lektion bekommst
+du ein **Abzeichen** 🏅 – mal es dir auf!
 
-| # | Lektion | Was du lernst | Was deine Figur am Ende macht |
-|---|---------|---------------|--------------------------------|
-| 1 | [Erste Schritte](lektion-01-erste-schritte.md) | Befehle nacheinander + Start-Ereignis | Sagt Hallo und miaut |
-| 2 | [Die Figur bewegt sich](lektion-02-die-figur-bewegt-sich.md) | Bewegung: gehen, drehen, springen | Läuft ein Viereck |
-| 3 | [Immer wieder!](lektion-03-wiederholungen.md) | Schleifen (Wiederholungen) | Läuft im Kreis und bewegt die Beine |
-| 4 | [Die Figur fühlt](lektion-04-fuehlen-und-bedingungen.md) | Fühlen + „wenn … dann“ | Reagiert auf deine Tasten |
-| 5 | [Katz und Maus](lektion-05-katz-und-maus.md) | „wenn … sonst“ + Schleife zusammen | Jagt den Mauszeiger |
+| # | Lektion | Was du lernst | Was deine Figur am Ende macht | Abzeichen |
+|---|---------|---------------|--------------------------------|-----------|
+| 1 | [Erste Schritte](lektion-01-erste-schritte.md) | Befehle nacheinander + Start-Ereignis | Sagt Hallo und miaut | 🏅 Befehls-Geber |
+| 2 | [Die Figur bewegt sich](lektion-02-die-figur-bewegt-sich.md) | Bewegung: gehen, drehen, springen | Läuft ein Viereck | 🏅 Wegweiser |
+| 3 | [Immer wieder!](lektion-03-wiederholungen.md) | Schleifen (Wiederholungen) | Läuft im Kreis und wechselt sein Kostüm | 🏅 Schleifen-Zauberer |
+| 4 | [Die Figur fühlt](lektion-04-fuehlen-und-bedingungen.md) | Fühlen + „wenn … dann“ | Reagiert auf deine Tasten | 🏅 Fühler-Detektiv |
+| 5 | [Katz und Maus](lektion-05-katz-und-maus.md) | „wenn … sonst“ + Schleife zusammen | Jagt den Mauszeiger | 🏅 Spiele-Erfinder |
 
 ### Dein eigenes Fußballspiel ⚽
 
 In den Lektionen 6 bis 10 baust du Schritt für Schritt ein kleines
-**Fußballspiel**. Jede Lektion macht es ein bisschen besser. Für jede
-geschaffte Lektion bekommst du ein **Abzeichen** 🏅 – mal es dir auf!
+**Fußballspiel**. Jede Lektion macht es ein bisschen besser.
 
 | # | Lektion | Was du lernst | Was dein Spiel am Ende kann | Abzeichen |
 |---|---------|---------------|------------------------------|-----------|

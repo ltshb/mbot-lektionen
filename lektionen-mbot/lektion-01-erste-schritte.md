@@ -99,7 +99,7 @@ wenn mBot (mCore) startet
 
 ## Probier es aus!
 
-Achte darauf, dass unten links im Geräte-Bereich **Live** eingestellt ist und
+Achte darauf, dass links im Geräte-Bereich **Live** eingestellt ist und
 dein mBot **verbunden** ist. Klicke jetzt mit der Maus **auf den Hut-Block**
 **„wenn mBot (mCore) startet“**. Ein Klick auf ein Programm startet es.
 
@@ -124,10 +124,18 @@ Der Hut-Block **„wenn mBot (mCore) startet“** heißt **Ereignis**. Ein Ereig
 ist ein Signal: *„Jetzt geht's los!“* Alles, was darunter hängt, gehört zu
 diesem Programm.
 
-Warum brauchen wir den Warte-Block? Probier es aus: Nimm ihn heraus (ziehe ihn
-weg und dann wieder an die Seite). Jetzt geht es so schnell von Rot zu Grün,
-dass du das Rot gar nicht siehst! Roboter sind **blitzschnell** – ohne Warten
-merkst du gar nicht, was sie tun.
+Warum brauchen wir den Warte-Block? Probier es aus und nimm ihn heraus. Das
+geht so:
+
+1. Zieh den **grünen LED-Block** ein Stück nach unten weg. Der Ton-Block kommt
+   mit, denn ein Block nimmt immer alles mit, was **unter** ihm hängt.
+2. Zieh jetzt den **Warte-Block** weg und lass ihn an einer freien Stelle
+   liegen.
+3. Steck den grünen LED-Block (mit dem Ton) wieder unter den roten.
+
+Klicke auf den Hut. Jetzt geht es so schnell von Rot zu Grün, dass du das Rot
+gar nicht siehst! Roboter sind **blitzschnell** – ohne Warten merkst du gar
+nicht, was sie tun. Steck den Warte-Block danach wieder an seinen Platz.
 
 ## Kleine Herausforderung 🌟
 

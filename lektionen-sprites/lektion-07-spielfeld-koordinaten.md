@@ -59,10 +59,11 @@ weißt du, was die Zahlen bedeuten! Dazu kommen zwei neue Blöcke aus
 
 ### Teil 1: Das Tor aufstellen
 
-1. Klicke im Bereich **Figuren** auf **Hinzufügen** ➕. Suche in der
-   **Figurenbibliothek** nach **Tor** oder **Goal**. Findest du keins, nimm
-   eine andere Figur, die dir gefällt – zum Beispiel eine Flagge oder einen
-   Baum. Dem Computer ist egal, wie das Tor aussieht!
+1. Klicke im Bereich **Figuren** auf **Hinzufügen** ➕. Ein Fußballtor gibt es
+   in der **Figurenbibliothek** leider nicht. Aber dem Computer ist egal, wie
+   das Tor aussieht! Nimm zum Beispiel eine **Tür**: Tippe **door** ins
+   Suchfeld (die Namen sind auf Englisch) und klicke **Door1** an. Oder einen
+   **Baum**: **tree**. Klicke dann auf **OK**.
 2. Nenne die neue Figur **Tor**.
 3. Das Tor bekommt ein ganz kurzes Programm: Kategorie **Ereignisse** →
    **„wenn [grüne Flagge] geklickt wird“**, darunter **„gehe zu x: (210)

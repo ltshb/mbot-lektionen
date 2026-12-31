@@ -109,7 +109,17 @@ Leg mit **Meine Blöcke** → **„Neuer Block“** vier eigene Blöcke an:
    - **sonst:** **„LED [alle] in Farbe [grün] einschalten“**
 
 > 🧪 **Zwischentest:** Klicke im **Live**-Modus nacheinander auf die vier
-> „definiere“-Hüte. Macht jeder Modus das, was er soll? Dann geht's weiter!
+> „definiere“-Hüte. Aber Achtung: Ein Klick macht jeden Modus nur **ein
+> einziges Mal**, denn die Schleife kommt erst im Hauptprogramm.
+>
+> - **Pause:** Der mBot steht, das Licht ist aus.
+> - **Disco:** Das Licht wechselt **einmal** die Farbe. Klick noch ein paarmal!
+> - **Ausweichen:** Ist der Weg frei, fährt der mBot los und **hält nicht mehr
+>   an**, denn er schaut nur einmal nach. Stoppe ihn mit dem Hut **„definiere
+>   Pause“** oder mit **Stopp** ⏹️.
+> - **Wächter:** Halte die Hand vor den mBot und klicke: rot und ein tiefer Ton.
+>
+> Macht jeder Modus das? Dann geht's weiter!
 
 ### Teil 3: Das Hauptprogramm
 
@@ -239,9 +249,9 @@ Jetzt weißt du, wie man so etwas programmiert!
 Erinnerst du dich, wie wir nach der 3 wieder auf 0 gesprungen sind? Profis
 machen das mit dem Block **„( ) mod ( )“** aus **Operatoren**.
 
-**mod** heißt: „Was **bleibt übrig**, wenn ich teile?“ Stell dir 4 Kekse vor,
-die du **reihum** an 4 Kinder verteilst. Beim 5. Keks bist du wieder beim
-**ersten** Kind. 🍪
+**mod** heißt: „Was **bleibt übrig**, wenn ich teile?“ Verteilst du 5 Kekse
+gerecht an 4 Kinder, bekommt jedes Kind einen Keks, und **1** Keks bleibt übrig.
+Also ist 5 mod 4 = 1. Bei 4 Keksen bleibt **nichts** übrig: 4 mod 4 = 0. 🍪
 
 | Rechnung | Ergebnis |
 |----------|----------|

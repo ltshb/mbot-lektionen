@@ -47,9 +47,10 @@ sonst eine Zahl steht.
 
 ### Teil 1: Der Torwart betritt das Feld
 
-1. Klicke im Bereich **Figuren** auf **Hinzufügen** ➕ und wähle in der
-   **Figurenbibliothek** eine Figur, die dein Torwart sein soll – zum Beispiel
-   ein Tier oder einen Menschen.
+1. Klicke im Bereich **Figuren** auf **Hinzufügen** ➕. Tippe in der
+   **Figurenbibliothek** **goal** ins Suchfeld. Dann findest du den **Goalie**
+   – das ist Englisch und heißt **Torwart**. Du kannst aber auch ein Tier oder
+   einen Menschen nehmen. Klicke deine Figur an und dann auf **OK**.
 2. Nenne die neue Figur **Torwart**.
 
 ### Teil 2: Das Programm des Torwarts

@@ -55,7 +55,7 @@ Jetzt hast du neue Blöcke! Die wichtigsten:
 | **„ändere [Tempo] um (1)“** | zählt etwas dazu | herausnehmen, dazurechnen, zurücklegen |
 
 Neben dem runden Block **(Tempo)** ist ein **Häkchen** ☑️. Wenn es an ist,
-siehst du die Variable oben links auf der **Bühne** (dem Bild rechts oben) –
+siehst du die Variable oben links auf der **Bühne** (dem Bild links oben) –
 wie eine Anzeigetafel. Lass das Häkchen **an**. So kannst du immer sehen, was
 gerade in der Schachtel liegt!
 

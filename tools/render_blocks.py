@@ -135,7 +135,7 @@ BLOCKS = [
     ("MOTION_TURNRIGHT", "bewegung", "stack", "drehe %1 um %2 Grad", [TURN, NUM]),
     ("MOTION_POINTINDIRECTION", "bewegung", "stack", "zeige in Richtung %1", [NUM]),
     ("MOTION_POINTTOWARDS", "bewegung", "stack", "zeige auf %1",
-     [menu(["Mauszeiger"], "MOTION_POINTTOWARDS_", True, SPRITES)]),
+     [menu(["Mauszeiger"], "MOTION_POINTTOWARDS_", round_=True, names=SPRITES)]),
     ("MOTION_GOTOXY", "bewegung", "stack", "gehe zu x:%1 y:%2", [NUM, NUM]),
     ("MOTION_GLIDESECSTOXY", "bewegung", "stack", "gleite in %1 Sekunden nach x: %2 y: %3", [NUM, NUM, NUM]),
     ("MOTION_CHANGEXBY", "bewegung", "stack", "ändere x um %1", [NUM]),
@@ -146,9 +146,9 @@ BLOCKS = [
     ("LOOKS_SETSIZETO", "aussehen", "stack", "setze Größe auf %1 %", [NUM]),
     ("SOUND_PLAYUNTILDONE", "klang", "stack", "spiele %1 ganz", [menu(NAME, round_=True)]),
     ("SENSING_KEYPRESSED", "figur-fuehlen", "boolean", "wurde Taste %1 gedrückt?",
-     [menu(KEYS, "EVENT_WHENKEYPRESSED_", True)]),
+     [menu(KEYS, "EVENT_WHENKEYPRESSED_", round_=True)]),
     ("SENSING_TOUCHINGOBJECT", "figur-fuehlen", "boolean", "berührt %1?",
-     [menu(["Mauszeiger", "Rand"], "SENSING_TOUCHINGOBJECT_", True, SPRITES)]),
+     [menu(["Mauszeiger", "Rand"], "SENSING_TOUCHINGOBJECT_", round_=True, names=SPRITES)]),
     ("CONTROL_WAIT", "steuerung", "stack", "warte %1 Sekunde(n)", [NUM]),
     ("CONTROL_WAITUNTIL", "steuerung", "stack", "warte bis %1", [BOOL]),
     ("CONTROL_REPEATUNTIL", "steuerung", "c", "wiederhole bis %1", [BOOL]),
@@ -376,6 +376,9 @@ MIN_FIELD, GAP, PAD, MOUTH_X, FOOT = 40, 8, 8, 16, 32
 
 
 def text_width(text):
+    missing = set(text) - WIDTHS.keys()
+    if missing:
+        raise LessonError(f"add the width of {''.join(sorted(missing))!r} to WIDTHS: {text}")
     return sum(WIDTHS[c] for c in text) * FONT / 1000
 
 
@@ -657,9 +660,13 @@ def main(args):
     if args == ["--check-labels"]:
         errors = check_labels()
     elif args in ([], ["--check"]):
-        wanted = dict(images())
+        wanted, errors = {}, []
+        for target, svg in images():
+            if target in wanted:
+                errors.append(f"image used for two listings: {target.relative_to(ROOT)}")
+            wanted[target] = svg
         unused = {p for lessons in TRACKS for p in (lessons / "bilder").glob("*.svg")} - set(wanted)
-        errors = [f"unused image: {p.relative_to(ROOT)}" for p in sorted(unused)]
+        errors += [f"unused image: {p.relative_to(ROOT)}" for p in sorted(unused)]
         for target, svg in wanted.items():
             if not args:
                 target.parent.mkdir(exist_ok=True)

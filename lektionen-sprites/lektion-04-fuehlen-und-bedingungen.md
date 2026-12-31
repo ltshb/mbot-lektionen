@@ -59,7 +59,7 @@ gedrückt hältst, und **miaut**, wenn du die **Leertaste** drückst.
    der Schleife). Setze **„wurde Taste [Leertaste] gedrückt?“** ein und lass
    **Leertaste** stehen.
 
-7. Kategorie **Klang** → **„spiele (Miau) ganz“** in die Öffnung des
+7. Kategorie **Klang** → **„spiele [Miau] ganz“** in die Öffnung des
    zweiten „dann“.
 
 ## Dein fertiges Programm

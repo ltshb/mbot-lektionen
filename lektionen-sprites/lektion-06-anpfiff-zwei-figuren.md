@@ -179,7 +179,7 @@ eigenes kleines Programm.
 - **Weiter oder kürzer:** Ändere im Ball die **30** auf **10** oder auf
   **80**. Wie fühlt sich das Dribbeln jetzt an?
 - **Ein Klang:** Lass den Ball bei jeder Berührung einen Klang spielen. (Tipp:
-  **„spiele ( )“** aus **Klang**.)
+  **„spiele [ ]“** aus **Klang**.)
 - **Für Profis – ein echter Schuss:** Statt zu hüpfen, soll der Ball **rollen**.
   Hol dir **„wiederhole (10)“** aus **Steuerung** und leg es in das „dann“,
   unter „drehe ↻ um (180) Grad“. Schieb dann **„gehe (30) Schritte“** und

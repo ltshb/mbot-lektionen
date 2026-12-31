@@ -46,7 +46,7 @@ Es gibt zwei nützliche Schleifen:
 5. Kategorie **Bewegung** → **„drehe ↻ um (90) Grad“** direkt
    darunter, ebenfalls **innerhalb** der Schleife.
 
-Nur **zwei** Bewegungs-Blöcke statt acht!
+Nur **zwei** Blöcke zum Gehen und Drehen statt acht!
 
 ![Das Viereck mit der Schleife als mBlock-Blöcke](bilder/lektion-03-teil-1.svg)
 

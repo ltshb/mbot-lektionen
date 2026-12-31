@@ -50,7 +50,7 @@ dann etwas anderes sagt und dazu einen **Klang** abspielt.
    **„gebe ( ) für ( ) Sekunden aus“** darunter. Schreibe **Miau!** und **1**.
 
 5. Klicke auf die Kategorie **Klang**. Ziehe den Block
-   **„spiele ( ) ganz“** darunter und wähle einen Klang aus, zum
+   **„spiele [ ] ganz“** darunter und wähle einen Klang aus, zum
    Beispiel **Miau**.
 
 ## Dein fertiges Programm

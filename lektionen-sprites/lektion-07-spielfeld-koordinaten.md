@@ -70,9 +70,9 @@ weißt du, was die Zahlen bedeuten! Dazu kommen zwei neue Blöcke aus
 
 ### Teil 2: Der Spieler läuft überall hin
 
-4. Klicke auf den **Spieler**. Nimm die beiden **„gehe (10) Schritte“**-Blöcke
-   aus den „wenn“-Blöcken heraus und zieh sie ganz nach links zu den Blöcken
-   zurück. Lass sie dort los – so löschst du Blöcke.
+4. Klicke auf den **Spieler**. Nimm **„gehe (10) Schritte“** und
+   **„gehe (-10) Schritte“** aus den „wenn“-Blöcken heraus und zieh sie ganz
+   nach links zu den Blöcken zurück. Lass sie dort los – so löschst du Blöcke.
 5. Steck stattdessen **„ändere x um (10)“** in das „wenn“ mit **Pfeil nach
    rechts** und **„ändere x um (-10)“** in das „wenn“ mit **Pfeil nach links**.
 6. Baue zwei neue **„wenn < >, dann“** dazu (noch in der Schleife):
@@ -134,7 +134,8 @@ wenn [grüne Flagge] geklickt wird
 
 </details>
 
-Figur **Ball** (zwei Programme):
+Figur **Ball** (zwei Programme). Im Bild stehen sie untereinander. In mBlock ist
+es egal, wo sie liegen:
 
 ![Die zwei Programme vom Ball als mBlock-Blöcke](bilder/lektion-07-ball.svg)
 

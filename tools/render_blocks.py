@@ -1,17 +1,20 @@
 #!/usr/bin/env python3
-"""Draw the program listings of the mBot lessons as mBlock-style SVG images.
+"""Draw the program listings of the lessons as mBlock-style SVG images.
 
-The text listings in lektionen-mbot/*.md are the source of truth. In a lesson, an
-image link `![...](bilder/NAME.svg)` belongs to the next fenced code block below it.
+The text listings in lektionen-mbot/*.md and lektionen-sprites/*.md are the source
+of truth. In a lesson, an image link `![...](bilder/NAME.svg)` belongs to the next
+fenced code block below it. Every plain ``` block is a program listing and needs
+such a link; plans and drawings in words use ```text instead.
 
     python3 tools/render_blocks.py                  regenerate all images
-    python3 tools/render_blocks.py --check          fail if an image is missing or outdated
+    python3 tools/render_blocks.py --check          fail if an image or its link is missing,
+                                                    or an image is outdated or unused
     python3 tools/render_blocks.py --check-labels   compare BLOCKS with mBlock's official
                                                     German translation files (needs network)
 
-Every line must match a block in BLOCKS, and every dropdown value must be a known
-option. Anything else is an error, so an image can never show an invented block.
-Only the Python standard library is needed.
+Every line must match a block in BLOCKS that exists in the lesson's track, and every
+dropdown value must be a known option. Anything else is an error, so an image can
+never show an invented block. Only the Python standard library is needed.
 """
 import json
 import re
@@ -21,7 +24,9 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
-LESSONS = ROOT / "lektionen-mbot"
+# Lesson folder: track. The mBot blocks only exist in the mBot track, the sprite blocks
+# only in the sprite track.
+TRACKS = {ROOT / "lektionen-mbot": "mbot", ROOT / "lektionen-sprites": "figur"}
 CDN = "https://res-cdn.makeblock.com/i18n-upload/mblock/web/de/"
 
 # category: (fill, darker fill for round dropdowns, outline)
@@ -37,7 +42,13 @@ COLORS = {
     "meine": ("#ff6680", "#ff4d6a", "#ff3355"),
     # The "Servo Pack" device extension; sampled from a screenshot of the IDE.
     "servopack": ("#4eaa83", "#46997a", "#3e8869"),
+    # The categories of a sprite (Figur), from the block definitions in mBlock's code.
+    "bewegung": ("#4c97ff", "#4280d7", "#3373cc"),
+    "aussehen": ("#9966ff", "#855cd6", "#774dcb"),
+    "klang": ("#cf63cf", "#c94fc9", "#bd42bd"),
+    "figur-fuehlen": ("#5cb1d6", "#47a8d1", "#2e8eb8"),
 }
+SPRITE_CATEGORIES = {"bewegung", "aussehen", "klang", "figur-fuehlen"}
 
 # Values of colour fields. The child picks them in the colour picker; the names are ours.
 PALETTE = {"rot": "#ff0000", "grün": "#00ff00", "blau": "#0000ff", "gelb": "#ffff00", "lila": "#cc33ff"}
@@ -48,18 +59,23 @@ PRESSED = ["gedrückt", "loslassen"]
 KEYS = ["Leertaste", "Pfeil nach links", "Pfeil nach rechts", "Pfeil nach unten", "Pfeil nach oben"]
 PORTS = ["port1", "port2", "port3", "port4"]
 SLOTS = ["slot1", "slot2"]
-NAME = None  # free name: variable, list or message
+NAME = None  # free name: variable, list, message or sound
+# The sprites that the child creates and names in the sprite lessons.
+SPRITES = ["Spieler", "Ball", "Tor", "Torwart"]
 # Mounted as the cat's head, the servo blocks outside this range.
 SERVO_MIN, SERVO_MAX = 15, 165
 
-# NUM fields take numbers only, TEXT fields also words; all three accept round blocks.
-# ANGLE is a NUM field for the servo that only takes numbers from SERVO_MIN to SERVO_MAX.
-NUM, TEXT, ANGLE, BOOL, COLOR, FLAG = "num", "text", "angle", "bool", "color", "flag"
+# NUM fields take numbers only, TEXT fields also lower-case words, STRING fields any text
+# (a speech bubble); all of them accept round blocks. ANGLE is a NUM field for the servo
+# that only takes numbers from SERVO_MIN to SERVO_MAX. TURN is the arrow ↻ in "drehe ↻ um".
+NUM, TEXT, STRING, ANGLE, BOOL, COLOR, FLAG, TURN = (
+    "num", "text", "string", "angle", "bool", "color", "flag", "turn")
 
 
-def menu(options, translations=None, round_=False):
-    """Dropdown. `translations` is the key prefix of its options in the official files."""
-    return ("menu", options, translations, round_)
+def menu(options, translations=None, round_=False, names=()):
+    """Dropdown. `translations` is the key prefix of its options in the official files,
+    `names` are further options that the child creates, such as sprites."""
+    return ("menu", options, translations, round_, names)
 
 
 # (translation key, category, shape, official German label, slots in label order)
@@ -114,6 +130,25 @@ BLOCKS = [
            "MCORE_EVENT_IR_REMOTE_REMOTE_KEY_")]),
     ("mcore_detect_timer", "fuehlen", "reporter", "[ICON]Stoppuhr", []),
     ("mcore_reset_timer", "fuehlen", "stack", "[ICON]setze Stoppuhr zurück", []),
+    # The blocks of a sprite (Figur). Their dropdowns are round, like the one of "sende".
+    ("MOTION_MOVESTEPS", "bewegung", "stack", "gehe %1 Schritte", [NUM]),
+    ("MOTION_TURNRIGHT", "bewegung", "stack", "drehe %1 um %2 Grad", [TURN, NUM]),
+    ("MOTION_POINTINDIRECTION", "bewegung", "stack", "zeige in Richtung %1", [NUM]),
+    ("MOTION_POINTTOWARDS", "bewegung", "stack", "zeige auf %1",
+     [menu(["Mauszeiger"], "MOTION_POINTTOWARDS_", True, SPRITES)]),
+    ("MOTION_GOTOXY", "bewegung", "stack", "gehe zu x:%1 y:%2", [NUM, NUM]),
+    ("MOTION_GLIDESECSTOXY", "bewegung", "stack", "gleite in %1 Sekunden nach x: %2 y: %3", [NUM, NUM, NUM]),
+    ("MOTION_CHANGEXBY", "bewegung", "stack", "ändere x um %1", [NUM]),
+    ("MOTION_CHANGEYBY", "bewegung", "stack", "ändere y um %1", [NUM]),
+    ("MOTION_IFONEDGEBOUNCE", "bewegung", "stack", "pralle vom Rand ab", []),
+    ("LOOKS_SAYFORSECS", "aussehen", "stack", "gebe %1 für %2 Sekunden aus", [STRING, NUM]),
+    ("LOOKS_NEXTCOSTUME", "aussehen", "stack", "nächstes Kostüm", []),
+    ("LOOKS_SETSIZETO", "aussehen", "stack", "setze Größe auf %1 %", [NUM]),
+    ("SOUND_PLAYUNTILDONE", "klang", "stack", "spiele %1 ganz", [menu(NAME, round_=True)]),
+    ("SENSING_KEYPRESSED", "figur-fuehlen", "boolean", "wurde Taste %1 gedrückt?",
+     [menu(KEYS, "EVENT_WHENKEYPRESSED_", True)]),
+    ("SENSING_TOUCHINGOBJECT", "figur-fuehlen", "boolean", "berührt %1?",
+     [menu(["Mauszeiger", "Rand"], "SENSING_TOUCHINGOBJECT_", True, SPRITES)]),
     ("CONTROL_WAIT", "steuerung", "stack", "warte %1 Sekunde(n)", [NUM]),
     ("CONTROL_WAITUNTIL", "steuerung", "stack", "warte bis %1", [BOOL]),
     ("CONTROL_REPEATUNTIL", "steuerung", "c", "wiederhole bis %1", [BOOL]),
@@ -173,6 +208,11 @@ def label_parts(label, slots):
 TEMPLATES = [(key, cat, shape, label_parts(label, slots)) for key, cat, shape, label, slots in BLOCKS]
 
 
+def available(key, cat, track):
+    """Is the block in the palette of the track? Robot blocks are mcore_*."""
+    return not key.startswith("mcore_") if track == "figur" else cat not in SPRITE_CATEGORIES
+
+
 def prototype(line):
     """Split `definiere piepe (Anzahl) mal` into words and parameter names."""
     pieces = re.split(r"(\([^)]*\))", line.removeprefix("definiere "))
@@ -197,8 +237,9 @@ def closings(text):
 
 
 class Parser:
-    def __init__(self, listing):
+    def __init__(self, listing, track):
         self.listing = listing
+        self.templates = [t for t in TEMPLATES if available(t[0], t[1], track)]
         self.custom, self.params = [], set()
         self.variables = set(re.findall(r"(?:setze|ändere) \[([^\]]+)\] (?:auf|um) ", listing))
         for line in listing.splitlines():
@@ -220,7 +261,10 @@ class Parser:
             m = re.match(r"\s+".join(map(re.escape, value.split())), text)
             tail = self.match(rest, text[m.end():]) if m else None
             return None if tail is None else [("text", value)] + tail
-        if not text.startswith("(" if value in (NUM, TEXT, ANGLE) else "<" if value == BOOL else "["):
+        if value == TURN:
+            tail = self.match(rest, text[1:]) if text.startswith("↻") else None
+            return None if tail is None else [("turn", None)] + tail
+        if not text.startswith("(" if value in (NUM, TEXT, STRING, ANGLE) else "<" if value == BOOL else "["):
             return None
         for end in closings(text):
             tail = self.match(rest, text[end + 1:])
@@ -230,7 +274,7 @@ class Parser:
         return None
 
     def fill(self, slot, text):
-        if slot in (NUM, TEXT, ANGLE):
+        if slot in (NUM, TEXT, STRING, ANGLE):
             if text in self.params:
                 return param(text)
             if text in self.variables:
@@ -239,7 +283,8 @@ class Parser:
             if inner:
                 return ("block", inner)
             # Words are lower-case, for example (vor), so a mistyped variable is an error.
-            allowed = r"-?\d+(\.\d+)?" + (r"|[a-zäöüß]+" if slot == TEXT else "")
+            number = r"-?\d+(\.\d+)?"
+            allowed = {TEXT: number + r"|[a-zäöüß]+", STRING: r".+"}.get(slot, number)
             if not re.fullmatch(allowed, text):
                 return None
             if slot == ANGLE and not SERVO_MIN <= float(text) <= SERVO_MAX:
@@ -252,12 +297,12 @@ class Parser:
             return ("color", PALETTE[text]) if text in PALETTE else None
         if slot == FLAG:
             return ("flag", None) if text == "grüne Flagge" else None
-        _, options, _, round_ = slot
-        ok = text in options if options else text
+        _, options, _, round_, names = slot
+        ok = (text in options or text in names) if options else text
         return ("rmenu" if round_ else "menu", text) if ok else None
 
     def find(self, text, shapes):
-        for key, cat, shape, parts in TEMPLATES + self.custom:
+        for key, cat, shape, parts in self.templates + self.custom:
             if shape in shapes:
                 filled = self.match(parts, text)
                 if filled is not None:
@@ -369,6 +414,13 @@ def draw_flag(x, cy):
             '<path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>')
 
 
+def draw_turn(x, cy):
+    """The arrow that turns clockwise in the block "drehe ↻ um ( ) Grad"."""
+    return (f'<g transform="translate({n(x)} {n(cy - 12)})" fill="#fff" stroke="#fff" stroke-linejoin="round">'
+            '<path d="M5.4 16.5A7 7 0 1 1 18.6 15.4" fill="none" stroke-width="3" stroke-linecap="round"/>'
+            '<path d="M22.2 15.6L17.6 19.8L15.6 13.3z" stroke-width="1.5"/></g>')
+
+
 def draw_loop_arrow(x, cy):
     return (f'<g transform="translate({n(x)} {n(cy - 9)})"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" '
             'stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>'
@@ -379,7 +431,7 @@ def measure_part(part):
     kind, value = part
     if kind == "text":
         return text_width(value), 0
-    if kind == "icon":
+    if kind in ("icon", "turn"):
         return 24, 0
     if kind == "flag":
         return 22, 0
@@ -433,6 +485,8 @@ def draw_row(parts, x, cy, cat):
             out.append(draw_puzzle(x, cy) if cat == "servopack" else draw_icon(x, cy))
         elif kind == "flag":
             out.append(draw_flag(x, cy))
+        elif kind == "turn":
+            out.append(draw_turn(x, cy))
         elif kind == "color":
             out.append(f'<rect x="{n(x)}" y="{n(top)}" width="{n(width)}" height="32" rx="16" fill="{value}" stroke="#fff"/>')
         elif kind == "field":
@@ -541,9 +595,9 @@ def draw_statement(block, x, y):
     return [path(d, fill, stroke)] + out
 
 
-def render(listing):
+def render(listing, track):
     y, width, out = 2, 0, []
-    for script in Parser(listing).scripts():
+    for script in Parser(listing, track).scripts():
         y += 18 if script[0].shape == "hat" else 0
         out += draw_stack(script, 2, y)
         w, h = measure_stack(script)
@@ -556,18 +610,30 @@ def render(listing):
 
 # --- Commands ------------------------------------------------------------------
 
+FENCE = re.compile(r"^```(\w*)\n(.*?)^```$", re.S | re.M)
+IMAGE = re.compile(r"\]\((bilder/[\w-]+\.svg)\)")
+
+
 def images():
-    """Yield (svg path, svg text) for every image link in the lessons."""
-    for lesson in sorted(LESSONS.glob("*.md")):
-        text = lesson.read_text(encoding="utf-8")
-        for m in re.finditer(r"\]\((bilder/[\w-]+\.svg)\)", text):
-            fence = re.compile(r"^```\n(.*?)^```$", re.S | re.M).search(text, m.end())
+    """Yield (svg path, svg text) for every program listing in the lessons."""
+    for lessons, track in TRACKS.items():
+        for lesson in sorted(lessons.glob("*.md")):
+            text, start = lesson.read_text(encoding="utf-8"), 0
             try:
-                if not fence:
-                    raise LessonError(f"no program listing below {m[1]}")
-                yield LESSONS / m[1], render(fence[1])
+                for fence in FENCE.finditer(text):
+                    links, start = IMAGE.findall(text, start, fence.start()), fence.end()
+                    line = text.count("\n", 0, fence.start()) + 1
+                    if fence[1]:  # ```text: a plan or a drawing, not a program
+                        if links:
+                            raise LessonError(f"{links[-1]} is above a ```{fence[1]} block in line {line}")
+                    elif len(links) != 1:
+                        raise LessonError(f"the program listing in line {line} needs one image link above it")
+                    else:
+                        yield lessons / links[0], render(fence[2], track)
+                if leftover := IMAGE.search(text, start):
+                    raise LessonError(f"no program listing below {leftover[1]}")
             except LessonError as error:
-                raise LessonError(f"{lesson.name}: {error}") from None
+                raise LessonError(f"{lesson.relative_to(ROOT)}: {error}") from None
 
 
 def check_labels():
@@ -592,14 +658,14 @@ def main(args):
         errors = check_labels()
     elif args in ([], ["--check"]):
         wanted = dict(images())
-        unused = set((LESSONS / "bilder").glob("*.svg")) - set(wanted)
-        errors = [f"unused image: {p.name}" for p in sorted(unused)]
+        unused = {p for lessons in TRACKS for p in (lessons / "bilder").glob("*.svg")} - set(wanted)
+        errors = [f"unused image: {p.relative_to(ROOT)}" for p in sorted(unused)]
         for target, svg in wanted.items():
             if not args:
                 target.parent.mkdir(exist_ok=True)
                 target.write_text(svg, encoding="utf-8")
             elif not target.exists() or target.read_text(encoding="utf-8") != svg:
-                errors.append(f"missing or outdated: {target.name}")
+                errors.append(f"missing or outdated: {target.relative_to(ROOT)}")
         print(f"{len(wanted)} images")
     else:
         sys.exit(__doc__)

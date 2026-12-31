@@ -64,7 +64,7 @@ In **Variablen** gibt es jetzt viele neue Blöcke. Die wichtigsten:
 
 ## Der Schatzsucher-Plan
 
-```
+```text
 Pfeil nach oben   -> "vor"    in die Liste schreiben
 Pfeil nach links  -> "links"  in die Liste schreiben
 Pfeil nach rechts -> "rechts" in die Liste schreiben

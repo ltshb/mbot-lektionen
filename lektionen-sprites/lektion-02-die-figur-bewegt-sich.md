@@ -52,6 +52,11 @@ Wir lassen die Katze ein **Viereck** laufen.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-02-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gehe zu x: (-100) y: (-50)
@@ -69,6 +74,8 @@ wenn [grüne Flagge] geklickt wird
   warte (0.5) Sekunde(n)
   drehe ↻ um (90) Grad
 ```
+
+</details>
 
 ## Probier es aus!
 

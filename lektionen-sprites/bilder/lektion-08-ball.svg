@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="269.36" height="715.5" viewBox="0 0 359.15 954" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold">
+<path d="M2,20 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V64 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="49.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 33)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="49.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,72 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H212.69 a4,4 0 0 1 4,4 V112 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="10" y="97.6" fill="#fff" textLength="40.02" lengthAdjust="spacingAndGlyphs">setze</text>
+<rect x="58.02" y="76" width="70.67" height="32" rx="4" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="68.02" y="97.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Tore</text>
+<path d="M109.69,89 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="136.69" y="97.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">auf</text>
+<rect x="168.69" y="76" width="40" height="32" rx="16" fill="#fff" stroke="#db6e00"/>
+<text x="184.24" y="97.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<path d="M2,120 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H210.46 a4,4 0 0 1 4,4 V160 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="10" y="145.6" fill="#fff" textLength="78.24" lengthAdjust="spacingAndGlyphs">gehe zu x:</text>
+<rect x="96.24" y="124" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="111.79" y="145.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="144.24" y="145.6" fill="#fff" textLength="14.22" lengthAdjust="spacingAndGlyphs">y:</text>
+<rect x="166.46" y="124" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="182.02" y="145.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<path d="M2,168 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V208 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V488 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V520 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="193.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,216 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H353.15 a4,4 0 0 1 4,4 V264 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V456 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H353.15 a4,4 0 0 1 4,4 V488 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="245.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,220 H274.03 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#5cb1d6" stroke="#2e8eb8"/>
+<text x="94.9" y="245.6" fill="#fff" textLength="56" lengthAdjust="spacingAndGlyphs">berührt</text>
+<rect x="158.9" y="224" width="97.36" height="32" rx="16" fill="#47a8d1" stroke="#2e8eb8"/>
+<text x="172.9" y="245.6" fill="#fff" textLength="53.36" lengthAdjust="spacingAndGlyphs">Spieler</text>
+<path d="M233.26,237 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="264.26" y="245.6" fill="#fff" textLength="9.78" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="302.03" y="245.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,272 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H219.82 a4,4 0 0 1 4,4 V312 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="297.6" fill="#fff" textLength="68.46" lengthAdjust="spacingAndGlyphs">zeige auf</text>
+<rect x="118.46" y="276" width="97.36" height="32" rx="16" fill="#4280d7" stroke="#3373cc"/>
+<text x="132.46" y="297.6" fill="#fff" textLength="53.36" lengthAdjust="spacingAndGlyphs">Spieler</text>
+<path d="M192.82,289 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<path d="M34,320 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H255.6 a4,4 0 0 1 4,4 V360 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="345.6" fill="#fff" textLength="43.57" lengthAdjust="spacingAndGlyphs">drehe</text>
+<g transform="translate(93.57 328)" fill="#fff" stroke="#fff" stroke-linejoin="round"><path d="M5.4 16.5A7 7 0 1 1 18.6 15.4" fill="none" stroke-width="3" stroke-linecap="round"/><path d="M22.2 15.6L17.6 19.8L15.6 13.3z" stroke-width="1.5"/></g>
+<text x="125.57" y="345.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">um</text>
+<rect x="157.57" y="324" width="48.69" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="168.57" y="345.6" fill="#575e75" textLength="26.69" lengthAdjust="spacingAndGlyphs">180</text>
+<text x="214.26" y="345.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">Grad</text>
+<path d="M34,368 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H198.91 a4,4 0 0 1 4,4 V408 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="393.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gehe</text>
+<rect x="87.34" y="372" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="98.45" y="393.6" fill="#575e75" textLength="17.79" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="135.34" y="393.6" fill="#fff" textLength="59.57" lengthAdjust="spacingAndGlyphs">Schritte</text>
+<path d="M34,416 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H193.6 a4,4 0 0 1 4,4 V456 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="441.6" fill="#fff" textLength="147.6" lengthAdjust="spacingAndGlyphs">pralle vom Rand ab</text>
+<g transform="translate(157.58 499)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+<path d="M2,576 c25,-22 71,-22 96,0 H189.82 a4,4 0 0 1 4,4 V620 a4,4 0 0 1 -4,4 H50 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H6 a4,4 0 0 1 -4,-4 z" fill="#ffbf00" stroke="#cc9900"/>
+<text x="10" y="605.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<g transform="translate(58.9 589)"><path d="M3 2C8 -1 12 5 20 2V13C12 16 8 10 3 13z" fill="#4cbf56" stroke="#45993d" stroke-linejoin="round"/><path d="M3 1V21" stroke="#45993d" stroke-width="2" stroke-linecap="round"/></g>
+<text x="88.9" y="605.6" fill="#fff" textLength="96.93" lengthAdjust="spacingAndGlyphs">geklickt wird</text>
+<path d="M2,628 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V668 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V908 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H185.58 a4,4 0 0 1 4,4 V940 a4,4 0 0 1 -4,4 H6 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="10" y="653.6" fill="#fff" textLength="171.58" lengthAdjust="spacingAndGlyphs">wiederhole fortlaufend</text>
+<path d="M18,676 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H325.57 a4,4 0 0 1 4,4 V724 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 h-8 a4,4 0 0 0 -4,4 V876 a4,4 0 0 0 4,4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H325.57 a4,4 0 0 1 4,4 V908 a4,4 0 0 1 -4,4 H66 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H22 a4,4 0 0 1 -4,-4 z" fill="#ffab19" stroke="#cf8b17"/>
+<text x="26" y="705.6" fill="#fff" textLength="40.9" lengthAdjust="spacingAndGlyphs">wenn</text>
+<path d="M94.9,680 H246.45 l20,20 l-20,20 H94.9 l-20,-20 z" fill="#5cb1d6" stroke="#2e8eb8"/>
+<text x="94.9" y="705.6" fill="#fff" textLength="56" lengthAdjust="spacingAndGlyphs">berührt</text>
+<rect x="158.9" y="684" width="69.78" height="32" rx="16" fill="#47a8d1" stroke="#2e8eb8"/>
+<text x="172.9" y="705.6" fill="#fff" textLength="25.78" lengthAdjust="spacingAndGlyphs">Tor</text>
+<path d="M205.67,697 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="236.67" y="705.6" fill="#fff" textLength="9.78" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="274.45" y="705.6" fill="#fff" textLength="47.12" lengthAdjust="spacingAndGlyphs">, dann</text>
+<path d="M34,732 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H257.14 a4,4 0 0 1 4,4 V772 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="42" y="757.6" fill="#fff" textLength="52.46" lengthAdjust="spacingAndGlyphs">ändere</text>
+<rect x="102.46" y="736" width="70.67" height="32" rx="4" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="112.46" y="757.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Tore</text>
+<path d="M154.14,749 h9 l-4.5,6 z" fill="#fff" stroke="#fff" stroke-linejoin="round"/>
+<text x="181.14" y="757.6" fill="#fff" textLength="24" lengthAdjust="spacingAndGlyphs">um</text>
+<rect x="213.14" y="736" width="40" height="32" rx="16" fill="#fff" stroke="#db6e00"/>
+<text x="228.69" y="757.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<path d="M34,780 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H347.82 a4,4 0 0 1 4,4 V828 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#9966ff" stroke="#774dcb"/>
+<text x="42" y="809.6" fill="#fff" textLength="37.34" lengthAdjust="spacingAndGlyphs">gebe</text>
+<path d="M107.34,784 H130.02 a20,20 0 0 1 0,40 H107.34 a20,20 0 0 1 0,-40 z" fill="#ff8c1a" stroke="#db6e00"/>
+<text x="101.34" y="809.6" fill="#fff" textLength="34.67" lengthAdjust="spacingAndGlyphs">Tore</text>
+<text x="158.02" y="809.6" fill="#fff" textLength="21.33" lengthAdjust="spacingAndGlyphs">für</text>
+<rect x="187.34" y="788" width="40" height="32" rx="16" fill="#fff" stroke="#774dcb"/>
+<text x="202.9" y="809.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="235.34" y="809.6" fill="#fff" textLength="108.48" lengthAdjust="spacingAndGlyphs">Sekunden aus</text>
+<path d="M34,836 a4,4 0 0 1 4,-4 h8 c2,0 3,1 4,2 l4,4 c1,1 2,2 4,2 h12 c2,0 3,-1 4,-2 l4,-4 c1,-1 2,-2 4,-2 H242.46 a4,4 0 0 1 4,4 V876 a4,4 0 0 1 -4,4 H82 c-2,0 -3,1 -4,2 l-4,4 c-1,1 -2,2 -4,2 h-12 c-2,0 -3,-1 -4,-2 l-4,-4 c-1,-1 -2,-2 -4,-2 H38 a4,4 0 0 1 -4,-4 z" fill="#4c97ff" stroke="#3373cc"/>
+<text x="42" y="861.6" fill="#fff" textLength="78.24" lengthAdjust="spacingAndGlyphs">gehe zu x:</text>
+<rect x="128.24" y="840" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="143.79" y="861.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="176.24" y="861.6" fill="#fff" textLength="14.22" lengthAdjust="spacingAndGlyphs">y:</text>
+<rect x="198.46" y="840" width="40" height="32" rx="16" fill="#fff" stroke="#3373cc"/>
+<text x="214.02" y="861.6" fill="#575e75" textLength="8.9" lengthAdjust="spacingAndGlyphs">0</text>
+<g transform="translate(157.58 919)"><path d="M3 15H11A5 5 0 0 0 16 10V7" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path d="M10.5 8L16 1.5L21.5 8z" fill="#fff" stroke="#fff" stroke-linejoin="round"/></g>
+</svg>

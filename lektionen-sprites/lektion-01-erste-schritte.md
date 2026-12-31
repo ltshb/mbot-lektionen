@@ -55,6 +55,15 @@ dann etwas anderes sagt und dazu einen **Klang** abspielt.
 
 ## Dein fertiges Programm
 
+Dein **fertiges Programm** siehst du immer auch als **Bild** mit bunten Blöcken.
+Vergleiche es mit deinem Programm in mBlock. Ist ein Bild zu klein? Dann klicke
+darauf. Unter dem Bild kannst du **„Das Programm als Text“** aufklappen.
+
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-01-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gebe (Hallo! Ich bin die Katze.) für (2) Sekunden aus
@@ -62,6 +71,8 @@ wenn [grüne Flagge] geklickt wird
   gebe (Miau!) für (1) Sekunden aus
   spiele [Miau] ganz
 ```
+
+</details>
 
 ## Probier es aus!
 

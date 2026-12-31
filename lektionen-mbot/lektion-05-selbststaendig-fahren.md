@@ -48,7 +48,7 @@ Für unseren Roboter heißt das:
 Bevor wir bauen, sagen wir den Plan in einfachen Worten. Das machen echte
 Programmierer auch – sie nennen es den **Ablauf**:
 
-```
+```text
 Immer wieder:
     Schau nach vorne.
     Ist ein Hindernis näher als 15 cm?

@@ -88,6 +88,11 @@ Die Figuren **Tor** und **Spieler** bleiben wie in Lektion 7.
 
 Figur **Ball** (zwei Programme):
 
+![Die zwei Programme vom Ball als mBlock-Blöcke](bilder/lektion-08-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   setze [Tore] auf (0)
@@ -106,6 +111,8 @@ wenn [grüne Flagge] geklickt wird
       gebe (Tore) für (1) Sekunden aus
       gehe zu x: (0) y: (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

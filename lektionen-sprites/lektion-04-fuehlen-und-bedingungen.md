@@ -64,6 +64,11 @@ gedrückt hältst, und **miaut**, wenn du die **Leertaste** drückst.
 
 ## Dein fertiges Programm
 
+![Dein fertiges Programm als mBlock-Blöcke](bilder/lektion-04-programm.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   wiederhole fortlaufend
@@ -72,6 +77,8 @@ wenn [grüne Flagge] geklickt wird
     wenn <wurde Taste [Leertaste] gedrückt?>, dann
       spiele [Miau] ganz
 ```
+
+</details>
 
 ## Probier es aus!
 

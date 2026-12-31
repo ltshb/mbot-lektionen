@@ -30,7 +30,7 @@ Die Bühne ist wie so ein Raster. Jeder Platz hat zwei Zahlen:
   ist **180**.
 - Genau in der **Mitte** ist **x: 0, y: 0**. Dort ist unser **Anstoßpunkt**.
 
-```
+```text
                  y: 180 (oben)
                       |
  x: -240 (links) ---- 0 ---- x: 240 (rechts)
@@ -98,12 +98,24 @@ Programme hat.
 
 Figur **Tor**:
 
+![Das Programm vom Tor als mBlock-Blöcke](bilder/lektion-07-tor.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gehe zu x: (210) y: (0)
 ```
 
+</details>
+
 Figur **Spieler**:
+
+![Das Programm vom Spieler als mBlock-Blöcke](bilder/lektion-07-spieler.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -120,7 +132,14 @@ wenn [grüne Flagge] geklickt wird
       ändere y um (-10)
 ```
 
+</details>
+
 Figur **Ball** (zwei Programme):
+
+![Die zwei Programme vom Ball als mBlock-Blöcke](bilder/lektion-07-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -138,6 +157,8 @@ wenn [grüne Flagge] geklickt wird
       gebe (Tor!) für (1) Sekunden aus
       gehe zu x: (0) y: (0)
 ```
+
+</details>
 
 ## Probier es aus!
 

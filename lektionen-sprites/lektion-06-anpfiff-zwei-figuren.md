@@ -103,6 +103,11 @@ weg! Es gehört nur zur anderen Figur.
 
 Figur **Spieler**:
 
+![Das Programm vom Spieler als mBlock-Blöcke](bilder/lektion-06-spieler.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
+
 ```
 wenn [grüne Flagge] geklickt wird
   gehe zu x: (-150) y: (0)
@@ -114,7 +119,14 @@ wenn [grüne Flagge] geklickt wird
       gehe (-10) Schritte
 ```
 
+</details>
+
 Figur **Ball**:
+
+![Das Programm vom Ball als mBlock-Blöcke](bilder/lektion-06-ball.svg)
+
+<details>
+<summary>Das Programm als Text</summary>
 
 ```
 wenn [grüne Flagge] geklickt wird
@@ -126,6 +138,8 @@ wenn [grüne Flagge] geklickt wird
       gehe (30) Schritte
       pralle vom Rand ab
 ```
+
+</details>
 
 ## Probier es aus!
 
